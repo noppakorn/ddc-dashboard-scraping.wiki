@@ -5588,5 +5588,31 @@
     "cumulative_prison_cases": 48719,
     "new_recovered": 18590,
     "cumulative_recovered": 438050
+  },
+  {
+    "date": "2021-08-04",
+    "new_cases": 20200,
+    "cumulative_cases": 672385,
+    "new_deaths": 188,
+    "cumulative_deaths": 5503,
+    "new_atk_cases": 522,
+    "cumulative_atk_cases": 6357,
+    "hospitalized": 211076,
+    "in_hospital": 71946,
+    "in_hospital_field": 139130,
+    "severe_cases": 4910,
+    "severe_cases_tube": 1035,
+    "new_walkin_cases": 16284,
+    "cumulative_walkin_cases": 446073,
+    "new_proactive_cases": 3708,
+    "cumulative_proactive_cases": 172119,
+    "new_thai_cases": 20179,
+    "cumulative_thai_cases": 667098,
+    "new_foreign_cases": 21,
+    "cumulative_foreign_cases": 5287,
+    "new_prison_cases": 187,
+    "cumulative_prison_cases": 48906,
+    "new_recovered": 17975,
+    "cumulative_recovered": 456025
   }
 ]
