@@ -1,0 +1,817 @@
+{
+  "D_ATK": [
+    {
+      "SUM(atk_new)-alias": "%null%"
+    }
+  ],
+  "D_ATKACM": [
+    {
+      "SUM(atk_new)-alias": "%null%"
+    }
+  ],
+  "D_Death": [
+    {
+      "SUM(death_new)-alias": 0
+    }
+  ],
+  "D_DeathACM": [
+    {
+      "SUM(death_new)-alias": 1
+    }
+  ],
+  "D_DeathPCT": [
+    {
+      "SUM(case_new)-alias": 43.0,
+      "SUM(death_new)-alias": 1.0,
+      "AGG(death_ratio)-alias": 2.3255813953488373
+    }
+  ],
+  "D_DeathTL": [
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-12 00:00:00",
+      "DAY(txn_date)-alias": "January 12, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-13 00:00:00",
+      "DAY(txn_date)-alias": "January 13, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-14 00:00:00",
+      "DAY(txn_date)-alias": "January 14, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-15 00:00:00",
+      "DAY(txn_date)-alias": "January 15, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-16 00:00:00",
+      "DAY(txn_date)-alias": "January 16, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-17 00:00:00",
+      "DAY(txn_date)-alias": "January 17, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-18 00:00:00",
+      "DAY(txn_date)-alias": "January 18, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-19 00:00:00",
+      "DAY(txn_date)-alias": "January 19, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-20 00:00:00",
+      "DAY(txn_date)-alias": "January 20, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-21 00:00:00",
+      "DAY(txn_date)-alias": "January 21, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-22 00:00:00",
+      "DAY(txn_date)-alias": "January 22, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-23 00:00:00",
+      "DAY(txn_date)-alias": "January 23, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-24 00:00:00",
+      "DAY(txn_date)-alias": "January 24, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-25 00:00:00",
+      "DAY(txn_date)-alias": "January 25, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-26 00:00:00",
+      "DAY(txn_date)-alias": "January 26, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-27 00:00:00",
+      "DAY(txn_date)-alias": "January 27, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-28 00:00:00",
+      "DAY(txn_date)-alias": "January 28, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-29 00:00:00",
+      "DAY(txn_date)-alias": "January 29, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-30 00:00:00",
+      "DAY(txn_date)-alias": "January 30, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-31 00:00:00",
+      "DAY(txn_date)-alias": "January 31, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-01 00:00:00",
+      "DAY(txn_date)-alias": "February 1, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-02 00:00:00",
+      "DAY(txn_date)-alias": "February 2, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-03 00:00:00",
+      "DAY(txn_date)-alias": "February 3, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-04 00:00:00",
+      "DAY(txn_date)-alias": "February 4, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-05 00:00:00",
+      "DAY(txn_date)-alias": "February 5, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-06 00:00:00",
+      "DAY(txn_date)-alias": "February 6, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-07 00:00:00",
+      "DAY(txn_date)-alias": "February 7, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-08 00:00:00",
+      "DAY(txn_date)-alias": "February 8, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-09 00:00:00",
+      "DAY(txn_date)-alias": "February 9, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-10 00:00:00",
+      "DAY(txn_date)-alias": "February 10, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-11 00:00:00",
+      "DAY(txn_date)-alias": "February 11, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-12 00:00:00",
+      "DAY(txn_date)-alias": "February 12, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-13 00:00:00",
+      "DAY(txn_date)-alias": "February 13, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-14 00:00:00",
+      "DAY(txn_date)-alias": "February 14, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-15 00:00:00",
+      "DAY(txn_date)-alias": "February 15, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-16 00:00:00",
+      "DAY(txn_date)-alias": "February 16, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-17 00:00:00",
+      "DAY(txn_date)-alias": "February 17, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-18 00:00:00",
+      "DAY(txn_date)-alias": "February 18, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-19 00:00:00",
+      "DAY(txn_date)-alias": "February 19, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-20 00:00:00",
+      "DAY(txn_date)-alias": "February 20, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-21 00:00:00",
+      "DAY(txn_date)-alias": "February 21, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-22 00:00:00",
+      "DAY(txn_date)-alias": "February 22, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-23 00:00:00",
+      "DAY(txn_date)-alias": "February 23, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-24 00:00:00",
+      "DAY(txn_date)-alias": "February 24, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-25 00:00:00",
+      "DAY(txn_date)-alias": "February 25, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-26 00:00:00",
+      "DAY(txn_date)-alias": "February 26, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-27 00:00:00",
+      "DAY(txn_date)-alias": "February 27, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-28 00:00:00",
+      "DAY(txn_date)-alias": "February 28, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-29 00:00:00",
+      "DAY(txn_date)-alias": "February 29, 2020"
+    },
+    {
+      "SUM(death_new)-value": 1,
+      "SUM(death_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-03-01 00:00:00",
+      "DAY(txn_date)-alias": "March 1, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-03-02 00:00:00",
+      "DAY(txn_date)-alias": "March 2, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-03-03 00:00:00",
+      "DAY(txn_date)-alias": "March 3, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-03-04 00:00:00",
+      "DAY(txn_date)-alias": "March 4, 2020"
+    }
+  ],
+  "D_Hospital": [
+    {
+      "SUM(in_hospital)-alias": "%null%"
+    }
+  ],
+  "D_HospitalField": [
+    {
+      "SUM(in_hospital_field)-alias": "%null%"
+    }
+  ],
+  "D_Lab": [],
+  "D_Lab2": [],
+  "D_LabDate": [
+    {
+      "AGG(max_date_lab)-alias": ""
+    }
+  ],
+  "D_Medic": [
+    {
+      "SUM(in_medicate)-alias": "%null%"
+    }
+  ],
+  "D_New": [
+    {
+      "SUM(case_new)-alias": 0
+    }
+  ],
+  "D_NewACM": [
+    {
+      "SUM(case_new)-alias": 43
+    }
+  ],
+  "D_NewTL": [
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-01-12 00:00:00",
+      "DAY(txn_date)-alias": "January 12, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-13 00:00:00",
+      "DAY(txn_date)-alias": "January 13, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-14 00:00:00",
+      "DAY(txn_date)-alias": "January 14, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-15 00:00:00",
+      "DAY(txn_date)-alias": "January 15, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-16 00:00:00",
+      "DAY(txn_date)-alias": "January 16, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-01-17 00:00:00",
+      "DAY(txn_date)-alias": "January 17, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-18 00:00:00",
+      "DAY(txn_date)-alias": "January 18, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-19 00:00:00",
+      "DAY(txn_date)-alias": "January 19, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-20 00:00:00",
+      "DAY(txn_date)-alias": "January 20, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-21 00:00:00",
+      "DAY(txn_date)-alias": "January 21, 2020"
+    },
+    {
+      "SUM(case_new)-value": 2,
+      "SUM(case_new)-alias": 2,
+      "DAY(txn_date)-value": "2020-01-22 00:00:00",
+      "DAY(txn_date)-alias": "January 22, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-23 00:00:00",
+      "DAY(txn_date)-alias": "January 23, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-01-24 00:00:00",
+      "DAY(txn_date)-alias": "January 24, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-01-25 00:00:00",
+      "DAY(txn_date)-alias": "January 25, 2020"
+    },
+    {
+      "SUM(case_new)-value": 2,
+      "SUM(case_new)-alias": 2,
+      "DAY(txn_date)-value": "2020-01-26 00:00:00",
+      "DAY(txn_date)-alias": "January 26, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-27 00:00:00",
+      "DAY(txn_date)-alias": "January 27, 2020"
+    },
+    {
+      "SUM(case_new)-value": 6,
+      "SUM(case_new)-alias": 6,
+      "DAY(txn_date)-value": "2020-01-28 00:00:00",
+      "DAY(txn_date)-alias": "January 28, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-29 00:00:00",
+      "DAY(txn_date)-alias": "January 29, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-30 00:00:00",
+      "DAY(txn_date)-alias": "January 30, 2020"
+    },
+    {
+      "SUM(case_new)-value": 5,
+      "SUM(case_new)-alias": 5,
+      "DAY(txn_date)-value": "2020-01-31 00:00:00",
+      "DAY(txn_date)-alias": "January 31, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-01 00:00:00",
+      "DAY(txn_date)-alias": "February 1, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-02 00:00:00",
+      "DAY(txn_date)-alias": "February 2, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-03 00:00:00",
+      "DAY(txn_date)-alias": "February 3, 2020"
+    },
+    {
+      "SUM(case_new)-value": 6,
+      "SUM(case_new)-alias": 6,
+      "DAY(txn_date)-value": "2020-02-04 00:00:00",
+      "DAY(txn_date)-alias": "February 4, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-05 00:00:00",
+      "DAY(txn_date)-alias": "February 5, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-06 00:00:00",
+      "DAY(txn_date)-alias": "February 6, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-07 00:00:00",
+      "DAY(txn_date)-alias": "February 7, 2020"
+    },
+    {
+      "SUM(case_new)-value": 7,
+      "SUM(case_new)-alias": 7,
+      "DAY(txn_date)-value": "2020-02-08 00:00:00",
+      "DAY(txn_date)-alias": "February 8, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-09 00:00:00",
+      "DAY(txn_date)-alias": "February 9, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-10 00:00:00",
+      "DAY(txn_date)-alias": "February 10, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-02-11 00:00:00",
+      "DAY(txn_date)-alias": "February 11, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-12 00:00:00",
+      "DAY(txn_date)-alias": "February 12, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-13 00:00:00",
+      "DAY(txn_date)-alias": "February 13, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-14 00:00:00",
+      "DAY(txn_date)-alias": "February 14, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-02-15 00:00:00",
+      "DAY(txn_date)-alias": "February 15, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-16 00:00:00",
+      "DAY(txn_date)-alias": "February 16, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-02-17 00:00:00",
+      "DAY(txn_date)-alias": "February 17, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-18 00:00:00",
+      "DAY(txn_date)-alias": "February 18, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-19 00:00:00",
+      "DAY(txn_date)-alias": "February 19, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-20 00:00:00",
+      "DAY(txn_date)-alias": "February 20, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-21 00:00:00",
+      "DAY(txn_date)-alias": "February 21, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-22 00:00:00",
+      "DAY(txn_date)-alias": "February 22, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-23 00:00:00",
+      "DAY(txn_date)-alias": "February 23, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-24 00:00:00",
+      "DAY(txn_date)-alias": "February 24, 2020"
+    },
+    {
+      "SUM(case_new)-value": 2,
+      "SUM(case_new)-alias": 2,
+      "DAY(txn_date)-value": "2020-02-25 00:00:00",
+      "DAY(txn_date)-alias": "February 25, 2020"
+    },
+    {
+      "SUM(case_new)-value": 3,
+      "SUM(case_new)-alias": 3,
+      "DAY(txn_date)-value": "2020-02-26 00:00:00",
+      "DAY(txn_date)-alias": "February 26, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-02-27 00:00:00",
+      "DAY(txn_date)-alias": "February 27, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-02-28 00:00:00",
+      "DAY(txn_date)-alias": "February 28, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-02-29 00:00:00",
+      "DAY(txn_date)-alias": "February 29, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-03-01 00:00:00",
+      "DAY(txn_date)-alias": "March 1, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-03-02 00:00:00",
+      "DAY(txn_date)-alias": "March 2, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-03-03 00:00:00",
+      "DAY(txn_date)-alias": "March 3, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-03-04 00:00:00",
+      "DAY(txn_date)-alias": "March 4, 2020"
+    }
+  ],
+  "D_NonThai": [
+    {
+      "SUM(case_foreign)-alias": 0
+    }
+  ],
+  "D_NonThaiACM": [
+    {
+      "SUM(case_foreign)-alias": 20
+    }
+  ],
+  "D_Prison": [
+    {
+      "SUM(case_prison)-alias": 0
+    }
+  ],
+  "D_PrisonACM": [
+    {
+      "SUM(case_prison)-alias": 0
+    }
+  ],
+  "D_Proact": [
+    {
+      "SUM(case_proactive)-alias": 0
+    }
+  ],
+  "D_ProactACM": [
+    {
+      "SUM(case_proactive)-alias": 0
+    }
+  ],
+  "D_Recov": [
+    {
+      "SUM(recovered_new)-alias": "%null%"
+    }
+  ],
+  "D_RecovACM": [
+    {
+      "SUM(recovered_new)-alias": "%null%"
+    }
+  ],
+  "D_RecovL": [],
+  "D_Severe": [
+    {
+      "SUM(severe_case)-alias": "%null%"
+    }
+  ],
+  "D_SevereTube": [
+    {
+      "SUM(severe_case_tube)-alias": "%null%"
+    }
+  ],
+  "D_Thai": [
+    {
+      "SUM(case_in_country)-alias": 0
+    }
+  ],
+  "D_ThaiACM": [
+    {
+      "SUM(case_in_country)-alias": 23
+    }
+  ],
+  "D_UpdateTime": [
+    {
+      "max_update_date-alias": "8/4/2021 3:12:01 PM"
+    }
+  ],
+  "D_Vac1": [
+    {
+      "SUM(vaccine_1st_dose_acm)-alias": "%null%"
+    }
+  ],
+  "D_Vac1Pop": [
+    {
+      "MIN(population)-alias": 72034815,
+      "SUM(vaccine_1st_dose)-alias": "%null%",
+      "AGG(vaccine_1st_dose_pop)-alias": "%null%"
+    }
+  ],
+  "D_Vac1Today": [
+    {
+      "SUM(vaccine_1st_dose)-alias": "%null%"
+    }
+  ],
+  "D_Vac2": [
+    {
+      "SUM(vaccine_2nd_dose_acm)-alias": "%null%"
+    }
+  ],
+  "D_Vac2Pop": [
+    {
+      "MIN(population)-alias": 72034815,
+      "SUM(vaccine_2nd_dose)-alias": "%null%",
+      "AGG(vaccine_2nd_dose_pop)-alias": "%null%"
+    }
+  ],
+  "D_Vac2Today": [
+    {
+      "SUM(vaccine_2nd_dose)-alias": "%null%"
+    }
+  ],
+  "D_VacDate": [
+    {
+      "AGG(max_date_vac)-alias": "3/4/2020"
+    }
+  ],
+  "D_Vac_Stack": [],
+  "D_Walkin": [
+    {
+      "SUM(case_walkin)-alias": 0
+    }
+  ],
+  "D_WalkinACM": [
+    {
+      "SUM(case_walkin)-alias": 23
+    }
+  ]
+}

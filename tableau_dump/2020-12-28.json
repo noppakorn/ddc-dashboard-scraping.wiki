@@ -1,0 +1,1255 @@
+{
+  "D_ATK": [
+    {
+      "SUM(atk_new)-alias": "%null%"
+    }
+  ],
+  "D_ATKACM": [
+    {
+      "SUM(atk_new)-alias": "%null%"
+    }
+  ],
+  "D_Death": [
+    {
+      "SUM(death_new)-alias": 0
+    }
+  ],
+  "D_DeathACM": [
+    {
+      "SUM(death_new)-alias": 60
+    }
+  ],
+  "D_DeathPCT": [
+    {
+      "SUM(case_new)-alias": 6285.0,
+      "SUM(death_new)-alias": 60.0,
+      "AGG(death_ratio)-alias": 0.954653937947494
+    }
+  ],
+  "D_DeathTL": [
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2020"
+    },
+    {
+      "SUM(death_new)-value": 1,
+      "SUM(death_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-23 00:00:00",
+      "DAY(txn_date)-alias": "December 23, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-24 00:00:00",
+      "DAY(txn_date)-alias": "December 24, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-25 00:00:00",
+      "DAY(txn_date)-alias": "December 25, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-26 00:00:00",
+      "DAY(txn_date)-alias": "December 26, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-27 00:00:00",
+      "DAY(txn_date)-alias": "December 27, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-12-28 00:00:00",
+      "DAY(txn_date)-alias": "December 28, 2020"
+    }
+  ],
+  "D_Hospital": [
+    {
+      "SUM(in_hospital)-alias": "%null%"
+    }
+  ],
+  "D_HospitalField": [
+    {
+      "SUM(in_hospital_field)-alias": "%null%"
+    }
+  ],
+  "D_Lab": [],
+  "D_Lab2": [],
+  "D_LabDate": [
+    {
+      "AGG(max_date_lab)-alias": ""
+    }
+  ],
+  "D_Medic": [
+    {
+      "SUM(in_medicate)-alias": 2045
+    }
+  ],
+  "D_New": [
+    {
+      "SUM(case_new)-alias": 144
+    }
+  ],
+  "D_NewACM": [
+    {
+      "SUM(case_new)-alias": 6285
+    }
+  ],
+  "D_NewTL": [
+    {
+      "SUM(case_new)-value": 5,
+      "SUM(case_new)-alias": 5,
+      "DAY(txn_date)-value": "2020-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2020"
+    },
+    {
+      "SUM(case_new)-value": 12,
+      "SUM(case_new)-alias": 12,
+      "DAY(txn_date)-value": "2020-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2020"
+    },
+    {
+      "SUM(case_new)-value": 5,
+      "SUM(case_new)-alias": 5,
+      "DAY(txn_date)-value": "2020-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2020"
+    },
+    {
+      "SUM(case_new)-value": 4,
+      "SUM(case_new)-alias": 4,
+      "DAY(txn_date)-value": "2020-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2020"
+    },
+    {
+      "SUM(case_new)-value": 3,
+      "SUM(case_new)-alias": 3,
+      "DAY(txn_date)-value": "2020-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2020"
+    },
+    {
+      "SUM(case_new)-value": 10,
+      "SUM(case_new)-alias": 10,
+      "DAY(txn_date)-value": "2020-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2020"
+    },
+    {
+      "SUM(case_new)-value": 7,
+      "SUM(case_new)-alias": 7,
+      "DAY(txn_date)-value": "2020-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2020"
+    },
+    {
+      "SUM(case_new)-value": 6,
+      "SUM(case_new)-alias": 6,
+      "DAY(txn_date)-value": "2020-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2020"
+    },
+    {
+      "SUM(case_new)-value": 8,
+      "SUM(case_new)-alias": 8,
+      "DAY(txn_date)-value": "2020-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2020"
+    },
+    {
+      "SUM(case_new)-value": 12,
+      "SUM(case_new)-alias": 12,
+      "DAY(txn_date)-value": "2020-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2020"
+    },
+    {
+      "SUM(case_new)-value": 7,
+      "SUM(case_new)-alias": 7,
+      "DAY(txn_date)-value": "2020-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2020"
+    },
+    {
+      "SUM(case_new)-value": 3,
+      "SUM(case_new)-alias": 3,
+      "DAY(txn_date)-value": "2020-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2020"
+    },
+    {
+      "SUM(case_new)-value": 4,
+      "SUM(case_new)-alias": 4,
+      "DAY(txn_date)-value": "2020-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2020"
+    },
+    {
+      "SUM(case_new)-value": 3,
+      "SUM(case_new)-alias": 3,
+      "DAY(txn_date)-value": "2020-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2020"
+    },
+    {
+      "SUM(case_new)-value": 5,
+      "SUM(case_new)-alias": 5,
+      "DAY(txn_date)-value": "2020-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2020"
+    },
+    {
+      "SUM(case_new)-value": 9,
+      "SUM(case_new)-alias": 9,
+      "DAY(txn_date)-value": "2020-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2020"
+    },
+    {
+      "SUM(case_new)-value": 5,
+      "SUM(case_new)-alias": 5,
+      "DAY(txn_date)-value": "2020-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2020"
+    },
+    {
+      "SUM(case_new)-value": 8,
+      "SUM(case_new)-alias": 8,
+      "DAY(txn_date)-value": "2020-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2020"
+    },
+    {
+      "SUM(case_new)-value": 3,
+      "SUM(case_new)-alias": 3,
+      "DAY(txn_date)-value": "2020-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2020"
+    },
+    {
+      "SUM(case_new)-value": 2,
+      "SUM(case_new)-alias": 2,
+      "DAY(txn_date)-value": "2020-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2020"
+    },
+    {
+      "SUM(case_new)-value": 8,
+      "SUM(case_new)-alias": 8,
+      "DAY(txn_date)-value": "2020-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2020"
+    },
+    {
+      "SUM(case_new)-value": 4,
+      "SUM(case_new)-alias": 4,
+      "DAY(txn_date)-value": "2020-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2020"
+    },
+    {
+      "SUM(case_new)-value": 10,
+      "SUM(case_new)-alias": 10,
+      "DAY(txn_date)-value": "2020-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2020"
+    },
+    {
+      "SUM(case_new)-value": 11,
+      "SUM(case_new)-alias": 11,
+      "DAY(txn_date)-value": "2020-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2020"
+    },
+    {
+      "SUM(case_new)-value": 7,
+      "SUM(case_new)-alias": 7,
+      "DAY(txn_date)-value": "2020-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2020"
+    },
+    {
+      "SUM(case_new)-value": 2,
+      "SUM(case_new)-alias": 2,
+      "DAY(txn_date)-value": "2020-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2020"
+    },
+    {
+      "SUM(case_new)-value": 4,
+      "SUM(case_new)-alias": 4,
+      "DAY(txn_date)-value": "2020-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2020"
+    },
+    {
+      "SUM(case_new)-value": 16,
+      "SUM(case_new)-alias": 16,
+      "DAY(txn_date)-value": "2020-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2020"
+    },
+    {
+      "SUM(case_new)-value": 19,
+      "SUM(case_new)-alias": 19,
+      "DAY(txn_date)-value": "2020-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2020"
+    },
+    {
+      "SUM(case_new)-value": 5,
+      "SUM(case_new)-alias": 5,
+      "DAY(txn_date)-value": "2020-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2020"
+    },
+    {
+      "SUM(case_new)-value": 11,
+      "SUM(case_new)-alias": 11,
+      "DAY(txn_date)-value": "2020-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2020"
+    },
+    {
+      "SUM(case_new)-value": 21,
+      "SUM(case_new)-alias": 21,
+      "DAY(txn_date)-value": "2020-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2020"
+    },
+    {
+      "SUM(case_new)-value": 10,
+      "SUM(case_new)-alias": 10,
+      "DAY(txn_date)-value": "2020-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2020"
+    },
+    {
+      "SUM(case_new)-value": 18,
+      "SUM(case_new)-alias": 18,
+      "DAY(txn_date)-value": "2020-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2020"
+    },
+    {
+      "SUM(case_new)-value": 13,
+      "SUM(case_new)-alias": 13,
+      "DAY(txn_date)-value": "2020-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2020"
+    },
+    {
+      "SUM(case_new)-value": 14,
+      "SUM(case_new)-alias": 14,
+      "DAY(txn_date)-value": "2020-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2020"
+    },
+    {
+      "SUM(case_new)-value": 19,
+      "SUM(case_new)-alias": 19,
+      "DAY(txn_date)-value": "2020-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2020"
+    },
+    {
+      "SUM(case_new)-value": 14,
+      "SUM(case_new)-alias": 14,
+      "DAY(txn_date)-value": "2020-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2020"
+    },
+    {
+      "SUM(case_new)-value": 21,
+      "SUM(case_new)-alias": 21,
+      "DAY(txn_date)-value": "2020-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2020"
+    },
+    {
+      "SUM(case_new)-value": 19,
+      "SUM(case_new)-alias": 19,
+      "DAY(txn_date)-value": "2020-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2020"
+    },
+    {
+      "SUM(case_new)-value": 25,
+      "SUM(case_new)-alias": 25,
+      "DAY(txn_date)-value": "2020-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2020"
+    },
+    {
+      "SUM(case_new)-value": 18,
+      "SUM(case_new)-alias": 18,
+      "DAY(txn_date)-value": "2020-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2020"
+    },
+    {
+      "SUM(case_new)-value": 11,
+      "SUM(case_new)-alias": 11,
+      "DAY(txn_date)-value": "2020-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2020"
+    },
+    {
+      "SUM(case_new)-value": 12,
+      "SUM(case_new)-alias": 12,
+      "DAY(txn_date)-value": "2020-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2020"
+    },
+    {
+      "SUM(case_new)-value": 17,
+      "SUM(case_new)-alias": 17,
+      "DAY(txn_date)-value": "2020-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2020"
+    },
+    {
+      "SUM(case_new)-value": 28,
+      "SUM(case_new)-alias": 28,
+      "DAY(txn_date)-value": "2020-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2020"
+    },
+    {
+      "SUM(case_new)-value": 9,
+      "SUM(case_new)-alias": 9,
+      "DAY(txn_date)-value": "2020-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2020"
+    },
+    {
+      "SUM(case_new)-value": 15,
+      "SUM(case_new)-alias": 15,
+      "DAY(txn_date)-value": "2020-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2020"
+    },
+    {
+      "SUM(case_new)-value": 20,
+      "SUM(case_new)-alias": 20,
+      "DAY(txn_date)-value": "2020-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2020"
+    },
+    {
+      "SUM(case_new)-value": 16,
+      "SUM(case_new)-alias": 16,
+      "DAY(txn_date)-value": "2020-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2020"
+    },
+    {
+      "SUM(case_new)-value": 34,
+      "SUM(case_new)-alias": 34,
+      "DAY(txn_date)-value": "2020-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2020"
+    },
+    {
+      "SUM(case_new)-value": 576,
+      "SUM(case_new)-alias": 576,
+      "DAY(txn_date)-value": "2020-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2020"
+    },
+    {
+      "SUM(case_new)-value": 382,
+      "SUM(case_new)-alias": 382,
+      "DAY(txn_date)-value": "2020-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2020"
+    },
+    {
+      "SUM(case_new)-value": 427,
+      "SUM(case_new)-alias": 427,
+      "DAY(txn_date)-value": "2020-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2020"
+    },
+    {
+      "SUM(case_new)-value": 46,
+      "SUM(case_new)-alias": 46,
+      "DAY(txn_date)-value": "2020-12-23 00:00:00",
+      "DAY(txn_date)-alias": "December 23, 2020"
+    },
+    {
+      "SUM(case_new)-value": 67,
+      "SUM(case_new)-alias": 67,
+      "DAY(txn_date)-value": "2020-12-24 00:00:00",
+      "DAY(txn_date)-alias": "December 24, 2020"
+    },
+    {
+      "SUM(case_new)-value": 81,
+      "SUM(case_new)-alias": 81,
+      "DAY(txn_date)-value": "2020-12-25 00:00:00",
+      "DAY(txn_date)-alias": "December 25, 2020"
+    },
+    {
+      "SUM(case_new)-value": 110,
+      "SUM(case_new)-alias": 110,
+      "DAY(txn_date)-value": "2020-12-26 00:00:00",
+      "DAY(txn_date)-alias": "December 26, 2020"
+    },
+    {
+      "SUM(case_new)-value": 121,
+      "SUM(case_new)-alias": 121,
+      "DAY(txn_date)-value": "2020-12-27 00:00:00",
+      "DAY(txn_date)-alias": "December 27, 2020"
+    },
+    {
+      "SUM(case_new)-value": 144,
+      "SUM(case_new)-alias": 144,
+      "DAY(txn_date)-value": "2020-12-28 00:00:00",
+      "DAY(txn_date)-alias": "December 28, 2020"
+    }
+  ],
+  "D_NonThai": [
+    {
+      "SUM(case_foreign)-alias": 15
+    }
+  ],
+  "D_NonThaiACM": [
+    {
+      "SUM(case_foreign)-alias": 1972
+    }
+  ],
+  "D_Prison": [
+    {
+      "SUM(case_prison)-alias": 0
+    }
+  ],
+  "D_PrisonACM": [
+    {
+      "SUM(case_prison)-alias": 0
+    }
+  ],
+  "D_Proact": [
+    {
+      "SUM(case_proactive)-alias": 24
+    }
+  ],
+  "D_ProactACM": [
+    {
+      "SUM(case_proactive)-alias": 1408
+    }
+  ],
+  "D_Recov": [
+    {
+      "SUM(recovered_new)-alias": 19
+    }
+  ],
+  "D_RecovACM": [
+    {
+      "SUM(recovered_new)-alias": 4399
+    }
+  ],
+  "D_RecovL": [
+    {
+      "SUM(recovered_new)-value": 8,
+      "SUM(recovered_new)-alias": 8,
+      "DAY(txn_date)-value": "2020-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-11-28 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 28, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.6000000000000003
+    },
+    {
+      "SUM(recovered_new)-value": 2,
+      "SUM(recovered_new)-alias": 2,
+      "DAY(txn_date)-value": "2020-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-11-29 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 29, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.1818181818181818
+    },
+    {
+      "SUM(recovered_new)-value": 3,
+      "SUM(recovered_new)-alias": 3,
+      "DAY(txn_date)-value": "2020-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-11-30 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 30, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.1428571428571429
+    },
+    {
+      "SUM(recovered_new)-value": 8,
+      "SUM(recovered_new)-alias": 8,
+      "DAY(txn_date)-value": "2020-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-01 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 1, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.8
+    },
+    {
+      "SUM(recovered_new)-value": 11,
+      "SUM(recovered_new)-alias": 11,
+      "DAY(txn_date)-value": "2020-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-02 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 2, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.6111111111111112
+    },
+    {
+      "SUM(recovered_new)-value": 10,
+      "SUM(recovered_new)-alias": 10,
+      "DAY(txn_date)-value": "2020-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-03 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 3, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.7692307692307694
+    },
+    {
+      "SUM(recovered_new)-value": 7,
+      "SUM(recovered_new)-alias": 7,
+      "DAY(txn_date)-value": "2020-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-04 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 4, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.5
+    },
+    {
+      "SUM(recovered_new)-value": 9,
+      "SUM(recovered_new)-alias": 9,
+      "DAY(txn_date)-value": "2020-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-05 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 5, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.4736842105263158
+    },
+    {
+      "SUM(recovered_new)-value": 5,
+      "SUM(recovered_new)-alias": 5,
+      "DAY(txn_date)-value": "2020-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-06 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 6, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.3571428571428572
+    },
+    {
+      "SUM(recovered_new)-value": 15,
+      "SUM(recovered_new)-alias": 15,
+      "DAY(txn_date)-value": "2020-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-07 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 7, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.7142857142857144
+    },
+    {
+      "SUM(recovered_new)-value": 6,
+      "SUM(recovered_new)-alias": 6,
+      "DAY(txn_date)-value": "2020-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-08 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 8, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.3157894736842105
+    },
+    {
+      "SUM(recovered_new)-value": 6,
+      "SUM(recovered_new)-alias": 6,
+      "DAY(txn_date)-value": "2020-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-09 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 9, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.24
+    },
+    {
+      "SUM(recovered_new)-value": 8,
+      "SUM(recovered_new)-alias": 8,
+      "DAY(txn_date)-value": "2020-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-10 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 10, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.4444444444444444
+    },
+    {
+      "SUM(recovered_new)-value": 15,
+      "SUM(recovered_new)-alias": 15,
+      "DAY(txn_date)-value": "2020-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-11 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 11, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.3636363636363635
+    },
+    {
+      "SUM(recovered_new)-value": 12,
+      "SUM(recovered_new)-alias": 12,
+      "DAY(txn_date)-value": "2020-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-12 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 12, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1
+    },
+    {
+      "SUM(recovered_new)-value": 8,
+      "SUM(recovered_new)-alias": 8,
+      "DAY(txn_date)-value": "2020-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-13 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 13, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.4705882352941176
+    },
+    {
+      "SUM(recovered_new)-value": 17,
+      "SUM(recovered_new)-alias": 17,
+      "DAY(txn_date)-value": "2020-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-14 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 14, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.6071428571428572
+    },
+    {
+      "SUM(recovered_new)-value": 228,
+      "SUM(recovered_new)-alias": 228,
+      "DAY(txn_date)-value": "2020-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-15 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 15, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 25.333333333333332
+    },
+    {
+      "SUM(recovered_new)-value": 28,
+      "SUM(recovered_new)-alias": 28,
+      "DAY(txn_date)-value": "2020-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-16 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 16, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.8666666666666667
+    },
+    {
+      "SUM(recovered_new)-value": 12,
+      "SUM(recovered_new)-alias": 12,
+      "DAY(txn_date)-value": "2020-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-17 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 17, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.6
+    },
+    {
+      "SUM(recovered_new)-value": 16,
+      "SUM(recovered_new)-alias": 16,
+      "DAY(txn_date)-value": "2020-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-18 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 18, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1
+    },
+    {
+      "SUM(recovered_new)-value": 19,
+      "SUM(recovered_new)-alias": 19,
+      "DAY(txn_date)-value": "2020-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-19 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 19, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.5588235294117648
+    },
+    {
+      "SUM(recovered_new)-value": 17,
+      "SUM(recovered_new)-alias": 17,
+      "DAY(txn_date)-value": "2020-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-20 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 20, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.0295138888888889
+    },
+    {
+      "SUM(recovered_new)-value": 12,
+      "SUM(recovered_new)-alias": 12,
+      "DAY(txn_date)-value": "2020-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-21 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 21, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.031413612565445
+    },
+    {
+      "SUM(recovered_new)-value": 25,
+      "SUM(recovered_new)-alias": 25,
+      "DAY(txn_date)-value": "2020-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-22 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 22, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.0585480093676815
+    },
+    {
+      "SUM(recovered_new)-value": 17,
+      "SUM(recovered_new)-alias": 17,
+      "DAY(txn_date)-value": "2020-12-23 00:00:00",
+      "DAY(txn_date)-alias": "December 23, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-23 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 23, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.3695652173913043
+    },
+    {
+      "SUM(recovered_new)-value": 21,
+      "SUM(recovered_new)-alias": 21,
+      "DAY(txn_date)-value": "2020-12-24 00:00:00",
+      "DAY(txn_date)-alias": "December 24, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-24 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 24, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.3134328358208956
+    },
+    {
+      "SUM(recovered_new)-value": 21,
+      "SUM(recovered_new)-alias": 21,
+      "DAY(txn_date)-value": "2020-12-25 00:00:00",
+      "DAY(txn_date)-alias": "December 25, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-25 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 25, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.2592592592592593
+    },
+    {
+      "SUM(recovered_new)-value": 15,
+      "SUM(recovered_new)-alias": 15,
+      "DAY(txn_date)-value": "2020-12-26 00:00:00",
+      "DAY(txn_date)-alias": "December 26, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-26 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 26, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.1363636363636364
+    },
+    {
+      "SUM(recovered_new)-value": 9,
+      "SUM(recovered_new)-alias": 9,
+      "DAY(txn_date)-value": "2020-12-27 00:00:00",
+      "DAY(txn_date)-alias": "December 27, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-27 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 27, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.0743801652892562
+    },
+    {
+      "SUM(recovered_new)-value": 19,
+      "SUM(recovered_new)-alias": 19,
+      "DAY(txn_date)-value": "2020-12-28 00:00:00",
+      "DAY(txn_date)-alias": "December 28, 2020",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2020-12-28 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 28, 2020",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.1319444444444445
+    }
+  ],
+  "D_Severe": [
+    {
+      "SUM(severe_case)-alias": 5
+    }
+  ],
+  "D_SevereTube": [
+    {
+      "SUM(severe_case_tube)-alias": "%null%"
+    }
+  ],
+  "D_Thai": [
+    {
+      "SUM(case_in_country)-alias": 129
+    }
+  ],
+  "D_ThaiACM": [
+    {
+      "SUM(case_in_country)-alias": 4313
+    }
+  ],
+  "D_UpdateTime": [
+    {
+      "max_update_date-alias": "8/4/2021 3:12:01 PM"
+    }
+  ],
+  "D_Vac1": [
+    {
+      "SUM(vaccine_1st_dose_acm)-alias": "%null%"
+    }
+  ],
+  "D_Vac1Pop": [
+    {
+      "MIN(population)-alias": 72034815,
+      "SUM(vaccine_1st_dose)-alias": "%null%",
+      "AGG(vaccine_1st_dose_pop)-alias": "%null%"
+    }
+  ],
+  "D_Vac1Today": [
+    {
+      "SUM(vaccine_1st_dose)-alias": "%null%"
+    }
+  ],
+  "D_Vac2": [
+    {
+      "SUM(vaccine_2nd_dose_acm)-alias": "%null%"
+    }
+  ],
+  "D_Vac2Pop": [
+    {
+      "MIN(population)-alias": 72034815,
+      "SUM(vaccine_2nd_dose)-alias": "%null%",
+      "AGG(vaccine_2nd_dose_pop)-alias": "%null%"
+    }
+  ],
+  "D_Vac2Today": [
+    {
+      "SUM(vaccine_2nd_dose)-alias": "%null%"
+    }
+  ],
+  "D_VacDate": [
+    {
+      "AGG(max_date_vac)-alias": "12/28/2020"
+    }
+  ],
+  "D_Vac_Stack": [],
+  "D_Walkin": [
+    {
+      "SUM(case_walkin)-alias": 105
+    }
+  ],
+  "D_WalkinACM": [
+    {
+      "SUM(case_walkin)-alias": 2905
+    }
+  ]
+}

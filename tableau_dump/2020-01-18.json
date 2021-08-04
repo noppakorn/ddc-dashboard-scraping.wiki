@@ -1,0 +1,265 @@
+{
+  "D_ATK": [
+    {
+      "SUM(atk_new)-alias": "%null%"
+    }
+  ],
+  "D_ATKACM": [
+    {
+      "SUM(atk_new)-alias": "%null%"
+    }
+  ],
+  "D_Death": [
+    {
+      "SUM(death_new)-alias": 0
+    }
+  ],
+  "D_DeathACM": [
+    {
+      "SUM(death_new)-alias": 0
+    }
+  ],
+  "D_DeathPCT": [
+    {
+      "SUM(case_new)-alias": 2,
+      "SUM(death_new)-alias": 0,
+      "AGG(death_ratio)-alias": 0
+    }
+  ],
+  "D_DeathTL": [
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-12 00:00:00",
+      "DAY(txn_date)-alias": "January 12, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-13 00:00:00",
+      "DAY(txn_date)-alias": "January 13, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-14 00:00:00",
+      "DAY(txn_date)-alias": "January 14, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-15 00:00:00",
+      "DAY(txn_date)-alias": "January 15, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-16 00:00:00",
+      "DAY(txn_date)-alias": "January 16, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-17 00:00:00",
+      "DAY(txn_date)-alias": "January 17, 2020"
+    },
+    {
+      "SUM(death_new)-value": 0,
+      "SUM(death_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-18 00:00:00",
+      "DAY(txn_date)-alias": "January 18, 2020"
+    }
+  ],
+  "D_Hospital": [
+    {
+      "SUM(in_hospital)-alias": "%null%"
+    }
+  ],
+  "D_HospitalField": [
+    {
+      "SUM(in_hospital_field)-alias": "%null%"
+    }
+  ],
+  "D_Lab": [],
+  "D_Lab2": [],
+  "D_LabDate": [
+    {
+      "AGG(max_date_lab)-alias": ""
+    }
+  ],
+  "D_Medic": [
+    {
+      "SUM(in_medicate)-alias": "%null%"
+    }
+  ],
+  "D_New": [
+    {
+      "SUM(case_new)-alias": 0
+    }
+  ],
+  "D_NewACM": [
+    {
+      "SUM(case_new)-alias": 2
+    }
+  ],
+  "D_NewTL": [
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-01-12 00:00:00",
+      "DAY(txn_date)-alias": "January 12, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-13 00:00:00",
+      "DAY(txn_date)-alias": "January 13, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-14 00:00:00",
+      "DAY(txn_date)-alias": "January 14, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-15 00:00:00",
+      "DAY(txn_date)-alias": "January 15, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-16 00:00:00",
+      "DAY(txn_date)-alias": "January 16, 2020"
+    },
+    {
+      "SUM(case_new)-value": 1,
+      "SUM(case_new)-alias": 1,
+      "DAY(txn_date)-value": "2020-01-17 00:00:00",
+      "DAY(txn_date)-alias": "January 17, 2020"
+    },
+    {
+      "SUM(case_new)-value": 0,
+      "SUM(case_new)-alias": 0,
+      "DAY(txn_date)-value": "2020-01-18 00:00:00",
+      "DAY(txn_date)-alias": "January 18, 2020"
+    }
+  ],
+  "D_NonThai": [
+    {
+      "SUM(case_foreign)-alias": 0
+    }
+  ],
+  "D_NonThaiACM": [
+    {
+      "SUM(case_foreign)-alias": 0
+    }
+  ],
+  "D_Prison": [
+    {
+      "SUM(case_prison)-alias": 0
+    }
+  ],
+  "D_PrisonACM": [
+    {
+      "SUM(case_prison)-alias": 0
+    }
+  ],
+  "D_Proact": [
+    {
+      "SUM(case_proactive)-alias": 0
+    }
+  ],
+  "D_ProactACM": [
+    {
+      "SUM(case_proactive)-alias": 0
+    }
+  ],
+  "D_Recov": [
+    {
+      "SUM(recovered_new)-alias": "%null%"
+    }
+  ],
+  "D_RecovACM": [
+    {
+      "SUM(recovered_new)-alias": "%null%"
+    }
+  ],
+  "D_RecovL": [],
+  "D_Severe": [
+    {
+      "SUM(severe_case)-alias": "%null%"
+    }
+  ],
+  "D_SevereTube": [
+    {
+      "SUM(severe_case_tube)-alias": "%null%"
+    }
+  ],
+  "D_Thai": [
+    {
+      "SUM(case_in_country)-alias": 0
+    }
+  ],
+  "D_ThaiACM": [
+    {
+      "SUM(case_in_country)-alias": 2
+    }
+  ],
+  "D_UpdateTime": [
+    {
+      "max_update_date-alias": "8/4/2021 3:12:01 PM"
+    }
+  ],
+  "D_Vac1": [
+    {
+      "SUM(vaccine_1st_dose_acm)-alias": "%null%"
+    }
+  ],
+  "D_Vac1Pop": [
+    {
+      "MIN(population)-alias": 72034815,
+      "SUM(vaccine_1st_dose)-alias": "%null%",
+      "AGG(vaccine_1st_dose_pop)-alias": "%null%"
+    }
+  ],
+  "D_Vac1Today": [
+    {
+      "SUM(vaccine_1st_dose)-alias": "%null%"
+    }
+  ],
+  "D_Vac2": [
+    {
+      "SUM(vaccine_2nd_dose_acm)-alias": "%null%"
+    }
+  ],
+  "D_Vac2Pop": [
+    {
+      "MIN(population)-alias": 72034815,
+      "SUM(vaccine_2nd_dose)-alias": "%null%",
+      "AGG(vaccine_2nd_dose_pop)-alias": "%null%"
+    }
+  ],
+  "D_Vac2Today": [
+    {
+      "SUM(vaccine_2nd_dose)-alias": "%null%"
+    }
+  ],
+  "D_VacDate": [
+    {
+      "AGG(max_date_vac)-alias": "1/18/2020"
+    }
+  ],
+  "D_Vac_Stack": [],
+  "D_Walkin": [
+    {
+      "SUM(case_walkin)-alias": 0
+    }
+  ],
+  "D_WalkinACM": [
+    {
+      "SUM(case_walkin)-alias": 2
+    }
+  ]
+}
