@@ -1391,41 +1391,41 @@
   ],
   "D_UpdateTime": [
     {
-      "max_update_date-alias": "8/4/2021 12:12:04 PM"
+      "max_update_date-alias": "8/4/2021 3:12:01 PM"
     }
   ],
   "D_Vac1": [
     {
-      "SUM(vaccine_1st_dose_acm)-alias": 14001365
+      "SUM(vaccine_1st_dose_acm)-alias": 14002712
     }
   ],
   "D_Vac1Pop": [
     {
       "MIN(population)-alias": 72034815.0,
-      "SUM(vaccine_1st_dose)-alias": 14001365.0,
-      "AGG(vaccine_1st_dose_pop)-alias": 19.43694170659007
+      "SUM(vaccine_1st_dose)-alias": 14002712.0,
+      "AGG(vaccine_1st_dose_pop)-alias": 19.438811635734748
     }
   ],
   "D_Vac1Today": [
     {
-      "SUM(vaccine_1st_dose)-alias": 234910
+      "SUM(vaccine_1st_dose)-alias": 236143
     }
   ],
   "D_Vac2": [
     {
-      "SUM(vaccine_2nd_dose_acm)-alias": 4187089
+      "SUM(vaccine_2nd_dose_acm)-alias": 4187898
     }
   ],
   "D_Vac2Pop": [
     {
       "MIN(population)-alias": 72034815.0,
-      "SUM(vaccine_2nd_dose)-alias": 4187089.0,
-      "AGG(vaccine_2nd_dose_pop)-alias": 5.812590759065599
+      "SUM(vaccine_2nd_dose)-alias": 4187898.0,
+      "AGG(vaccine_2nd_dose_pop)-alias": 5.8137138271265085
     }
   ],
   "D_Vac2Today": [
     {
-      "SUM(vaccine_2nd_dose)-alias": 80251
+      "SUM(vaccine_2nd_dose)-alias": 80742
     }
   ],
   "D_VacDate": [
@@ -1844,22 +1844,22 @@
       "DAY(txn_date)-value": "2021-08-02 00:00:00",
       "DAY(txn_date)-alias": "August 2, 2021",
       "Measure Names-alias": "ได้รับวัคซีนเข็มที่ 2 สะสม",
-      "Measure Values-value": 4106838,
-      "Measure Values-alias": "4,106,838"
+      "Measure Values-value": 4107156,
+      "Measure Values-alias": "4,107,156"
     },
     {
       "DAY(txn_date)-value": "2021-08-03 00:00:00",
       "DAY(txn_date)-alias": "August 3, 2021",
       "Measure Names-alias": "ได้รับวัคซีนเข็มที่ 2 สะสม",
-      "Measure Values-value": 4187089,
-      "Measure Values-alias": "4,187,089"
+      "Measure Values-value": 4187898,
+      "Measure Values-alias": "4,187,898"
     },
     {
       "DAY(txn_date)-value": "2021-08-04 00:00:00",
       "DAY(txn_date)-alias": "August 4, 2021",
       "Measure Names-alias": "ได้รับวัคซีนเข็มที่ 2 สะสม",
-      "Measure Values-value": 4209280,
-      "Measure Values-alias": "4,209,280"
+      "Measure Values-value": 4228688,
+      "Measure Values-alias": "4,228,688"
     },
     {
       "DAY(txn_date)-value": "2021-06-05 00:00:00",
@@ -2271,22 +2271,22 @@
       "DAY(txn_date)-value": "2021-08-02 00:00:00",
       "DAY(txn_date)-alias": "August 2, 2021",
       "Measure Names-alias": "ได้รับวัคซีนเข็มที่ 1 สะสม",
-      "Measure Values-value": 13766455,
-      "Measure Values-alias": "13,766,455"
+      "Measure Values-value": 13766569,
+      "Measure Values-alias": "13,766,569"
     },
     {
       "DAY(txn_date)-value": "2021-08-03 00:00:00",
       "DAY(txn_date)-alias": "August 3, 2021",
       "Measure Names-alias": "ได้รับวัคซีนเข็มที่ 1 สะสม",
-      "Measure Values-value": 14001365,
-      "Measure Values-alias": "14,001,365"
+      "Measure Values-value": 14002712,
+      "Measure Values-alias": "14,002,712"
     },
     {
       "DAY(txn_date)-value": "2021-08-04 00:00:00",
       "DAY(txn_date)-alias": "August 4, 2021",
       "Measure Names-alias": "ได้รับวัคซีนเข็มที่ 1 สะสม",
-      "Measure Values-value": 14059491,
-      "Measure Values-alias": "14,059,491"
+      "Measure Values-value": 14109607,
+      "Measure Values-alias": "14,109,607"
     }
   ],
   "D_Walkin": [
