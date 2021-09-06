@@ -1766,7 +1766,7 @@
   ],
   "D_UpdateTime": [
     {
-      "max_update_date-alias": "9/6/2021 7:41:12 AM"
+      "max_update_date-alias": "9/6/2021 9:11:56 AM"
     }
   ],
   "D_Vac1Table": [
@@ -2417,8 +2417,8 @@
       "vaccine_plan_group-alias": "2"
     },
     {
-      "SUM(vaccine_total_acm)-value": 6065003,
-      "SUM(vaccine_total_acm)-alias": 6065003,
+      "SUM(vaccine_total_acm)-value": 6052444,
+      "SUM(vaccine_total_acm)-alias": 6052444,
       "DAY(txn_date)-value": "2021-08-22 00:00:00",
       "DAY(txn_date)-alias": "August 22, 2021",
       "vaccine_plan_group-alias": "2"
