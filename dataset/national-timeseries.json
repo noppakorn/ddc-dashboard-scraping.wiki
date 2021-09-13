@@ -17104,7 +17104,7 @@
     "cumulative_prison_cases": 62801,
     "new_recovered": 16304,
     "cumulative_recovered": 1248377,
-    "average_test": null,
-    "average_test_update_date": null
+    "average_test": 0.1802624023586378,
+    "average_test_update_date": "2021-09-07"
   }
 ]

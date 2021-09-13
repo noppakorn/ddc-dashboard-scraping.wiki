@@ -599,8 +599,37 @@
       "SUM(in_hospitel)-alias": 67869
     }
   ],
-  "D_Lab": [],
+  "D_Lab": [
+    {
+      "ATTR(txn_date)-alias": "9/7/2021",
+      "AGG(% ติดเฉลี่ย)-alias": 0.1802624023586378
+    }
+  ],
   "D_Lab2": [
+    {
+      "DAY(txn_date)-value": "2021-07-10 00:00:00",
+      "DAY(txn_date)-alias": "July 10, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1625264208283406,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1625264208283406
+    },
+    {
+      "DAY(txn_date)-value": "2021-07-11 00:00:00",
+      "DAY(txn_date)-alias": "July 11, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1628259253092607,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1628259253092607
+    },
+    {
+      "DAY(txn_date)-value": "2021-07-12 00:00:00",
+      "DAY(txn_date)-alias": "July 12, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1655037580120437,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1655037580120437
+    },
+    {
+      "DAY(txn_date)-value": "2021-07-13 00:00:00",
+      "DAY(txn_date)-alias": "July 13, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1541801951809517,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1541801951809517
+    },
     {
       "DAY(txn_date)-value": "2021-07-14 00:00:00",
       "DAY(txn_date)-alias": "July 14, 2021",
@@ -942,23 +971,11 @@
       "DAY(txn_date)-alias": "September 8, 2021",
       "AGG(% ติดเฉลี่ย)-value": 0.1812631380643246,
       "AGG(% ติดเฉลี่ย)-alias": 0.1812631380643246
-    },
-    {
-      "DAY(txn_date)-value": "2021-09-09 00:00:00",
-      "DAY(txn_date)-alias": "September 9, 2021",
-      "AGG(% ติดเฉลี่ย)-value": 0.1756159048499323,
-      "AGG(% ติดเฉลี่ย)-alias": 0.1756159048499323
-    },
-    {
-      "DAY(txn_date)-value": "2021-09-10 00:00:00",
-      "DAY(txn_date)-alias": "September 10, 2021",
-      "AGG(% ติดเฉลี่ย)-value": 0.1768859339661642,
-      "AGG(% ติดเฉลี่ย)-alias": 0.1768859339661642
     }
   ],
   "D_LabDate": [
     {
-      "AGG(max_date_lab)-alias": ""
+      "AGG(max_date_lab)-alias": "9/9/2021"
     }
   ],
   "D_Medic": [
