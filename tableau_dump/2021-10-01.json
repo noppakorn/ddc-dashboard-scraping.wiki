@@ -3025,8 +3025,8 @@
       "vaccine_plan_group-alias": "1"
     },
     {
-      "SUM(vaccine_total_acm)-value": 20830673,
-      "SUM(vaccine_total_acm)-alias": 20830673,
+      "SUM(vaccine_total_acm)-value": 20752038,
+      "SUM(vaccine_total_acm)-alias": 20752038,
       "DAY(txn_date)-value": "2021-08-23 00:00:00",
       "DAY(txn_date)-alias": "August 23, 2021",
       "vaccine_plan_group-alias": "1"
