@@ -1940,39 +1940,39 @@
   ],
   "D_UpdateTime": [
     {
-      "max_update_date-alias": "10/8/2021 7:06:52 AM"
+      "max_update_date-alias": "10/8/2021 7:45:43 AM"
     }
   ],
   "D_Vac1Table": [
     {
-      "SUM(vaccine_total_acm)-alias": 1554444,
+      "SUM(vaccine_total_acm)-alias": 1649999,
       "vaccine_plan_group-value": "3",
       "vaccine_plan_group-alias": "3"
     },
     {
-      "SUM(vaccine_total_acm)-alias": 21595916,
+      "SUM(vaccine_total_acm)-alias": 22460213,
       "vaccine_plan_group-value": "2",
       "vaccine_plan_group-alias": "2"
     },
     {
-      "SUM(vaccine_total_acm)-alias": 33505887,
+      "SUM(vaccine_total_acm)-alias": 34188488,
       "vaccine_plan_group-value": "1",
       "vaccine_plan_group-alias": "1"
     }
   ],
   "D_Vac1Table2": [
     {
-      "SUM(vaccine_total)-alias": 38777,
+      "SUM(vaccine_total)-alias": 43353,
       "vaccine_plan_group-value": "3",
       "vaccine_plan_group-alias": "3"
     },
     {
-      "SUM(vaccine_total)-alias": 433665,
+      "SUM(vaccine_total)-alias": 454491,
       "vaccine_plan_group-value": "2",
       "vaccine_plan_group-alias": "2"
     },
     {
-      "SUM(vaccine_total)-alias": 262362,
+      "SUM(vaccine_total)-alias": 413804,
       "vaccine_plan_group-value": "1",
       "vaccine_plan_group-alias": "1"
     }
@@ -1980,56 +1980,42 @@
   "D_Vac1Table3": [
     {
       "AVG(population)-alias": "72,034,815",
-      "SUM(vaccine_total_acm)-alias": 1554444,
+      "SUM(vaccine_total_acm)-alias": 1649999,
       "vaccine_plan_group-value": "3",
       "vaccine_plan_group-alias": "3",
       "AGG(vaccine_total_pop)-alias": "%null%"
     },
     {
       "AVG(population)-alias": "72,034,815",
-      "SUM(vaccine_total_acm)-alias": 21595916,
+      "SUM(vaccine_total_acm)-alias": 22460213,
       "vaccine_plan_group-value": "2",
       "vaccine_plan_group-alias": "2",
-      "AGG(vaccine_total_pop)-alias": 0.2997983128019417
+      "AGG(vaccine_total_pop)-alias": 0.3117966361126908
     },
     {
       "AVG(population)-alias": "72,034,815",
-      "SUM(vaccine_total_acm)-alias": 33505887,
+      "SUM(vaccine_total_acm)-alias": 34188488,
       "vaccine_plan_group-value": "1",
       "vaccine_plan_group-alias": "1",
-      "AGG(vaccine_total_pop)-alias": 0.4651346296926008
+      "AGG(vaccine_total_pop)-alias": 0.4746106171022998
     }
   ],
   "D_VacDate": [
     {
-      "AGG(max_date_vac)-alias": "10/5/2021"
+      "AGG(max_date_vac)-alias": "10/7/2021"
     }
   ],
   "D_VacT": [
     {
-      "SUM(vaccine_total_acm)-alias": 56656247
+      "SUM(vaccine_total_acm)-alias": 58298700
     }
   ],
   "D_VacT+": [
     {
-      "SUM(vaccine_total)-alias": 734804
+      "SUM(vaccine_total)-alias": 911648
     }
   ],
   "D_Vac_Stack": [
-    {
-      "SUM(vaccine_total_acm)-value": 186094,
-      "SUM(vaccine_total_acm)-alias": 186094,
-      "DAY(txn_date)-value": "2021-08-06 00:00:00",
-      "DAY(txn_date)-alias": "August 6, 2021",
-      "vaccine_plan_group-alias": "3"
-    },
-    {
-      "SUM(vaccine_total_acm)-value": 197184,
-      "SUM(vaccine_total_acm)-alias": 197184,
-      "DAY(txn_date)-value": "2021-08-07 00:00:00",
-      "DAY(txn_date)-alias": "August 7, 2021",
-      "vaccine_plan_group-alias": "3"
-    },
     {
       "SUM(vaccine_total_acm)-value": 221565,
       "SUM(vaccine_total_acm)-alias": 221565,
@@ -2444,18 +2430,18 @@
       "vaccine_plan_group-alias": "3"
     },
     {
-      "SUM(vaccine_total_acm)-value": 4406723,
-      "SUM(vaccine_total_acm)-alias": 4406723,
-      "DAY(txn_date)-value": "2021-08-06 00:00:00",
-      "DAY(txn_date)-alias": "August 6, 2021",
-      "vaccine_plan_group-alias": "2"
+      "SUM(vaccine_total_acm)-value": 1606646,
+      "SUM(vaccine_total_acm)-alias": 1606646,
+      "DAY(txn_date)-value": "2021-10-06 00:00:00",
+      "DAY(txn_date)-alias": "October 6, 2021",
+      "vaccine_plan_group-alias": "3"
     },
     {
-      "SUM(vaccine_total_acm)-value": 4438168,
-      "SUM(vaccine_total_acm)-alias": 4438168,
-      "DAY(txn_date)-value": "2021-08-07 00:00:00",
-      "DAY(txn_date)-alias": "August 7, 2021",
-      "vaccine_plan_group-alias": "2"
+      "SUM(vaccine_total_acm)-value": 1649999,
+      "SUM(vaccine_total_acm)-alias": 1649999,
+      "DAY(txn_date)-value": "2021-10-07 00:00:00",
+      "DAY(txn_date)-alias": "October 7, 2021",
+      "vaccine_plan_group-alias": "3"
     },
     {
       "SUM(vaccine_total_acm)-value": 4461861,
@@ -2871,18 +2857,18 @@
       "vaccine_plan_group-alias": "2"
     },
     {
-      "SUM(vaccine_total_acm)-value": 15687291,
-      "SUM(vaccine_total_acm)-alias": 15687291,
-      "DAY(txn_date)-value": "2021-08-06 00:00:00",
-      "DAY(txn_date)-alias": "August 6, 2021",
-      "vaccine_plan_group-alias": "1"
+      "SUM(vaccine_total_acm)-value": 22005722,
+      "SUM(vaccine_total_acm)-alias": 22005722,
+      "DAY(txn_date)-value": "2021-10-06 00:00:00",
+      "DAY(txn_date)-alias": "October 6, 2021",
+      "vaccine_plan_group-alias": "2"
     },
     {
-      "SUM(vaccine_total_acm)-value": 15843283,
-      "SUM(vaccine_total_acm)-alias": 15843283,
-      "DAY(txn_date)-value": "2021-08-07 00:00:00",
-      "DAY(txn_date)-alias": "August 7, 2021",
-      "vaccine_plan_group-alias": "1"
+      "SUM(vaccine_total_acm)-value": 22460213,
+      "SUM(vaccine_total_acm)-alias": 22460213,
+      "DAY(txn_date)-value": "2021-10-07 00:00:00",
+      "DAY(txn_date)-alias": "October 7, 2021",
+      "vaccine_plan_group-alias": "2"
     },
     {
       "SUM(vaccine_total_acm)-value": 15986354,
@@ -3295,6 +3281,20 @@
       "SUM(vaccine_total_acm)-alias": 33505887,
       "DAY(txn_date)-value": "2021-10-05 00:00:00",
       "DAY(txn_date)-alias": "October 5, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 33774684,
+      "SUM(vaccine_total_acm)-alias": 33774684,
+      "DAY(txn_date)-value": "2021-10-06 00:00:00",
+      "DAY(txn_date)-alias": "October 6, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 34188488,
+      "SUM(vaccine_total_acm)-alias": 34188488,
+      "DAY(txn_date)-value": "2021-10-07 00:00:00",
+      "DAY(txn_date)-alias": "October 7, 2021",
       "vaccine_plan_group-alias": "1"
     }
   ],
