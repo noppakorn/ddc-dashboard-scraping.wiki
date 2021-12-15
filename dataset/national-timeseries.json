@@ -19682,5 +19682,33 @@
     "cumulative_recovered": 2106144,
     "average_test": 0.0699750290919904,
     "average_test_update_date": "2021-12-11"
+  },
+  {
+    "date": "2021-12-15",
+    "new_cases": 3370,
+    "cumulative_cases": 2178276,
+    "new_deaths": 29,
+    "cumulative_deaths": 21260,
+    "new_atk_cases": 1348,
+    "cumulative_atk_cases": 362825,
+    "hospitalized": 46315,
+    "in_hospital": 23129,
+    "in_hospital_field": 23186,
+    "severe_cases": 1018,
+    "severe_cases_tube": 277,
+    "new_walkin_cases": 3161,
+    "cumulative_walkin_cases": 1767681,
+    "new_proactive_cases": 78,
+    "cumulative_proactive_cases": 317314,
+    "new_thai_cases": 3350,
+    "cumulative_thai_cases": 2171169,
+    "new_foreign_cases": 20,
+    "cumulative_foreign_cases": 7107,
+    "new_prison_cases": 111,
+    "cumulative_prison_cases": 86174,
+    "new_recovered": 4557,
+    "cumulative_recovered": 2110701,
+    "average_test": 0.0702044706465982,
+    "average_test_update_date": "2021-12-12"
   }
 ]
