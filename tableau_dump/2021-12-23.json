@@ -1,0 +1,3311 @@
+{
+  "D_ATK": [
+    {
+      "SUM(atk_new)-alias": 635
+    }
+  ],
+  "D_ATKACM": [
+    {
+      "SUM(atk_new)-alias": 369301
+    }
+  ],
+  "D_Death": [
+    {
+      "SUM(death_new)-alias": 30
+    }
+  ],
+  "D_DeathACM": [
+    {
+      "SUM(death_new)-alias": 21501
+    }
+  ],
+  "D_DeathPCT": [
+    {
+      "SUM(case_new)-alias": 2202001.0,
+      "SUM(death_new)-alias": 21501.0,
+      "AGG(death_ratio)-alias": 0.9764300742824368
+    }
+  ],
+  "D_DeathTL": [
+    {
+      "SUM(death_new)-value": 132,
+      "SUM(death_new)-alias": 132,
+      "DAY(txn_date)-value": "2021-09-24 00:00:00",
+      "DAY(txn_date)-alias": "September 24, 2021"
+    },
+    {
+      "SUM(death_new)-value": 127,
+      "SUM(death_new)-alias": 127,
+      "DAY(txn_date)-value": "2021-09-25 00:00:00",
+      "DAY(txn_date)-alias": "September 25, 2021"
+    },
+    {
+      "SUM(death_new)-value": 125,
+      "SUM(death_new)-alias": 125,
+      "DAY(txn_date)-value": "2021-09-26 00:00:00",
+      "DAY(txn_date)-alias": "September 26, 2021"
+    },
+    {
+      "SUM(death_new)-value": 101,
+      "SUM(death_new)-alias": 101,
+      "DAY(txn_date)-value": "2021-09-27 00:00:00",
+      "DAY(txn_date)-alias": "September 27, 2021"
+    },
+    {
+      "SUM(death_new)-value": 129,
+      "SUM(death_new)-alias": 129,
+      "DAY(txn_date)-value": "2021-09-28 00:00:00",
+      "DAY(txn_date)-alias": "September 28, 2021"
+    },
+    {
+      "SUM(death_new)-value": 122,
+      "SUM(death_new)-alias": 122,
+      "DAY(txn_date)-value": "2021-09-29 00:00:00",
+      "DAY(txn_date)-alias": "September 29, 2021"
+    },
+    {
+      "SUM(death_new)-value": 107,
+      "SUM(death_new)-alias": 107,
+      "DAY(txn_date)-value": "2021-09-30 00:00:00",
+      "DAY(txn_date)-alias": "September 30, 2021"
+    },
+    {
+      "SUM(death_new)-value": 123,
+      "SUM(death_new)-alias": 123,
+      "DAY(txn_date)-value": "2021-10-01 00:00:00",
+      "DAY(txn_date)-alias": "October 1, 2021"
+    },
+    {
+      "SUM(death_new)-value": 87,
+      "SUM(death_new)-alias": 87,
+      "DAY(txn_date)-value": "2021-10-02 00:00:00",
+      "DAY(txn_date)-alias": "October 2, 2021"
+    },
+    {
+      "SUM(death_new)-value": 77,
+      "SUM(death_new)-alias": 77,
+      "DAY(txn_date)-value": "2021-10-03 00:00:00",
+      "DAY(txn_date)-alias": "October 3, 2021"
+    },
+    {
+      "SUM(death_new)-value": 97,
+      "SUM(death_new)-alias": 97,
+      "DAY(txn_date)-value": "2021-10-04 00:00:00",
+      "DAY(txn_date)-alias": "October 4, 2021"
+    },
+    {
+      "SUM(death_new)-value": 92,
+      "SUM(death_new)-alias": 92,
+      "DAY(txn_date)-value": "2021-10-05 00:00:00",
+      "DAY(txn_date)-alias": "October 5, 2021"
+    },
+    {
+      "SUM(death_new)-value": 102,
+      "SUM(death_new)-alias": 102,
+      "DAY(txn_date)-value": "2021-10-06 00:00:00",
+      "DAY(txn_date)-alias": "October 6, 2021"
+    },
+    {
+      "SUM(death_new)-value": 113,
+      "SUM(death_new)-alias": 113,
+      "DAY(txn_date)-value": "2021-10-07 00:00:00",
+      "DAY(txn_date)-alias": "October 7, 2021"
+    },
+    {
+      "SUM(death_new)-value": 116,
+      "SUM(death_new)-alias": 116,
+      "DAY(txn_date)-value": "2021-10-08 00:00:00",
+      "DAY(txn_date)-alias": "October 8, 2021"
+    },
+    {
+      "SUM(death_new)-value": 73,
+      "SUM(death_new)-alias": 73,
+      "DAY(txn_date)-value": "2021-10-09 00:00:00",
+      "DAY(txn_date)-alias": "October 9, 2021"
+    },
+    {
+      "SUM(death_new)-value": 84,
+      "SUM(death_new)-alias": 84,
+      "DAY(txn_date)-value": "2021-10-10 00:00:00",
+      "DAY(txn_date)-alias": "October 10, 2021"
+    },
+    {
+      "SUM(death_new)-value": 60,
+      "SUM(death_new)-alias": 60,
+      "DAY(txn_date)-value": "2021-10-11 00:00:00",
+      "DAY(txn_date)-alias": "October 11, 2021"
+    },
+    {
+      "SUM(death_new)-value": 84,
+      "SUM(death_new)-alias": 84,
+      "DAY(txn_date)-value": "2021-10-12 00:00:00",
+      "DAY(txn_date)-alias": "October 12, 2021"
+    },
+    {
+      "SUM(death_new)-value": 82,
+      "SUM(death_new)-alias": 82,
+      "DAY(txn_date)-value": "2021-10-13 00:00:00",
+      "DAY(txn_date)-alias": "October 13, 2021"
+    },
+    {
+      "SUM(death_new)-value": 112,
+      "SUM(death_new)-alias": 112,
+      "DAY(txn_date)-value": "2021-10-14 00:00:00",
+      "DAY(txn_date)-alias": "October 14, 2021"
+    },
+    {
+      "SUM(death_new)-value": 94,
+      "SUM(death_new)-alias": 94,
+      "DAY(txn_date)-value": "2021-10-15 00:00:00",
+      "DAY(txn_date)-alias": "October 15, 2021"
+    },
+    {
+      "SUM(death_new)-value": 82,
+      "SUM(death_new)-alias": 82,
+      "DAY(txn_date)-value": "2021-10-16 00:00:00",
+      "DAY(txn_date)-alias": "October 16, 2021"
+    },
+    {
+      "SUM(death_new)-value": 68,
+      "SUM(death_new)-alias": 68,
+      "DAY(txn_date)-value": "2021-10-17 00:00:00",
+      "DAY(txn_date)-alias": "October 17, 2021"
+    },
+    {
+      "SUM(death_new)-value": 63,
+      "SUM(death_new)-alias": 63,
+      "DAY(txn_date)-value": "2021-10-18 00:00:00",
+      "DAY(txn_date)-alias": "October 18, 2021"
+    },
+    {
+      "SUM(death_new)-value": 71,
+      "SUM(death_new)-alias": 71,
+      "DAY(txn_date)-value": "2021-10-19 00:00:00",
+      "DAY(txn_date)-alias": "October 19, 2021"
+    },
+    {
+      "SUM(death_new)-value": 79,
+      "SUM(death_new)-alias": 79,
+      "DAY(txn_date)-value": "2021-10-20 00:00:00",
+      "DAY(txn_date)-alias": "October 20, 2021"
+    },
+    {
+      "SUM(death_new)-value": 73,
+      "SUM(death_new)-alias": 73,
+      "DAY(txn_date)-value": "2021-10-21 00:00:00",
+      "DAY(txn_date)-alias": "October 21, 2021"
+    },
+    {
+      "SUM(death_new)-value": 66,
+      "SUM(death_new)-alias": 66,
+      "DAY(txn_date)-value": "2021-10-22 00:00:00",
+      "DAY(txn_date)-alias": "October 22, 2021"
+    },
+    {
+      "SUM(death_new)-value": 74,
+      "SUM(death_new)-alias": 74,
+      "DAY(txn_date)-value": "2021-10-23 00:00:00",
+      "DAY(txn_date)-alias": "October 23, 2021"
+    },
+    {
+      "SUM(death_new)-value": 56,
+      "SUM(death_new)-alias": 56,
+      "DAY(txn_date)-value": "2021-10-24 00:00:00",
+      "DAY(txn_date)-alias": "October 24, 2021"
+    },
+    {
+      "SUM(death_new)-value": 44,
+      "SUM(death_new)-alias": 44,
+      "DAY(txn_date)-value": "2021-10-25 00:00:00",
+      "DAY(txn_date)-alias": "October 25, 2021"
+    },
+    {
+      "SUM(death_new)-value": 66,
+      "SUM(death_new)-alias": 66,
+      "DAY(txn_date)-value": "2021-10-26 00:00:00",
+      "DAY(txn_date)-alias": "October 26, 2021"
+    },
+    {
+      "SUM(death_new)-value": 57,
+      "SUM(death_new)-alias": 57,
+      "DAY(txn_date)-value": "2021-10-27 00:00:00",
+      "DAY(txn_date)-alias": "October 27, 2021"
+    },
+    {
+      "SUM(death_new)-value": 84,
+      "SUM(death_new)-alias": 84,
+      "DAY(txn_date)-value": "2021-10-28 00:00:00",
+      "DAY(txn_date)-alias": "October 28, 2021"
+    },
+    {
+      "SUM(death_new)-value": 64,
+      "SUM(death_new)-alias": 64,
+      "DAY(txn_date)-value": "2021-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2021"
+    },
+    {
+      "SUM(death_new)-value": 88,
+      "SUM(death_new)-alias": 88,
+      "DAY(txn_date)-value": "2021-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2021"
+    },
+    {
+      "SUM(death_new)-value": 47,
+      "SUM(death_new)-alias": 47,
+      "DAY(txn_date)-value": "2021-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2021"
+    },
+    {
+      "SUM(death_new)-value": 55,
+      "SUM(death_new)-alias": 55,
+      "DAY(txn_date)-value": "2021-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2021"
+    },
+    {
+      "SUM(death_new)-value": 78,
+      "SUM(death_new)-alias": 78,
+      "DAY(txn_date)-value": "2021-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2021"
+    },
+    {
+      "SUM(death_new)-value": 56,
+      "SUM(death_new)-alias": 56,
+      "DAY(txn_date)-value": "2021-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2021"
+    },
+    {
+      "SUM(death_new)-value": 68,
+      "SUM(death_new)-alias": 68,
+      "DAY(txn_date)-value": "2021-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2021"
+    },
+    {
+      "SUM(death_new)-value": 80,
+      "SUM(death_new)-alias": 80,
+      "DAY(txn_date)-value": "2021-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2021"
+    },
+    {
+      "SUM(death_new)-value": 69,
+      "SUM(death_new)-alias": 69,
+      "DAY(txn_date)-value": "2021-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2021"
+    },
+    {
+      "SUM(death_new)-value": 53,
+      "SUM(death_new)-alias": 53,
+      "DAY(txn_date)-value": "2021-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2021"
+    },
+    {
+      "SUM(death_new)-value": 39,
+      "SUM(death_new)-alias": 39,
+      "DAY(txn_date)-value": "2021-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2021"
+    },
+    {
+      "SUM(death_new)-value": 61,
+      "SUM(death_new)-alias": 61,
+      "DAY(txn_date)-value": "2021-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2021"
+    },
+    {
+      "SUM(death_new)-value": 62,
+      "SUM(death_new)-alias": 62,
+      "DAY(txn_date)-value": "2021-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2021"
+    },
+    {
+      "SUM(death_new)-value": 57,
+      "SUM(death_new)-alias": 57,
+      "DAY(txn_date)-value": "2021-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2021"
+    },
+    {
+      "SUM(death_new)-value": 51,
+      "SUM(death_new)-alias": 51,
+      "DAY(txn_date)-value": "2021-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2021"
+    },
+    {
+      "SUM(death_new)-value": 55,
+      "SUM(death_new)-alias": 55,
+      "DAY(txn_date)-value": "2021-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2021"
+    },
+    {
+      "SUM(death_new)-value": 47,
+      "SUM(death_new)-alias": 47,
+      "DAY(txn_date)-value": "2021-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2021"
+    },
+    {
+      "SUM(death_new)-value": 45,
+      "SUM(death_new)-alias": 45,
+      "DAY(txn_date)-value": "2021-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2021"
+    },
+    {
+      "SUM(death_new)-value": 62,
+      "SUM(death_new)-alias": 62,
+      "DAY(txn_date)-value": "2021-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2021"
+    },
+    {
+      "SUM(death_new)-value": 56,
+      "SUM(death_new)-alias": 56,
+      "DAY(txn_date)-value": "2021-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2021"
+    },
+    {
+      "SUM(death_new)-value": 55,
+      "SUM(death_new)-alias": 55,
+      "DAY(txn_date)-value": "2021-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2021"
+    },
+    {
+      "SUM(death_new)-value": 51,
+      "SUM(death_new)-alias": 51,
+      "DAY(txn_date)-value": "2021-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2021"
+    },
+    {
+      "SUM(death_new)-value": 53,
+      "SUM(death_new)-alias": 53,
+      "DAY(txn_date)-value": "2021-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2021"
+    },
+    {
+      "SUM(death_new)-value": 29,
+      "SUM(death_new)-alias": 29,
+      "DAY(txn_date)-value": "2021-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2021"
+    },
+    {
+      "SUM(death_new)-value": 49,
+      "SUM(death_new)-alias": 49,
+      "DAY(txn_date)-value": "2021-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2021"
+    },
+    {
+      "SUM(death_new)-value": 53,
+      "SUM(death_new)-alias": 53,
+      "DAY(txn_date)-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2021"
+    },
+    {
+      "SUM(death_new)-value": 55,
+      "SUM(death_new)-alias": 55,
+      "DAY(txn_date)-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2021"
+    },
+    {
+      "SUM(death_new)-value": 37,
+      "SUM(death_new)-alias": 37,
+      "DAY(txn_date)-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2021"
+    },
+    {
+      "SUM(death_new)-value": 64,
+      "SUM(death_new)-alias": 64,
+      "DAY(txn_date)-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2021"
+    },
+    {
+      "SUM(death_new)-value": 32,
+      "SUM(death_new)-alias": 32,
+      "DAY(txn_date)-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2021"
+    },
+    {
+      "SUM(death_new)-value": 30,
+      "SUM(death_new)-alias": 30,
+      "DAY(txn_date)-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2021"
+    },
+    {
+      "SUM(death_new)-value": 27,
+      "SUM(death_new)-alias": 27,
+      "DAY(txn_date)-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2021"
+    },
+    {
+      "SUM(death_new)-value": 37,
+      "SUM(death_new)-alias": 37,
+      "DAY(txn_date)-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2021"
+    },
+    {
+      "SUM(death_new)-value": 43,
+      "SUM(death_new)-alias": 43,
+      "DAY(txn_date)-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2021"
+    },
+    {
+      "SUM(death_new)-value": 33,
+      "SUM(death_new)-alias": 33,
+      "DAY(txn_date)-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2021"
+    },
+    {
+      "SUM(death_new)-value": 33,
+      "SUM(death_new)-alias": 33,
+      "DAY(txn_date)-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2021"
+    },
+    {
+      "SUM(death_new)-value": 37,
+      "SUM(death_new)-alias": 37,
+      "DAY(txn_date)-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2021"
+    },
+    {
+      "SUM(death_new)-value": 27,
+      "SUM(death_new)-alias": 27,
+      "DAY(txn_date)-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2021"
+    },
+    {
+      "SUM(death_new)-value": 22,
+      "SUM(death_new)-alias": 22,
+      "DAY(txn_date)-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2021"
+    },
+    {
+      "SUM(death_new)-value": 31,
+      "SUM(death_new)-alias": 31,
+      "DAY(txn_date)-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2021"
+    },
+    {
+      "SUM(death_new)-value": 38,
+      "SUM(death_new)-alias": 38,
+      "DAY(txn_date)-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2021"
+    },
+    {
+      "SUM(death_new)-value": 49,
+      "SUM(death_new)-alias": 49,
+      "DAY(txn_date)-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2021"
+    },
+    {
+      "SUM(death_new)-value": 28,
+      "SUM(death_new)-alias": 28,
+      "DAY(txn_date)-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2021"
+    },
+    {
+      "SUM(death_new)-value": 39,
+      "SUM(death_new)-alias": 39,
+      "DAY(txn_date)-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2021"
+    },
+    {
+      "SUM(death_new)-value": 20,
+      "SUM(death_new)-alias": 20,
+      "DAY(txn_date)-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2021"
+    },
+    {
+      "SUM(death_new)-value": 23,
+      "SUM(death_new)-alias": 23,
+      "DAY(txn_date)-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2021"
+    },
+    {
+      "SUM(death_new)-value": 37,
+      "SUM(death_new)-alias": 37,
+      "DAY(txn_date)-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2021"
+    },
+    {
+      "SUM(death_new)-value": 29,
+      "SUM(death_new)-alias": 29,
+      "DAY(txn_date)-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2021"
+    },
+    {
+      "SUM(death_new)-value": 26,
+      "SUM(death_new)-alias": 26,
+      "DAY(txn_date)-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2021"
+    },
+    {
+      "SUM(death_new)-value": 41,
+      "SUM(death_new)-alias": 41,
+      "DAY(txn_date)-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2021"
+    },
+    {
+      "SUM(death_new)-value": 28,
+      "SUM(death_new)-alias": 28,
+      "DAY(txn_date)-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2021"
+    },
+    {
+      "SUM(death_new)-value": 22,
+      "SUM(death_new)-alias": 22,
+      "DAY(txn_date)-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2021"
+    },
+    {
+      "SUM(death_new)-value": 31,
+      "SUM(death_new)-alias": 31,
+      "DAY(txn_date)-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2021"
+    },
+    {
+      "SUM(death_new)-value": 32,
+      "SUM(death_new)-alias": 32,
+      "DAY(txn_date)-value": "2021-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2021"
+    },
+    {
+      "SUM(death_new)-value": 31,
+      "SUM(death_new)-alias": 31,
+      "DAY(txn_date)-value": "2021-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2021"
+    },
+    {
+      "SUM(death_new)-value": 30,
+      "SUM(death_new)-alias": 30,
+      "DAY(txn_date)-value": "2021-12-23 00:00:00",
+      "DAY(txn_date)-alias": "December 23, 2021"
+    }
+  ],
+  "D_HFieldOth": [
+    {
+      "AGG(in_hfield_oth)-alias": 930
+    }
+  ],
+  "D_HICI": [
+    {
+      "SUM(in_hici)-alias": 912
+    }
+  ],
+  "D_Hospital": [
+    {
+      "SUM(in_hospital)-alias": 19829
+    }
+  ],
+  "D_HospitalField": [
+    {
+      "SUM(in_hospital_field)-alias": 18485
+    }
+  ],
+  "D_Hospitel": [
+    {
+      "SUM(in_hospitel)-alias": 16643
+    }
+  ],
+  "D_Lab": [
+    {
+      "ATTR(txn_date)-alias": "12/20/2021",
+      "AGG(% ติดเฉลี่ย)-alias": 0.0541314169712967
+    }
+  ],
+  "D_Lab2": [
+    {
+      "DAY(txn_date)-value": "2021-10-22 00:00:00",
+      "DAY(txn_date)-alias": "October 22, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1396672529405515,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1396672529405515
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-23 00:00:00",
+      "DAY(txn_date)-alias": "October 23, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1355512441936237,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1355512441936237
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-24 00:00:00",
+      "DAY(txn_date)-alias": "October 24, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1346610322452099,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1346610322452099
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-25 00:00:00",
+      "DAY(txn_date)-alias": "October 25, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1317903176017414,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1317903176017414
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-26 00:00:00",
+      "DAY(txn_date)-alias": "October 26, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1363557025827589,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1363557025827589
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-27 00:00:00",
+      "DAY(txn_date)-alias": "October 27, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1341114388826099,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1341114388826099
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-28 00:00:00",
+      "DAY(txn_date)-alias": "October 28, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1358064983440263,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1358064983440263
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1327251477807932,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1327251477807932
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1324391723302894,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1324391723302894
+    },
+    {
+      "DAY(txn_date)-value": "2021-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1279624800383492,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1279624800383492
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1246872847449056,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1246872847449056
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.119912046876416,
+      "AGG(% ติดเฉลี่ย)-alias": 0.119912046876416
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.117026229030385,
+      "AGG(% ติดเฉลี่ย)-alias": 0.117026229030385
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1145009663426336,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1145009663426336
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1146228563875343,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1146228563875343
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1131313179221092,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1131313179221092
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1155258527106405,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1155258527106405
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1144029460263076,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1144029460263076
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1148476363226957,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1148476363226957
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1149296907115625,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1149296907115625
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1131994254266613,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1131994254266613
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1096312077979479,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1096312077979479
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1065656167520968,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1065656167520968
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1034428776615092,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1034428776615092
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1042763982991393,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1042763982991393
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1050839729946851,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1050839729946851
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.1008830923591262,
+      "AGG(% ติดเฉลี่ย)-alias": 0.1008830923591262
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.095485740096476,
+      "AGG(% ติดเฉลี่ย)-alias": 0.095485740096476
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0938102382571406,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0938102382571406
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0937274225940102,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0937274225940102
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0911138892107419,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0911138892107419
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.091991939500416,
+      "AGG(% ติดเฉลี่ย)-alias": 0.091991939500416
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0888639036945884,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0888639036945884
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0915029973713074,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0915029973713074
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0897818775854854,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0897818775854854
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0882449452370946,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0882449452370946
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0851279088328093,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0851279088328093
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0873322771741804,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0873322771741804
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0834562544349045,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0834562544349045
+    },
+    {
+      "DAY(txn_date)-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0812321386780923,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0812321386780923
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0766325177255944,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0766325177255944
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0774093519192895,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0774093519192895
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0778162460871869,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0778162460871869
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0809412429911531,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0809412429911531
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0786980666978632,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0786980666978632
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0778885219925664,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0778885219925664
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0770507270035091,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0770507270035091
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0769204079944966,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0769204079944966
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0727099301384371,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0727099301384371
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0717685900118441,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0717685900118441
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0689373664453061,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0689373664453061
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0692153942509714,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0692153942509714
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0677944467822041,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0677944467822041
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0658211938228139,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0658211938228139
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0638295243568761,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0638295243568761
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0649900126378434,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0649900126378434
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0614865280475627,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0614865280475627
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0565768315763696,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0565768315763696
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0545005301588409,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0545005301588409
+    },
+    {
+      "DAY(txn_date)-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2021",
+      "AGG(% ติดเฉลี่ย)-value": 0.0541314169712967,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0541314169712967
+    }
+  ],
+  "D_LabDate": [
+    {
+      "AGG(max_date_lab)-alias": "12/22/2021"
+    }
+  ],
+  "D_Medic": [
+    {
+      "SUM(in_medicate)-alias": 38314
+    }
+  ],
+  "D_New": [
+    {
+      "SUM(case_new)-alias": 2940
+    }
+  ],
+  "D_NewACM": [
+    {
+      "SUM(case_new)-alias": 2202001
+    }
+  ],
+  "D_NewTL": [
+    {
+      "SUM(case_new)-value": 12697,
+      "SUM(case_new)-alias": 12697,
+      "DAY(txn_date)-value": "2021-09-24 00:00:00",
+      "DAY(txn_date)-alias": "September 24, 2021"
+    },
+    {
+      "SUM(case_new)-value": 11975,
+      "SUM(case_new)-alias": 11975,
+      "DAY(txn_date)-value": "2021-09-25 00:00:00",
+      "DAY(txn_date)-alias": "September 25, 2021"
+    },
+    {
+      "SUM(case_new)-value": 12353,
+      "SUM(case_new)-alias": 12353,
+      "DAY(txn_date)-value": "2021-09-26 00:00:00",
+      "DAY(txn_date)-alias": "September 26, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10288,
+      "SUM(case_new)-alias": 10288,
+      "DAY(txn_date)-value": "2021-09-27 00:00:00",
+      "DAY(txn_date)-alias": "September 27, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9489,
+      "SUM(case_new)-alias": 9489,
+      "DAY(txn_date)-value": "2021-09-28 00:00:00",
+      "DAY(txn_date)-alias": "September 28, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10414,
+      "SUM(case_new)-alias": 10414,
+      "DAY(txn_date)-value": "2021-09-29 00:00:00",
+      "DAY(txn_date)-alias": "September 29, 2021"
+    },
+    {
+      "SUM(case_new)-value": 11645,
+      "SUM(case_new)-alias": 11645,
+      "DAY(txn_date)-value": "2021-09-30 00:00:00",
+      "DAY(txn_date)-alias": "September 30, 2021"
+    },
+    {
+      "SUM(case_new)-value": 11754,
+      "SUM(case_new)-alias": 11754,
+      "DAY(txn_date)-value": "2021-10-01 00:00:00",
+      "DAY(txn_date)-alias": "October 1, 2021"
+    },
+    {
+      "SUM(case_new)-value": 11376,
+      "SUM(case_new)-alias": 11376,
+      "DAY(txn_date)-value": "2021-10-02 00:00:00",
+      "DAY(txn_date)-alias": "October 2, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10828,
+      "SUM(case_new)-alias": 10828,
+      "DAY(txn_date)-value": "2021-10-03 00:00:00",
+      "DAY(txn_date)-alias": "October 3, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9930,
+      "SUM(case_new)-alias": 9930,
+      "DAY(txn_date)-value": "2021-10-04 00:00:00",
+      "DAY(txn_date)-alias": "October 4, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9869,
+      "SUM(case_new)-alias": 9869,
+      "DAY(txn_date)-value": "2021-10-05 00:00:00",
+      "DAY(txn_date)-alias": "October 5, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9866,
+      "SUM(case_new)-alias": 9866,
+      "DAY(txn_date)-value": "2021-10-06 00:00:00",
+      "DAY(txn_date)-alias": "October 6, 2021"
+    },
+    {
+      "SUM(case_new)-value": 11200,
+      "SUM(case_new)-alias": 11200,
+      "DAY(txn_date)-value": "2021-10-07 00:00:00",
+      "DAY(txn_date)-alias": "October 7, 2021"
+    },
+    {
+      "SUM(case_new)-value": 11140,
+      "SUM(case_new)-alias": 11140,
+      "DAY(txn_date)-value": "2021-10-08 00:00:00",
+      "DAY(txn_date)-alias": "October 8, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10630,
+      "SUM(case_new)-alias": 10630,
+      "DAY(txn_date)-value": "2021-10-09 00:00:00",
+      "DAY(txn_date)-alias": "October 9, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10817,
+      "SUM(case_new)-alias": 10817,
+      "DAY(txn_date)-value": "2021-10-10 00:00:00",
+      "DAY(txn_date)-alias": "October 10, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10035,
+      "SUM(case_new)-alias": 10035,
+      "DAY(txn_date)-value": "2021-10-11 00:00:00",
+      "DAY(txn_date)-alias": "October 11, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9445,
+      "SUM(case_new)-alias": 9445,
+      "DAY(txn_date)-value": "2021-10-12 00:00:00",
+      "DAY(txn_date)-alias": "October 12, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10064,
+      "SUM(case_new)-alias": 10064,
+      "DAY(txn_date)-value": "2021-10-13 00:00:00",
+      "DAY(txn_date)-alias": "October 13, 2021"
+    },
+    {
+      "SUM(case_new)-value": 11276,
+      "SUM(case_new)-alias": 11276,
+      "DAY(txn_date)-value": "2021-10-14 00:00:00",
+      "DAY(txn_date)-alias": "October 14, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10486,
+      "SUM(case_new)-alias": 10486,
+      "DAY(txn_date)-value": "2021-10-15 00:00:00",
+      "DAY(txn_date)-alias": "October 15, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10648,
+      "SUM(case_new)-alias": 10648,
+      "DAY(txn_date)-value": "2021-10-16 00:00:00",
+      "DAY(txn_date)-alias": "October 16, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10863,
+      "SUM(case_new)-alias": 10863,
+      "DAY(txn_date)-value": "2021-10-17 00:00:00",
+      "DAY(txn_date)-alias": "October 17, 2021"
+    },
+    {
+      "SUM(case_new)-value": 10111,
+      "SUM(case_new)-alias": 10111,
+      "DAY(txn_date)-value": "2021-10-18 00:00:00",
+      "DAY(txn_date)-alias": "October 18, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9122,
+      "SUM(case_new)-alias": 9122,
+      "DAY(txn_date)-value": "2021-10-19 00:00:00",
+      "DAY(txn_date)-alias": "October 19, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8918,
+      "SUM(case_new)-alias": 8918,
+      "DAY(txn_date)-value": "2021-10-20 00:00:00",
+      "DAY(txn_date)-alias": "October 20, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9727,
+      "SUM(case_new)-alias": 9727,
+      "DAY(txn_date)-value": "2021-10-21 00:00:00",
+      "DAY(txn_date)-alias": "October 21, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9809,
+      "SUM(case_new)-alias": 9809,
+      "DAY(txn_date)-value": "2021-10-22 00:00:00",
+      "DAY(txn_date)-alias": "October 22, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9743,
+      "SUM(case_new)-alias": 9743,
+      "DAY(txn_date)-value": "2021-10-23 00:00:00",
+      "DAY(txn_date)-alias": "October 23, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9351,
+      "SUM(case_new)-alias": 9351,
+      "DAY(txn_date)-value": "2021-10-24 00:00:00",
+      "DAY(txn_date)-alias": "October 24, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8675,
+      "SUM(case_new)-alias": 8675,
+      "DAY(txn_date)-value": "2021-10-25 00:00:00",
+      "DAY(txn_date)-alias": "October 25, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7706,
+      "SUM(case_new)-alias": 7706,
+      "DAY(txn_date)-value": "2021-10-26 00:00:00",
+      "DAY(txn_date)-alias": "October 26, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8452,
+      "SUM(case_new)-alias": 8452,
+      "DAY(txn_date)-value": "2021-10-27 00:00:00",
+      "DAY(txn_date)-alias": "October 27, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9658,
+      "SUM(case_new)-alias": 9658,
+      "DAY(txn_date)-value": "2021-10-28 00:00:00",
+      "DAY(txn_date)-alias": "October 28, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8968,
+      "SUM(case_new)-alias": 8968,
+      "DAY(txn_date)-value": "2021-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2021"
+    },
+    {
+      "SUM(case_new)-value": 9224,
+      "SUM(case_new)-alias": 9224,
+      "DAY(txn_date)-value": "2021-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8859,
+      "SUM(case_new)-alias": 8859,
+      "DAY(txn_date)-value": "2021-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8165,
+      "SUM(case_new)-alias": 8165,
+      "DAY(txn_date)-value": "2021-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7574,
+      "SUM(case_new)-alias": 7574,
+      "DAY(txn_date)-value": "2021-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7679,
+      "SUM(case_new)-alias": 7679,
+      "DAY(txn_date)-value": "2021-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7980,
+      "SUM(case_new)-alias": 7980,
+      "DAY(txn_date)-value": "2021-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8150,
+      "SUM(case_new)-alias": 8150,
+      "DAY(txn_date)-value": "2021-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2021"
+    },
+    {
+      "SUM(case_new)-value": 8467,
+      "SUM(case_new)-alias": 8467,
+      "DAY(txn_date)-value": "2021-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7960,
+      "SUM(case_new)-alias": 7960,
+      "DAY(txn_date)-value": "2021-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7592,
+      "SUM(case_new)-alias": 7592,
+      "DAY(txn_date)-value": "2021-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6904,
+      "SUM(case_new)-alias": 6904,
+      "DAY(txn_date)-value": "2021-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6978,
+      "SUM(case_new)-alias": 6978,
+      "DAY(txn_date)-value": "2021-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7496,
+      "SUM(case_new)-alias": 7496,
+      "DAY(txn_date)-value": "2021-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7305,
+      "SUM(case_new)-alias": 7305,
+      "DAY(txn_date)-value": "2021-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7057,
+      "SUM(case_new)-alias": 7057,
+      "DAY(txn_date)-value": "2021-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7079,
+      "SUM(case_new)-alias": 7079,
+      "DAY(txn_date)-value": "2021-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6343,
+      "SUM(case_new)-alias": 6343,
+      "DAY(txn_date)-value": "2021-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2021"
+    },
+    {
+      "SUM(case_new)-value": 5947,
+      "SUM(case_new)-alias": 5947,
+      "DAY(txn_date)-value": "2021-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6524,
+      "SUM(case_new)-alias": 6524,
+      "DAY(txn_date)-value": "2021-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6901,
+      "SUM(case_new)-alias": 6901,
+      "DAY(txn_date)-value": "2021-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6855,
+      "SUM(case_new)-alias": 6855,
+      "DAY(txn_date)-value": "2021-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6595,
+      "SUM(case_new)-alias": 6595,
+      "DAY(txn_date)-value": "2021-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2021"
+    },
+    {
+      "SUM(case_new)-value": 7006,
+      "SUM(case_new)-alias": 7006,
+      "DAY(txn_date)-value": "2021-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6428,
+      "SUM(case_new)-alias": 6428,
+      "DAY(txn_date)-value": "2021-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2021"
+    },
+    {
+      "SUM(case_new)-value": 5126,
+      "SUM(case_new)-alias": 5126,
+      "DAY(txn_date)-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2021"
+    },
+    {
+      "SUM(case_new)-value": 5857,
+      "SUM(case_new)-alias": 5857,
+      "DAY(txn_date)-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6335,
+      "SUM(case_new)-alias": 6335,
+      "DAY(txn_date)-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6559,
+      "SUM(case_new)-alias": 6559,
+      "DAY(txn_date)-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2021"
+    },
+    {
+      "SUM(case_new)-value": 6073,
+      "SUM(case_new)-alias": 6073,
+      "DAY(txn_date)-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2021"
+    },
+    {
+      "SUM(case_new)-value": 5854,
+      "SUM(case_new)-alias": 5854,
+      "DAY(txn_date)-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4753,
+      "SUM(case_new)-alias": 4753,
+      "DAY(txn_date)-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4306,
+      "SUM(case_new)-alias": 4306,
+      "DAY(txn_date)-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4886,
+      "SUM(case_new)-alias": 4886,
+      "DAY(txn_date)-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4971,
+      "SUM(case_new)-alias": 4971,
+      "DAY(txn_date)-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4912,
+      "SUM(case_new)-alias": 4912,
+      "DAY(txn_date)-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2021"
+    },
+    {
+      "SUM(case_new)-value": 5896,
+      "SUM(case_new)-alias": 5896,
+      "DAY(txn_date)-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4704,
+      "SUM(case_new)-alias": 4704,
+      "DAY(txn_date)-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4000,
+      "SUM(case_new)-alias": 4000,
+      "DAY(txn_date)-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3525,
+      "SUM(case_new)-alias": 3525,
+      "DAY(txn_date)-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3618,
+      "SUM(case_new)-alias": 3618,
+      "DAY(txn_date)-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4203,
+      "SUM(case_new)-alias": 4203,
+      "DAY(txn_date)-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4193,
+      "SUM(case_new)-alias": 4193,
+      "DAY(txn_date)-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2021"
+    },
+    {
+      "SUM(case_new)-value": 4079,
+      "SUM(case_new)-alias": 4079,
+      "DAY(txn_date)-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3787,
+      "SUM(case_new)-alias": 3787,
+      "DAY(txn_date)-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3398,
+      "SUM(case_new)-alias": 3398,
+      "DAY(txn_date)-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2021"
+    },
+    {
+      "SUM(case_new)-value": 2862,
+      "SUM(case_new)-alias": 2862,
+      "DAY(txn_date)-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3370,
+      "SUM(case_new)-alias": 3370,
+      "DAY(txn_date)-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3684,
+      "SUM(case_new)-alias": 3684,
+      "DAY(txn_date)-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3537,
+      "SUM(case_new)-alias": 3537,
+      "DAY(txn_date)-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2021"
+    },
+    {
+      "SUM(case_new)-value": 3132,
+      "SUM(case_new)-alias": 3132,
+      "DAY(txn_date)-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2021"
+    },
+    {
+      "SUM(case_new)-value": 2899,
+      "SUM(case_new)-alias": 2899,
+      "DAY(txn_date)-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2021"
+    },
+    {
+      "SUM(case_new)-value": 2525,
+      "SUM(case_new)-alias": 2525,
+      "DAY(txn_date)-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2021"
+    },
+    {
+      "SUM(case_new)-value": 2476,
+      "SUM(case_new)-alias": 2476,
+      "DAY(txn_date)-value": "2021-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2021"
+    },
+    {
+      "SUM(case_new)-value": 2532,
+      "SUM(case_new)-alias": 2532,
+      "DAY(txn_date)-value": "2021-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2021"
+    },
+    {
+      "SUM(case_new)-value": 2940,
+      "SUM(case_new)-alias": 2940,
+      "DAY(txn_date)-value": "2021-12-23 00:00:00",
+      "DAY(txn_date)-alias": "December 23, 2021"
+    }
+  ],
+  "D_NonThai": [
+    {
+      "SUM(case_foreign)-alias": 57
+    }
+  ],
+  "D_NonThaiACM": [
+    {
+      "SUM(case_foreign)-alias": 7399
+    }
+  ],
+  "D_Prison": [
+    {
+      "SUM(case_prison)-alias": 53
+    }
+  ],
+  "D_PrisonACM": [
+    {
+      "SUM(case_prison)-alias": 86785
+    }
+  ],
+  "D_Proact": [
+    {
+      "SUM(case_proactive)-alias": 125
+    }
+  ],
+  "D_ProactACM": [
+    {
+      "SUM(case_proactive)-alias": 317764
+    }
+  ],
+  "D_Recov": [
+    {
+      "SUM(recovered_new)-alias": 2798
+    }
+  ],
+  "D_RecovACM": [
+    {
+      "SUM(recovered_new)-alias": 2142186
+    }
+  ],
+  "D_RecovL": [
+    {
+      "SUM(recovered_new)-value": 7748,
+      "SUM(recovered_new)-alias": 7748,
+      "DAY(txn_date)-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 23, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.5115099492781896
+    },
+    {
+      "SUM(recovered_new)-value": 7318,
+      "SUM(recovered_new)-alias": 7318,
+      "DAY(txn_date)-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 24, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.2494451084172784
+    },
+    {
+      "SUM(recovered_new)-value": 7218,
+      "SUM(recovered_new)-alias": 7218,
+      "DAY(txn_date)-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 25, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.1393843725335437
+    },
+    {
+      "SUM(recovered_new)-value": 6875,
+      "SUM(recovered_new)-alias": 6875,
+      "DAY(txn_date)-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 26, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.0481780759262083
+    },
+    {
+      "SUM(recovered_new)-value": 6538,
+      "SUM(recovered_new)-alias": 6538,
+      "DAY(txn_date)-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 27, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.0765684175860366
+    },
+    {
+      "SUM(recovered_new)-value": 6354,
+      "SUM(recovered_new)-alias": 6354,
+      "DAY(txn_date)-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 28, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.0854116843184147
+    },
+    {
+      "SUM(recovered_new)-value": 6165,
+      "SUM(recovered_new)-alias": 6165,
+      "DAY(txn_date)-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 29, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.2970755312434252
+    },
+    {
+      "SUM(recovered_new)-value": 6407,
+      "SUM(recovered_new)-alias": 6407,
+      "DAY(txn_date)-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "November 30, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.487923827217836
+    },
+    {
+      "SUM(recovered_new)-value": 6326,
+      "SUM(recovered_new)-alias": 6326,
+      "DAY(txn_date)-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 1, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.294719607040524
+    },
+    {
+      "SUM(recovered_new)-value": 5402,
+      "SUM(recovered_new)-alias": 5402,
+      "DAY(txn_date)-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 2, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.0867028766847717
+    },
+    {
+      "SUM(recovered_new)-value": 5844,
+      "SUM(recovered_new)-alias": 5844,
+      "DAY(txn_date)-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 3, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.1897394136807817
+    },
+    {
+      "SUM(recovered_new)-value": 5666,
+      "SUM(recovered_new)-alias": 5666,
+      "DAY(txn_date)-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 4, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.9609905020352782
+    },
+    {
+      "SUM(recovered_new)-value": 6149,
+      "SUM(recovered_new)-alias": 6149,
+      "DAY(txn_date)-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 5, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.30718537414966
+    },
+    {
+      "SUM(recovered_new)-value": 6450,
+      "SUM(recovered_new)-alias": 6450,
+      "DAY(txn_date)-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 6, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.6125
+    },
+    {
+      "SUM(recovered_new)-value": 6109,
+      "SUM(recovered_new)-alias": 6109,
+      "DAY(txn_date)-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 7, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.733049645390071
+    },
+    {
+      "SUM(recovered_new)-value": 5775,
+      "SUM(recovered_new)-alias": 5775,
+      "DAY(txn_date)-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 8, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.5961857379767828
+    },
+    {
+      "SUM(recovered_new)-value": 7939,
+      "SUM(recovered_new)-alias": 7939,
+      "DAY(txn_date)-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 9, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.8888888888888888
+    },
+    {
+      "SUM(recovered_new)-value": 7863,
+      "SUM(recovered_new)-alias": 7863,
+      "DAY(txn_date)-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 10, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.8752683043167184
+    },
+    {
+      "SUM(recovered_new)-value": 7302,
+      "SUM(recovered_new)-alias": 7302,
+      "DAY(txn_date)-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 11, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.7901446432949255
+    },
+    {
+      "SUM(recovered_new)-value": 5606,
+      "SUM(recovered_new)-alias": 5606,
+      "DAY(txn_date)-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 12, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.480327435965144
+    },
+    {
+      "SUM(recovered_new)-value": 5467,
+      "SUM(recovered_new)-alias": 5467,
+      "DAY(txn_date)-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 13, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.6088875809299588
+    },
+    {
+      "SUM(recovered_new)-value": 4818,
+      "SUM(recovered_new)-alias": 4818,
+      "DAY(txn_date)-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 14, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.6834381551362685
+    },
+    {
+      "SUM(recovered_new)-value": 4557,
+      "SUM(recovered_new)-alias": 4557,
+      "DAY(txn_date)-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 15, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.3522255192878339
+    },
+    {
+      "SUM(recovered_new)-value": 4531,
+      "SUM(recovered_new)-alias": 4531,
+      "DAY(txn_date)-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 16, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.229913137893594
+    },
+    {
+      "SUM(recovered_new)-value": 5459,
+      "SUM(recovered_new)-alias": 5459,
+      "DAY(txn_date)-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 17, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.5433983601922534
+    },
+    {
+      "SUM(recovered_new)-value": 3278,
+      "SUM(recovered_new)-alias": 3278,
+      "DAY(txn_date)-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 18, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.0466155810983397
+    },
+    {
+      "SUM(recovered_new)-value": 4389,
+      "SUM(recovered_new)-alias": 4389,
+      "DAY(txn_date)-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 19, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.5139703345981372
+    },
+    {
+      "SUM(recovered_new)-value": 4190,
+      "SUM(recovered_new)-alias": 4190,
+      "DAY(txn_date)-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 20, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.6594059405940593
+    },
+    {
+      "SUM(recovered_new)-value": 3649,
+      "SUM(recovered_new)-alias": 3649,
+      "DAY(txn_date)-value": "2021-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-21 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 21, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.4737479806138933
+    },
+    {
+      "SUM(recovered_new)-value": 3191,
+      "SUM(recovered_new)-alias": 3191,
+      "DAY(txn_date)-value": "2021-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-22 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 22, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 1.2602685624012637
+    },
+    {
+      "SUM(recovered_new)-value": 2798,
+      "SUM(recovered_new)-alias": 2798,
+      "DAY(txn_date)-value": "2021-12-23 00:00:00",
+      "DAY(txn_date)-alias": "December 23, 2021",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-value": "2021-12-23 00:00:00",
+      "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "December 23, 2021",
+      "Measure Names-alias": "Sum of recovered_new",
+      "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
+      "AGG(อัตราการรักษาหาย)-alias": 0.9517006802721087
+    }
+  ],
+  "D_Severe": [
+    {
+      "SUM(severe_case)-alias": 854
+    }
+  ],
+  "D_SevereTube": [
+    {
+      "SUM(severe_case_tube)-alias": 227
+    }
+  ],
+  "D_Thai": [
+    {
+      "SUM(case_in_country)-alias": 2883
+    }
+  ],
+  "D_ThaiACM": [
+    {
+      "SUM(case_in_country)-alias": 2194602
+    }
+  ],
+  "D_UpdateTime": [
+    {
+      "max_update_date-alias": "12/23/2021 7:11:13 AM"
+    }
+  ],
+  "D_Vac1Table": [
+    {
+      "SUM(vaccine_total_acm)-alias": 5635828,
+      "vaccine_plan_group-value": "3",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-alias": 43870513,
+      "vaccine_plan_group-value": "2",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-alias": 50126333,
+      "vaccine_plan_group-value": "1",
+      "vaccine_plan_group-alias": "1"
+    }
+  ],
+  "D_Vac1Table2": [
+    {
+      "SUM(vaccine_total)-alias": 198040,
+      "vaccine_plan_group-value": "3",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total)-alias": 143595,
+      "vaccine_plan_group-value": "2",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total)-alias": 65711,
+      "vaccine_plan_group-value": "1",
+      "vaccine_plan_group-alias": "1"
+    }
+  ],
+  "D_Vac1Table3": [
+    {
+      "AVG(population)-alias": "72,034,815",
+      "SUM(vaccine_total_acm)-alias": 5635828,
+      "vaccine_plan_group-value": "3",
+      "vaccine_plan_group-alias": "3",
+      "AGG(vaccine_total_pop)-alias": "%null%"
+    },
+    {
+      "AVG(population)-alias": "72,034,815",
+      "SUM(vaccine_total_acm)-alias": 43870513,
+      "vaccine_plan_group-value": "2",
+      "vaccine_plan_group-alias": "2",
+      "AGG(vaccine_total_pop)-alias": 0.6090181948825718
+    },
+    {
+      "AVG(population)-alias": "72,034,815",
+      "SUM(vaccine_total_acm)-alias": 50126333,
+      "vaccine_plan_group-value": "1",
+      "vaccine_plan_group-alias": "1",
+      "AGG(vaccine_total_pop)-alias": 0.6958625908874758
+    }
+  ],
+  "D_VacDate": [
+    {
+      "AGG(max_date_vac)-alias": "12/22/2021"
+    }
+  ],
+  "D_VacT": [
+    {
+      "SUM(vaccine_total_acm)-alias": 99632674
+    }
+  ],
+  "D_VacT+": [
+    {
+      "SUM(vaccine_total)-alias": 407346
+    }
+  ],
+  "D_Vac_Stack": [
+    {
+      "SUM(vaccine_total_acm)-value": 2166889,
+      "SUM(vaccine_total_acm)-alias": 2166889,
+      "DAY(txn_date)-value": "2021-10-23 00:00:00",
+      "DAY(txn_date)-alias": "October 23, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2181729,
+      "SUM(vaccine_total_acm)-alias": 2181729,
+      "DAY(txn_date)-value": "2021-10-24 00:00:00",
+      "DAY(txn_date)-alias": "October 24, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2231391,
+      "SUM(vaccine_total_acm)-alias": 2231391,
+      "DAY(txn_date)-value": "2021-10-25 00:00:00",
+      "DAY(txn_date)-alias": "October 25, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2277115,
+      "SUM(vaccine_total_acm)-alias": 2277115,
+      "DAY(txn_date)-value": "2021-10-26 00:00:00",
+      "DAY(txn_date)-alias": "October 26, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2326320,
+      "SUM(vaccine_total_acm)-alias": 2326320,
+      "DAY(txn_date)-value": "2021-10-27 00:00:00",
+      "DAY(txn_date)-alias": "October 27, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2371287,
+      "SUM(vaccine_total_acm)-alias": 2371287,
+      "DAY(txn_date)-value": "2021-10-28 00:00:00",
+      "DAY(txn_date)-alias": "October 28, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2419617,
+      "SUM(vaccine_total_acm)-alias": 2419617,
+      "DAY(txn_date)-value": "2021-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2438332,
+      "SUM(vaccine_total_acm)-alias": 2438332,
+      "DAY(txn_date)-value": "2021-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2450633,
+      "SUM(vaccine_total_acm)-alias": 2450633,
+      "DAY(txn_date)-value": "2021-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2478671,
+      "SUM(vaccine_total_acm)-alias": 2478671,
+      "DAY(txn_date)-value": "2021-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2503294,
+      "SUM(vaccine_total_acm)-alias": 2503294,
+      "DAY(txn_date)-value": "2021-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2534180,
+      "SUM(vaccine_total_acm)-alias": 2534180,
+      "DAY(txn_date)-value": "2021-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2564157,
+      "SUM(vaccine_total_acm)-alias": 2564157,
+      "DAY(txn_date)-value": "2021-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2602541,
+      "SUM(vaccine_total_acm)-alias": 2602541,
+      "DAY(txn_date)-value": "2021-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2615393,
+      "SUM(vaccine_total_acm)-alias": 2615393,
+      "DAY(txn_date)-value": "2021-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2624014,
+      "SUM(vaccine_total_acm)-alias": 2624014,
+      "DAY(txn_date)-value": "2021-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2646253,
+      "SUM(vaccine_total_acm)-alias": 2646253,
+      "DAY(txn_date)-value": "2021-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2683174,
+      "SUM(vaccine_total_acm)-alias": 2683174,
+      "DAY(txn_date)-value": "2021-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2718246,
+      "SUM(vaccine_total_acm)-alias": 2718246,
+      "DAY(txn_date)-value": "2021-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2763331,
+      "SUM(vaccine_total_acm)-alias": 2763331,
+      "DAY(txn_date)-value": "2021-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2805470,
+      "SUM(vaccine_total_acm)-alias": 2805470,
+      "DAY(txn_date)-value": "2021-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2829006,
+      "SUM(vaccine_total_acm)-alias": 2829006,
+      "DAY(txn_date)-value": "2021-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2860848,
+      "SUM(vaccine_total_acm)-alias": 2860848,
+      "DAY(txn_date)-value": "2021-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2905124,
+      "SUM(vaccine_total_acm)-alias": 2905124,
+      "DAY(txn_date)-value": "2021-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2938032,
+      "SUM(vaccine_total_acm)-alias": 2938032,
+      "DAY(txn_date)-value": "2021-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 2973217,
+      "SUM(vaccine_total_acm)-alias": 2973217,
+      "DAY(txn_date)-value": "2021-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3007267,
+      "SUM(vaccine_total_acm)-alias": 3007267,
+      "DAY(txn_date)-value": "2021-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3052977,
+      "SUM(vaccine_total_acm)-alias": 3052977,
+      "DAY(txn_date)-value": "2021-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3072924,
+      "SUM(vaccine_total_acm)-alias": 3072924,
+      "DAY(txn_date)-value": "2021-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3086112,
+      "SUM(vaccine_total_acm)-alias": 3086112,
+      "DAY(txn_date)-value": "2021-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3122259,
+      "SUM(vaccine_total_acm)-alias": 3122259,
+      "DAY(txn_date)-value": "2021-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3167281,
+      "SUM(vaccine_total_acm)-alias": 3167281,
+      "DAY(txn_date)-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3211191,
+      "SUM(vaccine_total_acm)-alias": 3211191,
+      "DAY(txn_date)-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3252537,
+      "SUM(vaccine_total_acm)-alias": 3252537,
+      "DAY(txn_date)-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3300854,
+      "SUM(vaccine_total_acm)-alias": 3300854,
+      "DAY(txn_date)-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3342629,
+      "SUM(vaccine_total_acm)-alias": 3342629,
+      "DAY(txn_date)-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3360644,
+      "SUM(vaccine_total_acm)-alias": 3360644,
+      "DAY(txn_date)-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3415227,
+      "SUM(vaccine_total_acm)-alias": 3415227,
+      "DAY(txn_date)-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3471990,
+      "SUM(vaccine_total_acm)-alias": 3471990,
+      "DAY(txn_date)-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3537119,
+      "SUM(vaccine_total_acm)-alias": 3537119,
+      "DAY(txn_date)-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3611622,
+      "SUM(vaccine_total_acm)-alias": 3611622,
+      "DAY(txn_date)-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3700188,
+      "SUM(vaccine_total_acm)-alias": 3700188,
+      "DAY(txn_date)-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3732814,
+      "SUM(vaccine_total_acm)-alias": 3732814,
+      "DAY(txn_date)-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3779031,
+      "SUM(vaccine_total_acm)-alias": 3779031,
+      "DAY(txn_date)-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3799255,
+      "SUM(vaccine_total_acm)-alias": 3799255,
+      "DAY(txn_date)-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3881452,
+      "SUM(vaccine_total_acm)-alias": 3881452,
+      "DAY(txn_date)-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 3975602,
+      "SUM(vaccine_total_acm)-alias": 3975602,
+      "DAY(txn_date)-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4067267,
+      "SUM(vaccine_total_acm)-alias": 4067267,
+      "DAY(txn_date)-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4114275,
+      "SUM(vaccine_total_acm)-alias": 4114275,
+      "DAY(txn_date)-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4154194,
+      "SUM(vaccine_total_acm)-alias": 4154194,
+      "DAY(txn_date)-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4179549,
+      "SUM(vaccine_total_acm)-alias": 4179549,
+      "DAY(txn_date)-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4271301,
+      "SUM(vaccine_total_acm)-alias": 4271301,
+      "DAY(txn_date)-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4383453,
+      "SUM(vaccine_total_acm)-alias": 4383453,
+      "DAY(txn_date)-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4519665,
+      "SUM(vaccine_total_acm)-alias": 4519665,
+      "DAY(txn_date)-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4677432,
+      "SUM(vaccine_total_acm)-alias": 4677432,
+      "DAY(txn_date)-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 4907145,
+      "SUM(vaccine_total_acm)-alias": 4907145,
+      "DAY(txn_date)-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 5002415,
+      "SUM(vaccine_total_acm)-alias": 5002415,
+      "DAY(txn_date)-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 5049798,
+      "SUM(vaccine_total_acm)-alias": 5049798,
+      "DAY(txn_date)-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 5233511,
+      "SUM(vaccine_total_acm)-alias": 5233511,
+      "DAY(txn_date)-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 5437788,
+      "SUM(vaccine_total_acm)-alias": 5437788,
+      "DAY(txn_date)-value": "2021-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 5635828,
+      "SUM(vaccine_total_acm)-alias": 5635828,
+      "DAY(txn_date)-value": "2021-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2021",
+      "vaccine_plan_group-alias": "3"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 28689810,
+      "SUM(vaccine_total_acm)-alias": 28689810,
+      "DAY(txn_date)-value": "2021-10-23 00:00:00",
+      "DAY(txn_date)-alias": "October 23, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 28746013,
+      "SUM(vaccine_total_acm)-alias": 28746013,
+      "DAY(txn_date)-value": "2021-10-24 00:00:00",
+      "DAY(txn_date)-alias": "October 24, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 29121853,
+      "SUM(vaccine_total_acm)-alias": 29121853,
+      "DAY(txn_date)-value": "2021-10-25 00:00:00",
+      "DAY(txn_date)-alias": "October 25, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 29516937,
+      "SUM(vaccine_total_acm)-alias": 29516937,
+      "DAY(txn_date)-value": "2021-10-26 00:00:00",
+      "DAY(txn_date)-alias": "October 26, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 29932663,
+      "SUM(vaccine_total_acm)-alias": 29932663,
+      "DAY(txn_date)-value": "2021-10-27 00:00:00",
+      "DAY(txn_date)-alias": "October 27, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 30389392,
+      "SUM(vaccine_total_acm)-alias": 30389392,
+      "DAY(txn_date)-value": "2021-10-28 00:00:00",
+      "DAY(txn_date)-alias": "October 28, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 30914054,
+      "SUM(vaccine_total_acm)-alias": 30914054,
+      "DAY(txn_date)-value": "2021-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 31077869,
+      "SUM(vaccine_total_acm)-alias": 31077869,
+      "DAY(txn_date)-value": "2021-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 31233471,
+      "SUM(vaccine_total_acm)-alias": 31233471,
+      "DAY(txn_date)-value": "2021-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 31679431,
+      "SUM(vaccine_total_acm)-alias": 31679431,
+      "DAY(txn_date)-value": "2021-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 32155797,
+      "SUM(vaccine_total_acm)-alias": 32155797,
+      "DAY(txn_date)-value": "2021-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 32599971,
+      "SUM(vaccine_total_acm)-alias": 32599971,
+      "DAY(txn_date)-value": "2021-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 33080866,
+      "SUM(vaccine_total_acm)-alias": 33080866,
+      "DAY(txn_date)-value": "2021-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 33692954,
+      "SUM(vaccine_total_acm)-alias": 33692954,
+      "DAY(txn_date)-value": "2021-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 33900657,
+      "SUM(vaccine_total_acm)-alias": 33900657,
+      "DAY(txn_date)-value": "2021-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 34037669,
+      "SUM(vaccine_total_acm)-alias": 34037669,
+      "DAY(txn_date)-value": "2021-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 34551730,
+      "SUM(vaccine_total_acm)-alias": 34551730,
+      "DAY(txn_date)-value": "2021-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 35043773,
+      "SUM(vaccine_total_acm)-alias": 35043773,
+      "DAY(txn_date)-value": "2021-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 35542475,
+      "SUM(vaccine_total_acm)-alias": 35542475,
+      "DAY(txn_date)-value": "2021-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 36023105,
+      "SUM(vaccine_total_acm)-alias": 36023105,
+      "DAY(txn_date)-value": "2021-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 36481080,
+      "SUM(vaccine_total_acm)-alias": 36481080,
+      "DAY(txn_date)-value": "2021-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 36653118,
+      "SUM(vaccine_total_acm)-alias": 36653118,
+      "DAY(txn_date)-value": "2021-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 36729552,
+      "SUM(vaccine_total_acm)-alias": 36729552,
+      "DAY(txn_date)-value": "2021-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 37133299,
+      "SUM(vaccine_total_acm)-alias": 37133299,
+      "DAY(txn_date)-value": "2021-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 37506578,
+      "SUM(vaccine_total_acm)-alias": 37506578,
+      "DAY(txn_date)-value": "2021-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 37879137,
+      "SUM(vaccine_total_acm)-alias": 37879137,
+      "DAY(txn_date)-value": "2021-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 38249095,
+      "SUM(vaccine_total_acm)-alias": 38249095,
+      "DAY(txn_date)-value": "2021-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 38654423,
+      "SUM(vaccine_total_acm)-alias": 38654423,
+      "DAY(txn_date)-value": "2021-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 38748002,
+      "SUM(vaccine_total_acm)-alias": 38748002,
+      "DAY(txn_date)-value": "2021-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 38800792,
+      "SUM(vaccine_total_acm)-alias": 38800792,
+      "DAY(txn_date)-value": "2021-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 39086310,
+      "SUM(vaccine_total_acm)-alias": 39086310,
+      "DAY(txn_date)-value": "2021-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 39401722,
+      "SUM(vaccine_total_acm)-alias": 39401722,
+      "DAY(txn_date)-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 39706436,
+      "SUM(vaccine_total_acm)-alias": 39706436,
+      "DAY(txn_date)-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40023819,
+      "SUM(vaccine_total_acm)-alias": 40023819,
+      "DAY(txn_date)-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40375069,
+      "SUM(vaccine_total_acm)-alias": 40375069,
+      "DAY(txn_date)-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40447625,
+      "SUM(vaccine_total_acm)-alias": 40447625,
+      "DAY(txn_date)-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40481306,
+      "SUM(vaccine_total_acm)-alias": 40481306,
+      "DAY(txn_date)-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40733446,
+      "SUM(vaccine_total_acm)-alias": 40733446,
+      "DAY(txn_date)-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40977497,
+      "SUM(vaccine_total_acm)-alias": 40977497,
+      "DAY(txn_date)-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41186744,
+      "SUM(vaccine_total_acm)-alias": 41186744,
+      "DAY(txn_date)-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41412701,
+      "SUM(vaccine_total_acm)-alias": 41412701,
+      "DAY(txn_date)-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41675916,
+      "SUM(vaccine_total_acm)-alias": 41675916,
+      "DAY(txn_date)-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41724176,
+      "SUM(vaccine_total_acm)-alias": 41724176,
+      "DAY(txn_date)-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41755893,
+      "SUM(vaccine_total_acm)-alias": 41755893,
+      "DAY(txn_date)-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41789027,
+      "SUM(vaccine_total_acm)-alias": 41789027,
+      "DAY(txn_date)-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41980467,
+      "SUM(vaccine_total_acm)-alias": 41980467,
+      "DAY(txn_date)-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42147807,
+      "SUM(vaccine_total_acm)-alias": 42147807,
+      "DAY(txn_date)-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42374400,
+      "SUM(vaccine_total_acm)-alias": 42374400,
+      "DAY(txn_date)-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42430128,
+      "SUM(vaccine_total_acm)-alias": 42430128,
+      "DAY(txn_date)-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42466147,
+      "SUM(vaccine_total_acm)-alias": 42466147,
+      "DAY(txn_date)-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42495808,
+      "SUM(vaccine_total_acm)-alias": 42495808,
+      "DAY(txn_date)-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42682526,
+      "SUM(vaccine_total_acm)-alias": 42682526,
+      "DAY(txn_date)-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42829291,
+      "SUM(vaccine_total_acm)-alias": 42829291,
+      "DAY(txn_date)-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43000039,
+      "SUM(vaccine_total_acm)-alias": 43000039,
+      "DAY(txn_date)-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43157287,
+      "SUM(vaccine_total_acm)-alias": 43157287,
+      "DAY(txn_date)-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43372262,
+      "SUM(vaccine_total_acm)-alias": 43372262,
+      "DAY(txn_date)-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43421564,
+      "SUM(vaccine_total_acm)-alias": 43421564,
+      "DAY(txn_date)-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43448671,
+      "SUM(vaccine_total_acm)-alias": 43448671,
+      "DAY(txn_date)-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43590023,
+      "SUM(vaccine_total_acm)-alias": 43590023,
+      "DAY(txn_date)-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43726918,
+      "SUM(vaccine_total_acm)-alias": 43726918,
+      "DAY(txn_date)-value": "2021-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43870513,
+      "SUM(vaccine_total_acm)-alias": 43870513,
+      "DAY(txn_date)-value": "2021-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2021",
+      "vaccine_plan_group-alias": "2"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40352179,
+      "SUM(vaccine_total_acm)-alias": 40352179,
+      "DAY(txn_date)-value": "2021-10-23 00:00:00",
+      "DAY(txn_date)-alias": "October 23, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40436040,
+      "SUM(vaccine_total_acm)-alias": 40436040,
+      "DAY(txn_date)-value": "2021-10-24 00:00:00",
+      "DAY(txn_date)-alias": "October 24, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 40847037,
+      "SUM(vaccine_total_acm)-alias": 40847037,
+      "DAY(txn_date)-value": "2021-10-25 00:00:00",
+      "DAY(txn_date)-alias": "October 25, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41259102,
+      "SUM(vaccine_total_acm)-alias": 41259102,
+      "DAY(txn_date)-value": "2021-10-26 00:00:00",
+      "DAY(txn_date)-alias": "October 26, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 41685790,
+      "SUM(vaccine_total_acm)-alias": 41685790,
+      "DAY(txn_date)-value": "2021-10-27 00:00:00",
+      "DAY(txn_date)-alias": "October 27, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42091070,
+      "SUM(vaccine_total_acm)-alias": 42091070,
+      "DAY(txn_date)-value": "2021-10-28 00:00:00",
+      "DAY(txn_date)-alias": "October 28, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42509067,
+      "SUM(vaccine_total_acm)-alias": 42509067,
+      "DAY(txn_date)-value": "2021-10-29 00:00:00",
+      "DAY(txn_date)-alias": "October 29, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42632949,
+      "SUM(vaccine_total_acm)-alias": 42632949,
+      "DAY(txn_date)-value": "2021-10-30 00:00:00",
+      "DAY(txn_date)-alias": "October 30, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42712379,
+      "SUM(vaccine_total_acm)-alias": 42712379,
+      "DAY(txn_date)-value": "2021-10-31 00:00:00",
+      "DAY(txn_date)-alias": "October 31, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 42931670,
+      "SUM(vaccine_total_acm)-alias": 42931670,
+      "DAY(txn_date)-value": "2021-11-01 00:00:00",
+      "DAY(txn_date)-alias": "November 1, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43167252,
+      "SUM(vaccine_total_acm)-alias": 43167252,
+      "DAY(txn_date)-value": "2021-11-02 00:00:00",
+      "DAY(txn_date)-alias": "November 2, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43433174,
+      "SUM(vaccine_total_acm)-alias": 43433174,
+      "DAY(txn_date)-value": "2021-11-03 00:00:00",
+      "DAY(txn_date)-alias": "November 3, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43697954,
+      "SUM(vaccine_total_acm)-alias": 43697954,
+      "DAY(txn_date)-value": "2021-11-04 00:00:00",
+      "DAY(txn_date)-alias": "November 4, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 43967904,
+      "SUM(vaccine_total_acm)-alias": 43967904,
+      "DAY(txn_date)-value": "2021-11-05 00:00:00",
+      "DAY(txn_date)-alias": "November 5, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 44043678,
+      "SUM(vaccine_total_acm)-alias": 44043678,
+      "DAY(txn_date)-value": "2021-11-06 00:00:00",
+      "DAY(txn_date)-alias": "November 6, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 44090582,
+      "SUM(vaccine_total_acm)-alias": 44090582,
+      "DAY(txn_date)-value": "2021-11-07 00:00:00",
+      "DAY(txn_date)-alias": "November 7, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 44304843,
+      "SUM(vaccine_total_acm)-alias": 44304843,
+      "DAY(txn_date)-value": "2021-11-08 00:00:00",
+      "DAY(txn_date)-alias": "November 8, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 44514894,
+      "SUM(vaccine_total_acm)-alias": 44514894,
+      "DAY(txn_date)-value": "2021-11-09 00:00:00",
+      "DAY(txn_date)-alias": "November 9, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 44717046,
+      "SUM(vaccine_total_acm)-alias": 44717046,
+      "DAY(txn_date)-value": "2021-11-10 00:00:00",
+      "DAY(txn_date)-alias": "November 10, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 44974078,
+      "SUM(vaccine_total_acm)-alias": 44974078,
+      "DAY(txn_date)-value": "2021-11-11 00:00:00",
+      "DAY(txn_date)-alias": "November 11, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 45221076,
+      "SUM(vaccine_total_acm)-alias": 45221076,
+      "DAY(txn_date)-value": "2021-11-12 00:00:00",
+      "DAY(txn_date)-alias": "November 12, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 45296534,
+      "SUM(vaccine_total_acm)-alias": 45296534,
+      "DAY(txn_date)-value": "2021-11-13 00:00:00",
+      "DAY(txn_date)-alias": "November 13, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 45352761,
+      "SUM(vaccine_total_acm)-alias": 45352761,
+      "DAY(txn_date)-value": "2021-11-14 00:00:00",
+      "DAY(txn_date)-alias": "November 14, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 45551598,
+      "SUM(vaccine_total_acm)-alias": 45551598,
+      "DAY(txn_date)-value": "2021-11-15 00:00:00",
+      "DAY(txn_date)-alias": "November 15, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 45734132,
+      "SUM(vaccine_total_acm)-alias": 45734132,
+      "DAY(txn_date)-value": "2021-11-16 00:00:00",
+      "DAY(txn_date)-alias": "November 16, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 45924516,
+      "SUM(vaccine_total_acm)-alias": 45924516,
+      "DAY(txn_date)-value": "2021-11-17 00:00:00",
+      "DAY(txn_date)-alias": "November 17, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 46120634,
+      "SUM(vaccine_total_acm)-alias": 46120634,
+      "DAY(txn_date)-value": "2021-11-18 00:00:00",
+      "DAY(txn_date)-alias": "November 18, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 46344059,
+      "SUM(vaccine_total_acm)-alias": 46344059,
+      "DAY(txn_date)-value": "2021-11-19 00:00:00",
+      "DAY(txn_date)-alias": "November 19, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 46407698,
+      "SUM(vaccine_total_acm)-alias": 46407698,
+      "DAY(txn_date)-value": "2021-11-20 00:00:00",
+      "DAY(txn_date)-alias": "November 20, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 46455901,
+      "SUM(vaccine_total_acm)-alias": 46455901,
+      "DAY(txn_date)-value": "2021-11-21 00:00:00",
+      "DAY(txn_date)-alias": "November 21, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 46638425,
+      "SUM(vaccine_total_acm)-alias": 46638425,
+      "DAY(txn_date)-value": "2021-11-22 00:00:00",
+      "DAY(txn_date)-alias": "November 22, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 46821421,
+      "SUM(vaccine_total_acm)-alias": 46821421,
+      "DAY(txn_date)-value": "2021-11-23 00:00:00",
+      "DAY(txn_date)-alias": "November 23, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 47003972,
+      "SUM(vaccine_total_acm)-alias": 47003972,
+      "DAY(txn_date)-value": "2021-11-24 00:00:00",
+      "DAY(txn_date)-alias": "November 24, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 47196932,
+      "SUM(vaccine_total_acm)-alias": 47196932,
+      "DAY(txn_date)-value": "2021-11-25 00:00:00",
+      "DAY(txn_date)-alias": "November 25, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 47410877,
+      "SUM(vaccine_total_acm)-alias": 47410877,
+      "DAY(txn_date)-value": "2021-11-26 00:00:00",
+      "DAY(txn_date)-alias": "November 26, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 47563668,
+      "SUM(vaccine_total_acm)-alias": 47563668,
+      "DAY(txn_date)-value": "2021-11-27 00:00:00",
+      "DAY(txn_date)-alias": "November 27, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 47606593,
+      "SUM(vaccine_total_acm)-alias": 47606593,
+      "DAY(txn_date)-value": "2021-11-28 00:00:00",
+      "DAY(txn_date)-alias": "November 28, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 47805267,
+      "SUM(vaccine_total_acm)-alias": 47805267,
+      "DAY(txn_date)-value": "2021-11-29 00:00:00",
+      "DAY(txn_date)-alias": "November 29, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48034686,
+      "SUM(vaccine_total_acm)-alias": 48034686,
+      "DAY(txn_date)-value": "2021-11-30 00:00:00",
+      "DAY(txn_date)-alias": "November 30, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48210510,
+      "SUM(vaccine_total_acm)-alias": 48210510,
+      "DAY(txn_date)-value": "2021-12-01 00:00:00",
+      "DAY(txn_date)-alias": "December 1, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48400484,
+      "SUM(vaccine_total_acm)-alias": 48400484,
+      "DAY(txn_date)-value": "2021-12-02 00:00:00",
+      "DAY(txn_date)-alias": "December 2, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48632941,
+      "SUM(vaccine_total_acm)-alias": 48632941,
+      "DAY(txn_date)-value": "2021-12-03 00:00:00",
+      "DAY(txn_date)-alias": "December 3, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48700902,
+      "SUM(vaccine_total_acm)-alias": 48700902,
+      "DAY(txn_date)-value": "2021-12-04 00:00:00",
+      "DAY(txn_date)-alias": "December 4, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48803939,
+      "SUM(vaccine_total_acm)-alias": 48803939,
+      "DAY(txn_date)-value": "2021-12-05 00:00:00",
+      "DAY(txn_date)-alias": "December 5, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48838422,
+      "SUM(vaccine_total_acm)-alias": 48838422,
+      "DAY(txn_date)-value": "2021-12-06 00:00:00",
+      "DAY(txn_date)-alias": "December 6, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 48988011,
+      "SUM(vaccine_total_acm)-alias": 48988011,
+      "DAY(txn_date)-value": "2021-12-07 00:00:00",
+      "DAY(txn_date)-alias": "December 7, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49129569,
+      "SUM(vaccine_total_acm)-alias": 49129569,
+      "DAY(txn_date)-value": "2021-12-08 00:00:00",
+      "DAY(txn_date)-alias": "December 8, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49285050,
+      "SUM(vaccine_total_acm)-alias": 49285050,
+      "DAY(txn_date)-value": "2021-12-09 00:00:00",
+      "DAY(txn_date)-alias": "December 9, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49323350,
+      "SUM(vaccine_total_acm)-alias": 49323350,
+      "DAY(txn_date)-value": "2021-12-10 00:00:00",
+      "DAY(txn_date)-alias": "December 10, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49342036,
+      "SUM(vaccine_total_acm)-alias": 49342036,
+      "DAY(txn_date)-value": "2021-12-11 00:00:00",
+      "DAY(txn_date)-alias": "December 11, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49354567,
+      "SUM(vaccine_total_acm)-alias": 49354567,
+      "DAY(txn_date)-value": "2021-12-12 00:00:00",
+      "DAY(txn_date)-alias": "December 12, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49463927,
+      "SUM(vaccine_total_acm)-alias": 49463927,
+      "DAY(txn_date)-value": "2021-12-13 00:00:00",
+      "DAY(txn_date)-alias": "December 13, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49561934,
+      "SUM(vaccine_total_acm)-alias": 49561934,
+      "DAY(txn_date)-value": "2021-12-14 00:00:00",
+      "DAY(txn_date)-alias": "December 14, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49659912,
+      "SUM(vaccine_total_acm)-alias": 49659912,
+      "DAY(txn_date)-value": "2021-12-15 00:00:00",
+      "DAY(txn_date)-alias": "December 15, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49757410,
+      "SUM(vaccine_total_acm)-alias": 49757410,
+      "DAY(txn_date)-value": "2021-12-16 00:00:00",
+      "DAY(txn_date)-alias": "December 16, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49881988,
+      "SUM(vaccine_total_acm)-alias": 49881988,
+      "DAY(txn_date)-value": "2021-12-17 00:00:00",
+      "DAY(txn_date)-alias": "December 17, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49904894,
+      "SUM(vaccine_total_acm)-alias": 49904894,
+      "DAY(txn_date)-value": "2021-12-18 00:00:00",
+      "DAY(txn_date)-alias": "December 18, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49916799,
+      "SUM(vaccine_total_acm)-alias": 49916799,
+      "DAY(txn_date)-value": "2021-12-19 00:00:00",
+      "DAY(txn_date)-alias": "December 19, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 49992045,
+      "SUM(vaccine_total_acm)-alias": 49992045,
+      "DAY(txn_date)-value": "2021-12-20 00:00:00",
+      "DAY(txn_date)-alias": "December 20, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 50060622,
+      "SUM(vaccine_total_acm)-alias": 50060622,
+      "DAY(txn_date)-value": "2021-12-21 00:00:00",
+      "DAY(txn_date)-alias": "December 21, 2021",
+      "vaccine_plan_group-alias": "1"
+    },
+    {
+      "SUM(vaccine_total_acm)-value": 50126333,
+      "SUM(vaccine_total_acm)-alias": 50126333,
+      "DAY(txn_date)-value": "2021-12-22 00:00:00",
+      "DAY(txn_date)-alias": "December 22, 2021",
+      "vaccine_plan_group-alias": "1"
+    }
+  ],
+  "D_Walkin": [
+    {
+      "SUM(case_walkin)-alias": 2705
+    }
+  ],
+  "D_WalkinACM": [
+    {
+      "SUM(case_walkin)-alias": 1790053
+    }
+  ]
+}
