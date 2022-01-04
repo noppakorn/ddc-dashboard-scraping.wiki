@@ -9964,7 +9964,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 33,
     "cumulative_recovered": 4492,
-    "average_test": 724,
+    "average_test": 723.9,
     "average_test_update_date": "2021-01-01"
   },
   {
@@ -9992,7 +9992,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 26,
     "cumulative_recovered": 4518,
-    "average_test": 833,
+    "average_test": 832.9,
     "average_test_update_date": "2021-01-02"
   },
   {
@@ -10020,7 +10020,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 38,
     "cumulative_recovered": 4556,
-    "average_test": 880,
+    "average_test": 879.9,
     "average_test_update_date": "2021-01-03"
   },
   {
@@ -10048,7 +10048,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 15,
     "cumulative_recovered": 4571,
-    "average_test": 996,
+    "average_test": 995.5,
     "average_test_update_date": "2021-01-04"
   },
   {
@@ -10076,7 +10076,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 45,
     "cumulative_recovered": 4616,
-    "average_test": 1082,
+    "average_test": 1082.0,
     "average_test_update_date": "2021-01-05"
   },
   {
@@ -10104,7 +10104,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 21,
     "cumulative_recovered": 4637,
-    "average_test": 1167,
+    "average_test": 1167.0,
     "average_test_update_date": "2021-01-06"
   },
   {
@@ -10132,7 +10132,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 103,
     "cumulative_recovered": 4740,
-    "average_test": 1263,
+    "average_test": 1263.0,
     "average_test_update_date": "2021-01-07"
   },
   {
@@ -10160,7 +10160,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 734,
     "cumulative_recovered": 5474,
-    "average_test": 1358,
+    "average_test": 1358.0,
     "average_test_update_date": "2021-01-08"
   },
   {
@@ -10188,7 +10188,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 291,
     "cumulative_recovered": 5765,
-    "average_test": 1376,
+    "average_test": 1376.0,
     "average_test_update_date": "2021-01-09"
   },
   {
@@ -10216,7 +10216,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 882,
     "cumulative_recovered": 6647,
-    "average_test": 1391,
+    "average_test": 1391.0,
     "average_test_update_date": "2021-01-10"
   },
   {
@@ -10244,7 +10244,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 138,
     "cumulative_recovered": 6785,
-    "average_test": 1469,
+    "average_test": 1469.0,
     "average_test_update_date": "2021-01-11"
   },
   {
@@ -10272,7 +10272,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 166,
     "cumulative_recovered": 6951,
-    "average_test": 1579,
+    "average_test": 1579.0,
     "average_test_update_date": "2021-01-12"
   },
   {
@@ -10300,7 +10300,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 211,
     "cumulative_recovered": 7162,
-    "average_test": 1613,
+    "average_test": 1613.0,
     "average_test_update_date": "2021-01-13"
   },
   {
@@ -10328,7 +10328,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 717,
     "cumulative_recovered": 7879,
-    "average_test": 1696,
+    "average_test": 1696.0,
     "average_test_update_date": "2021-01-14"
   },
   {
@@ -10356,7 +10356,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 628,
     "cumulative_recovered": 8507,
-    "average_test": 1882,
+    "average_test": 1882.0,
     "average_test_update_date": "2021-01-15"
   },
   {
@@ -10384,7 +10384,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 618,
     "cumulative_recovered": 9125,
-    "average_test": 1895,
+    "average_test": 1895.0,
     "average_test_update_date": "2021-01-16"
   },
   {
@@ -10412,7 +10412,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 109,
     "cumulative_recovered": 9234,
-    "average_test": 2080,
+    "average_test": 2080.0,
     "average_test_update_date": "2021-01-17"
   },
   {
@@ -10440,7 +10440,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 191,
     "cumulative_recovered": 9425,
-    "average_test": 2172,
+    "average_test": 2172.0,
     "average_test_update_date": "2021-01-18"
   },
   {
@@ -10468,7 +10468,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 150,
     "cumulative_recovered": 9575,
-    "average_test": 2025,
+    "average_test": 2025.0,
     "average_test_update_date": "2021-01-19"
   },
   {
@@ -10496,7 +10496,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 265,
     "cumulative_recovered": 9840,
-    "average_test": 2050,
+    "average_test": 2050.0,
     "average_test_update_date": "2021-01-20"
   },
   {
@@ -10524,7 +10524,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 221,
     "cumulative_recovered": 10061,
-    "average_test": 1954,
+    "average_test": 1954.0,
     "average_test_update_date": "2021-01-21"
   },
   {
@@ -10552,7 +10552,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 382,
     "cumulative_recovered": 10443,
-    "average_test": 1966,
+    "average_test": 1966.0,
     "average_test_update_date": "2021-01-22"
   },
   {
@@ -10580,7 +10580,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 224,
     "cumulative_recovered": 10667,
-    "average_test": 1929,
+    "average_test": 1929.0,
     "average_test_update_date": "2021-01-23"
   },
   {
@@ -10608,7 +10608,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 119,
     "cumulative_recovered": 10786,
-    "average_test": 1921,
+    "average_test": 1921.0,
     "average_test_update_date": "2021-01-24"
   },
   {
@@ -10636,7 +10636,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 95,
     "cumulative_recovered": 10881,
-    "average_test": 1882,
+    "average_test": 1882.0,
     "average_test_update_date": "2021-01-25"
   },
   {
@@ -10664,7 +10664,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 230,
     "cumulative_recovered": 11111,
-    "average_test": 1841,
+    "average_test": 1841.0,
     "average_test_update_date": "2021-01-26"
   },
   {
@@ -10692,7 +10692,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 162,
     "cumulative_recovered": 11273,
-    "average_test": 1813,
+    "average_test": 1813.0,
     "average_test_update_date": "2021-01-27"
   },
   {
@@ -10720,7 +10720,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 233,
     "cumulative_recovered": 11506,
-    "average_test": 1770,
+    "average_test": 1770.0,
     "average_test_update_date": "2021-01-28"
   },
   {
@@ -10748,7 +10748,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 109,
     "cumulative_recovered": 11615,
-    "average_test": 1672,
+    "average_test": 1672.0,
     "average_test_update_date": "2021-01-29"
   },
   {
@@ -10776,7 +10776,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 109,
     "cumulative_recovered": 11724,
-    "average_test": 1582,
+    "average_test": 1582.0,
     "average_test_update_date": "2021-01-30"
   },
   {
@@ -10804,7 +10804,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 110,
     "cumulative_recovered": 11834,
-    "average_test": 1362,
+    "average_test": 1362.0,
     "average_test_update_date": "2021-01-31"
   },
   {
@@ -10832,7 +10832,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 899,
     "cumulative_recovered": 12733,
-    "average_test": 1217,
+    "average_test": 1217.0,
     "average_test_update_date": "2021-02-01"
   },
   {
@@ -10860,7 +10860,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 703,
     "cumulative_recovered": 13436,
-    "average_test": 1227,
+    "average_test": 1227.0,
     "average_test_update_date": "2021-02-02"
   },
   {
@@ -10888,7 +10888,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 784,
     "cumulative_recovered": 14220,
-    "average_test": 1189,
+    "average_test": 1189.0,
     "average_test_update_date": "2021-02-03"
   },
   {
@@ -10916,7 +10916,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 797,
     "cumulative_recovered": 15017,
-    "average_test": 1312,
+    "average_test": 1312.0,
     "average_test_update_date": "2021-02-04"
   },
   {
@@ -10944,7 +10944,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 533,
     "cumulative_recovered": 15550,
-    "average_test": 1468,
+    "average_test": 1468.0,
     "average_test_update_date": "2021-02-05"
   },
   {
@@ -10972,7 +10972,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 943,
     "cumulative_recovered": 16493,
-    "average_test": 1452,
+    "average_test": 1452.0,
     "average_test_update_date": "2021-02-06"
   },
   {
@@ -11000,7 +11000,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 668,
     "cumulative_recovered": 17161,
-    "average_test": 1452,
+    "average_test": 1452.0,
     "average_test_update_date": "2021-02-07"
   },
   {
@@ -11028,7 +11028,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 468,
     "cumulative_recovered": 17629,
-    "average_test": 1511,
+    "average_test": 1511.0,
     "average_test_update_date": "2021-02-08"
   },
   {
@@ -11056,7 +11056,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 956,
     "cumulative_recovered": 18585,
-    "average_test": 1625,
+    "average_test": 1625.0,
     "average_test_update_date": "2021-02-09"
   },
   {
@@ -11084,7 +11084,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 548,
     "cumulative_recovered": 19133,
-    "average_test": 1696,
+    "average_test": 1696.0,
     "average_test_update_date": "2021-02-10"
   },
   {
@@ -11112,7 +11112,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 885,
     "cumulative_recovered": 20018,
-    "average_test": 1827,
+    "average_test": 1827.0,
     "average_test_update_date": "2021-02-11"
   },
   {
@@ -11140,7 +11140,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 411,
     "cumulative_recovered": 20429,
-    "average_test": 1754,
+    "average_test": 1754.0,
     "average_test_update_date": "2021-02-12"
   },
   {
@@ -11168,7 +11168,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 970,
     "cumulative_recovered": 21399,
-    "average_test": 1737,
+    "average_test": 1737.0,
     "average_test_update_date": "2021-02-13"
   },
   {
@@ -11196,7 +11196,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 931,
     "cumulative_recovered": 22330,
-    "average_test": 1731,
+    "average_test": 1731.0,
     "average_test_update_date": "2021-02-14"
   },
   {
@@ -11224,7 +11224,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 772,
     "cumulative_recovered": 23102,
-    "average_test": 1835,
+    "average_test": 1835.0,
     "average_test_update_date": "2021-02-15"
   },
   {
@@ -11252,7 +11252,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 680,
     "cumulative_recovered": 23782,
-    "average_test": 1915,
+    "average_test": 1915.0,
     "average_test_update_date": "2021-02-16"
   },
   {
@@ -11280,7 +11280,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 134,
     "cumulative_recovered": 23916,
-    "average_test": 1924,
+    "average_test": 1924.0,
     "average_test_update_date": "2021-02-17"
   },
   {
@@ -11308,7 +11308,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 249,
     "cumulative_recovered": 24165,
-    "average_test": 1829,
+    "average_test": 1829.0,
     "average_test_update_date": "2021-02-18"
   },
   {
@@ -11336,7 +11336,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 124,
     "cumulative_recovered": 24289,
-    "average_test": 1615,
+    "average_test": 1615.0,
     "average_test_update_date": "2021-02-19"
   },
   {
@@ -11364,7 +11364,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 59,
     "cumulative_recovered": 24348,
-    "average_test": 1596,
+    "average_test": 1596.0,
     "average_test_update_date": "2021-02-20"
   },
   {
@@ -11392,7 +11392,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 156,
     "cumulative_recovered": 24504,
-    "average_test": 1601,
+    "average_test": 1601.0,
     "average_test_update_date": "2021-02-21"
   },
   {
@@ -11420,7 +11420,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 76,
     "cumulative_recovered": 24580,
-    "average_test": 1528,
+    "average_test": 1528.0,
     "average_test_update_date": "2021-02-22"
   },
   {
@@ -11448,7 +11448,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 85,
     "cumulative_recovered": 24665,
-    "average_test": 1452,
+    "average_test": 1452.0,
     "average_test_update_date": "2021-02-23"
   },
   {
@@ -11476,7 +11476,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 96,
     "cumulative_recovered": 24761,
-    "average_test": 1412,
+    "average_test": 1412.0,
     "average_test_update_date": "2021-02-24"
   },
   {
@@ -11504,7 +11504,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 192,
     "cumulative_recovered": 24953,
-    "average_test": 1346,
+    "average_test": 1346.0,
     "average_test_update_date": "2021-02-25"
   },
   {
@@ -11532,7 +11532,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 218,
     "cumulative_recovered": 25171,
-    "average_test": 1353,
+    "average_test": 1353.0,
     "average_test_update_date": "2021-02-26"
   },
   {
@@ -11560,7 +11560,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 70,
     "cumulative_recovered": 25241,
-    "average_test": 1354,
+    "average_test": 1354.0,
     "average_test_update_date": "2021-02-27"
   },
   {
@@ -11588,7 +11588,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 106,
     "cumulative_recovered": 25347,
-    "average_test": 1363,
+    "average_test": 1363.0,
     "average_test_update_date": "2021-02-28"
   },
   {
@@ -11616,7 +11616,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 196,
     "cumulative_recovered": 25543,
-    "average_test": 1282,
+    "average_test": 1282.0,
     "average_test_update_date": "2021-03-01"
   },
   {
@@ -11644,7 +11644,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 96,
     "cumulative_recovered": 25639,
-    "average_test": 1216,
+    "average_test": 1216.0,
     "average_test_update_date": "2021-03-02"
   },
   {
@@ -11672,7 +11672,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 63,
     "cumulative_recovered": 25702,
-    "average_test": 1223,
+    "average_test": 1223.0,
     "average_test_update_date": "2021-03-03"
   },
   {
@@ -11700,7 +11700,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 79,
     "cumulative_recovered": 25781,
-    "average_test": 1199,
+    "average_test": 1199.0,
     "average_test_update_date": "2021-03-04"
   },
   {
@@ -11728,7 +11728,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 79,
     "cumulative_recovered": 25860,
-    "average_test": 1179,
+    "average_test": 1179.0,
     "average_test_update_date": "2021-03-05"
   },
   {
@@ -11756,7 +11756,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 45,
     "cumulative_recovered": 25905,
-    "average_test": 1175,
+    "average_test": 1175.0,
     "average_test_update_date": "2021-03-06"
   },
   {
@@ -11784,7 +11784,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 58,
     "cumulative_recovered": 25963,
-    "average_test": 1165,
+    "average_test": 1165.0,
     "average_test_update_date": "2021-03-07"
   },
   {
@@ -11812,7 +11812,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 33,
     "cumulative_recovered": 25996,
-    "average_test": 1211,
+    "average_test": 1211.0,
     "average_test_update_date": "2021-03-08"
   },
   {
@@ -11840,7 +11840,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 74,
     "cumulative_recovered": 26070,
-    "average_test": 1205,
+    "average_test": 1205.0,
     "average_test_update_date": "2021-03-09"
   },
   {
@@ -11868,7 +11868,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 95,
     "cumulative_recovered": 26165,
-    "average_test": 1201,
+    "average_test": 1201.0,
     "average_test_update_date": "2021-03-10"
   },
   {
@@ -11896,7 +11896,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 54,
     "cumulative_recovered": 26219,
-    "average_test": 1155,
+    "average_test": 1155.0,
     "average_test_update_date": "2021-03-11"
   },
   {
@@ -11924,7 +11924,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 56,
     "cumulative_recovered": 26275,
-    "average_test": 1234,
+    "average_test": 1234.0,
     "average_test_update_date": "2021-03-12"
   },
   {
@@ -11952,7 +11952,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 30,
     "cumulative_recovered": 26305,
-    "average_test": 1237,
+    "average_test": 1237.0,
     "average_test_update_date": "2021-03-13"
   },
   {
@@ -11980,7 +11980,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 68,
     "cumulative_recovered": 26373,
-    "average_test": 1284,
+    "average_test": 1284.0,
     "average_test_update_date": "2021-03-14"
   },
   {
@@ -12008,7 +12008,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 80,
     "cumulative_recovered": 26453,
-    "average_test": 1346,
+    "average_test": 1346.0,
     "average_test_update_date": "2021-03-15"
   },
   {
@@ -12036,7 +12036,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 65,
     "cumulative_recovered": 26518,
-    "average_test": 1454,
+    "average_test": 1454.0,
     "average_test_update_date": "2021-03-16"
   },
   {
@@ -12064,7 +12064,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 40,
     "cumulative_recovered": 26558,
-    "average_test": 1541,
+    "average_test": 1541.0,
     "average_test_update_date": "2021-03-17"
   },
   {
@@ -12092,7 +12092,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 38,
     "cumulative_recovered": 26596,
-    "average_test": 1866,
+    "average_test": 1866.0,
     "average_test_update_date": "2021-03-18"
   },
   {
@@ -12120,7 +12120,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 73,
     "cumulative_recovered": 26669,
-    "average_test": 2034,
+    "average_test": 2034.0,
     "average_test_update_date": "2021-03-19"
   },
   {
@@ -12148,7 +12148,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 62,
     "cumulative_recovered": 26731,
-    "average_test": 2101,
+    "average_test": 2101.0,
     "average_test_update_date": "2021-03-20"
   },
   {
@@ -12176,7 +12176,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 86,
     "cumulative_recovered": 26817,
-    "average_test": 2137,
+    "average_test": 2137.0,
     "average_test_update_date": "2021-03-21"
   },
   {
@@ -12204,7 +12204,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 65,
     "cumulative_recovered": 26882,
-    "average_test": 2225,
+    "average_test": 2225.0,
     "average_test_update_date": "2021-03-22"
   },
   {
@@ -12232,7 +12232,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 103,
     "cumulative_recovered": 26985,
-    "average_test": 2266,
+    "average_test": 2266.0,
     "average_test_update_date": "2021-03-23"
   },
   {
@@ -12260,7 +12260,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 107,
     "cumulative_recovered": 27092,
-    "average_test": 2301,
+    "average_test": 2301.0,
     "average_test_update_date": "2021-03-24"
   },
   {
@@ -12288,7 +12288,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 73,
     "cumulative_recovered": 27165,
-    "average_test": 2571,
+    "average_test": 2571.0,
     "average_test_update_date": "2021-03-25"
   },
   {
@@ -12316,7 +12316,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 86,
     "cumulative_recovered": 27251,
-    "average_test": 2643,
+    "average_test": 2643.0,
     "average_test_update_date": "2021-03-26"
   },
   {
@@ -12344,7 +12344,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 104,
     "cumulative_recovered": 27355,
-    "average_test": 2719,
+    "average_test": 2719.0,
     "average_test_update_date": "2021-03-27"
   },
   {
@@ -12372,7 +12372,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 103,
     "cumulative_recovered": 27458,
-    "average_test": 2722,
+    "average_test": 2722.0,
     "average_test_update_date": "2021-03-28"
   },
   {
@@ -12400,7 +12400,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 74,
     "cumulative_recovered": 27532,
-    "average_test": 2700,
+    "average_test": 2700.0,
     "average_test_update_date": "2021-03-29"
   },
   {
@@ -12428,7 +12428,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 66,
     "cumulative_recovered": 27598,
-    "average_test": 2731,
+    "average_test": 2731.0,
     "average_test_update_date": "2021-03-30"
   },
   {
@@ -12456,7 +12456,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 47,
     "cumulative_recovered": 27645,
-    "average_test": 2638,
+    "average_test": 2638.0,
     "average_test_update_date": "2021-03-31"
   },
   {
@@ -12484,7 +12484,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 122,
     "cumulative_recovered": 27767,
-    "average_test": 2364,
+    "average_test": 2364.0,
     "average_test_update_date": "2021-04-01"
   },
   {
@@ -12512,7 +12512,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 58,
     "cumulative_recovered": 27825,
-    "average_test": 2227,
+    "average_test": 2227.0,
     "average_test_update_date": "2021-04-02"
   },
   {
@@ -12540,7 +12540,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 62,
     "cumulative_recovered": 27887,
-    "average_test": 2234,
+    "average_test": 2234.0,
     "average_test_update_date": "2021-04-03"
   },
   {
@@ -12568,7 +12568,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 106,
     "cumulative_recovered": 27993,
-    "average_test": 2225,
+    "average_test": 2225.0,
     "average_test_update_date": "2021-04-04"
   },
   {
@@ -12596,7 +12596,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 66,
     "cumulative_recovered": 28059,
-    "average_test": 2190,
+    "average_test": 2190.0,
     "average_test_update_date": "2021-04-05"
   },
   {
@@ -12624,7 +12624,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 108,
     "cumulative_recovered": 28167,
-    "average_test": 2109,
+    "average_test": 2109.0,
     "average_test_update_date": "2021-04-06"
   },
   {
@@ -12652,7 +12652,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 121,
     "cumulative_recovered": 28288,
-    "average_test": 2253,
+    "average_test": 2253.0,
     "average_test_update_date": "2021-04-07"
   },
   {
@@ -12680,7 +12680,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 32,
     "cumulative_recovered": 28320,
-    "average_test": 2338,
+    "average_test": 2338.0,
     "average_test_update_date": "2021-04-08"
   },
   {
@@ -12708,7 +12708,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 27,
     "cumulative_recovered": 28347,
-    "average_test": 2894,
+    "average_test": 2894.0,
     "average_test_update_date": "2021-04-09"
   },
   {
@@ -12736,7 +12736,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 33,
     "cumulative_recovered": 28380,
-    "average_test": 3389,
+    "average_test": 3389.0,
     "average_test_update_date": "2021-04-10"
   },
   {
@@ -12764,7 +12764,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 53,
     "cumulative_recovered": 28433,
-    "average_test": 4005,
+    "average_test": 4005.0,
     "average_test_update_date": "2021-04-11"
   },
   {
@@ -12792,7 +12792,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 34,
     "cumulative_recovered": 28467,
-    "average_test": 4427,
+    "average_test": 4427.0,
     "average_test_update_date": "2021-04-12"
   },
   {
@@ -12820,7 +12820,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 40,
     "cumulative_recovered": 28507,
-    "average_test": 4529,
+    "average_test": 4529.0,
     "average_test_update_date": "2021-04-13"
   },
   {
@@ -12848,7 +12848,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 34,
     "cumulative_recovered": 28541,
-    "average_test": 4764,
+    "average_test": 4764.0,
     "average_test_update_date": "2021-04-14"
   },
   {
@@ -12876,7 +12876,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 61,
     "cumulative_recovered": 28602,
-    "average_test": 5044,
+    "average_test": 5044.0,
     "average_test_update_date": "2021-04-15"
   },
   {
@@ -12904,7 +12904,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 97,
     "cumulative_recovered": 28699,
-    "average_test": 5580,
+    "average_test": 5580.0,
     "average_test_update_date": "2021-04-16"
   },
   {
@@ -12932,7 +12932,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 90,
     "cumulative_recovered": 28789,
-    "average_test": 6453,
+    "average_test": 6453.0,
     "average_test_update_date": "2021-04-17"
   },
   {
@@ -12960,7 +12960,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 113,
     "cumulative_recovered": 28902,
-    "average_test": 6967,
+    "average_test": 6967.0,
     "average_test_update_date": "2021-04-18"
   },
   {
@@ -12988,7 +12988,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 104,
     "cumulative_recovered": 29006,
-    "average_test": 7379,
+    "average_test": 7379.0,
     "average_test_update_date": "2021-04-19"
   },
   {
@@ -13016,7 +13016,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 171,
     "cumulative_recovered": 29177,
-    "average_test": 8230,
+    "average_test": 8230.0,
     "average_test_update_date": "2021-04-20"
   },
   {
@@ -13044,7 +13044,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 413,
     "cumulative_recovered": 29590,
-    "average_test": 8826,
+    "average_test": 8826.0,
     "average_test_update_date": "2021-04-21"
   },
   {
@@ -13072,7 +13072,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 477,
     "cumulative_recovered": 30067,
-    "average_test": 9252,
+    "average_test": 9252.0,
     "average_test_update_date": "2021-04-22"
   },
   {
@@ -13100,7 +13100,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 341,
     "cumulative_recovered": 30408,
-    "average_test": 9342,
+    "average_test": 9342.0,
     "average_test_update_date": "2021-04-23"
   },
   {
@@ -13128,7 +13128,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 377,
     "cumulative_recovered": 30785,
-    "average_test": 9680,
+    "average_test": 9680.0,
     "average_test_update_date": "2021-04-24"
   },
   {
@@ -13156,7 +13156,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 547,
     "cumulative_recovered": 31332,
-    "average_test": 9551,
+    "average_test": 9551.0,
     "average_test_update_date": "2021-04-25"
   },
   {
@@ -13184,7 +13184,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 480,
     "cumulative_recovered": 31812,
-    "average_test": 9880,
+    "average_test": 9880.0,
     "average_test_update_date": "2021-04-26"
   },
   {
@@ -13212,7 +13212,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 1958,
     "cumulative_recovered": 33770,
-    "average_test": 10646,
+    "average_test": 10646.0,
     "average_test_update_date": "2021-04-27"
   },
   {
@@ -13240,7 +13240,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 851,
     "cumulative_recovered": 34621,
-    "average_test": 11767,
+    "average_test": 11767.0,
     "average_test_update_date": "2021-04-28"
   },
   {
@@ -13268,7 +13268,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 992,
     "cumulative_recovered": 35613,
-    "average_test": 12579,
+    "average_test": 12579.0,
     "average_test_update_date": "2021-04-29"
   },
   {
@@ -13296,7 +13296,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 860,
     "cumulative_recovered": 36473,
-    "average_test": 13415,
+    "average_test": 13415.0,
     "average_test_update_date": "2021-04-30"
   },
   {
@@ -13324,7 +13324,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 1821,
     "cumulative_recovered": 38294,
-    "average_test": 13776,
+    "average_test": 13776.0,
     "average_test_update_date": "2021-05-01"
   },
   {
@@ -13352,7 +13352,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 1183,
     "cumulative_recovered": 39477,
-    "average_test": 14360,
+    "average_test": 14360.0,
     "average_test_update_date": "2021-05-02"
   },
   {
@@ -13380,7 +13380,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 1726,
     "cumulative_recovered": 41203,
-    "average_test": 15052,
+    "average_test": 15052.0,
     "average_test_update_date": "2021-05-03"
   },
   {
@@ -13408,7 +13408,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 1490,
     "cumulative_recovered": 42693,
-    "average_test": 15356,
+    "average_test": 15356.0,
     "average_test_update_date": "2021-05-04"
   },
   {
@@ -13436,7 +13436,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 1886,
     "cumulative_recovered": 44579,
-    "average_test": 15849,
+    "average_test": 15849.0,
     "average_test_update_date": "2021-05-05"
   },
   {
@@ -13464,7 +13464,7 @@
     "cumulative_prison_cases": 0,
     "new_recovered": 2435,
     "cumulative_recovered": 47014,
-    "average_test": 16822,
+    "average_test": 16822.0,
     "average_test_update_date": "2021-05-06"
   },
   {
@@ -13492,7 +13492,7 @@
     "cumulative_prison_cases": 1,
     "new_recovered": 2377,
     "cumulative_recovered": 49391,
-    "average_test": 17889,
+    "average_test": 17889.0,
     "average_test_update_date": "2021-05-07"
   },
   {
@@ -13520,7 +13520,7 @@
     "cumulative_prison_cases": 1,
     "new_recovered": 2247,
     "cumulative_recovered": 51638,
-    "average_test": 18455,
+    "average_test": 18455.0,
     "average_test_update_date": "2021-05-08"
   },
   {
@@ -13548,7 +13548,7 @@
     "cumulative_prison_cases": 1,
     "new_recovered": 2186,
     "cumulative_recovered": 53824,
-    "average_test": 18971,
+    "average_test": 18971.0,
     "average_test_update_date": "2021-05-09"
   },
   {
@@ -13576,7 +13576,7 @@
     "cumulative_prison_cases": 1,
     "new_recovered": 1603,
     "cumulative_recovered": 55427,
-    "average_test": 19025,
+    "average_test": 19025.0,
     "average_test_update_date": "2021-05-10"
   },
   {
@@ -13604,7 +13604,7 @@
     "cumulative_prison_cases": 1,
     "new_recovered": 1829,
     "cumulative_recovered": 57256,
-    "average_test": 19485,
+    "average_test": 19485.0,
     "average_test_update_date": "2021-05-11"
   },
   {
@@ -13632,7 +13632,7 @@
     "cumulative_prison_cases": 1,
     "new_recovered": 2006,
     "cumulative_recovered": 59262,
-    "average_test": 19915,
+    "average_test": 19915.0,
     "average_test_update_date": "2021-05-12"
   },
   {
@@ -13660,7 +13660,7 @@
     "cumulative_prison_cases": 2836,
     "new_recovered": 1572,
     "cumulative_recovered": 60834,
-    "average_test": 20768,
+    "average_test": 20768.0,
     "average_test_update_date": "2021-05-13"
   },
   {
@@ -13688,7 +13688,7 @@
     "cumulative_prison_cases": 3020,
     "new_recovered": 1701,
     "cumulative_recovered": 62535,
-    "average_test": 21383,
+    "average_test": 21383.0,
     "average_test_update_date": "2021-05-14"
   },
   {
@@ -13716,7 +13716,7 @@
     "cumulative_prison_cases": 3897,
     "new_recovered": 1351,
     "cumulative_recovered": 63886,
-    "average_test": 21663,
+    "average_test": 21663.0,
     "average_test_update_date": "2021-05-15"
   },
   {
@@ -13744,7 +13744,7 @@
     "cumulative_prison_cases": 3899,
     "new_recovered": 2136,
     "cumulative_recovered": 66022,
-    "average_test": 21876,
+    "average_test": 21876.0,
     "average_test_update_date": "2021-05-16"
   },
   {
@@ -13772,7 +13772,7 @@
     "cumulative_prison_cases": 10752,
     "new_recovered": 1397,
     "cumulative_recovered": 67419,
-    "average_test": 22385,
+    "average_test": 22385.0,
     "average_test_update_date": "2021-05-17"
   },
   {
@@ -13800,7 +13800,7 @@
     "cumulative_prison_cases": 11432,
     "new_recovered": 2718,
     "cumulative_recovered": 70137,
-    "average_test": 23430,
+    "average_test": 23430.0,
     "average_test_update_date": "2021-05-18"
   },
   {
@@ -13828,7 +13828,7 @@
     "cumulative_prison_cases": 12930,
     "new_recovered": 4450,
     "cumulative_recovered": 74587,
-    "average_test": 24243,
+    "average_test": 24243.0,
     "average_test_update_date": "2021-05-19"
   },
   {
@@ -13856,7 +13856,7 @@
     "cumulative_prison_cases": 13601,
     "new_recovered": 2268,
     "cumulative_recovered": 76855,
-    "average_test": 24550,
+    "average_test": 24550.0,
     "average_test_update_date": "2021-05-20"
   },
   {
@@ -13884,7 +13884,7 @@
     "cumulative_prison_cases": 14552,
     "new_recovered": 2868,
     "cumulative_recovered": 79723,
-    "average_test": 25469,
+    "average_test": 25469.0,
     "average_test_update_date": "2021-05-21"
   },
   {
@@ -13912,7 +13912,7 @@
     "cumulative_prison_cases": 15157,
     "new_recovered": 2900,
     "cumulative_recovered": 82623,
-    "average_test": 26855,
+    "average_test": 26855.0,
     "average_test_update_date": "2021-05-22"
   },
   {
@@ -13940,7 +13940,7 @@
     "cumulative_prison_cases": 15617,
     "new_recovered": 2131,
     "cumulative_recovered": 84754,
-    "average_test": 27572,
+    "average_test": 27572.0,
     "average_test_update_date": "2021-05-23"
   },
   {
@@ -13968,7 +13968,7 @@
     "cumulative_prison_cases": 15823,
     "new_recovered": 1565,
     "cumulative_recovered": 86319,
-    "average_test": 28875,
+    "average_test": 28875.0,
     "average_test_update_date": "2021-05-24"
   },
   {
@@ -13996,7 +13996,7 @@
     "cumulative_prison_cases": 16705,
     "new_recovered": 3094,
     "cumulative_recovered": 89413,
-    "average_test": 29890,
+    "average_test": 29890.0,
     "average_test_update_date": "2021-05-25"
   },
   {
@@ -14024,7 +14024,7 @@
     "cumulative_prison_cases": 17184,
     "new_recovered": 2571,
     "cumulative_recovered": 91984,
-    "average_test": 31547,
+    "average_test": 31547.0,
     "average_test_update_date": "2021-05-26"
   },
   {
@@ -14052,7 +14052,7 @@
     "cumulative_prison_cases": 18403,
     "new_recovered": 2063,
     "cumulative_recovered": 94047,
-    "average_test": 33083,
+    "average_test": 33083.0,
     "average_test_update_date": "2021-05-27"
   },
   {
@@ -14080,7 +14080,7 @@
     "cumulative_prison_cases": 19697,
     "new_recovered": 4044,
     "cumulative_recovered": 98091,
-    "average_test": 34499,
+    "average_test": 34499.0,
     "average_test_update_date": "2021-05-28"
   },
   {
@@ -14108,7 +14108,7 @@
     "cumulative_prison_cases": 22399,
     "new_recovered": 4439,
     "cumulative_recovered": 102530,
-    "average_test": 35454,
+    "average_test": 35454.0,
     "average_test_update_date": "2021-05-29"
   },
   {
@@ -14136,7 +14136,7 @@
     "cumulative_prison_cases": 24301,
     "new_recovered": 2933,
     "cumulative_recovered": 105463,
-    "average_test": 36083,
+    "average_test": 36083.0,
     "average_test_update_date": "2021-05-30"
   },
   {
@@ -14164,7 +14164,7 @@
     "cumulative_prison_cases": 26254,
     "new_recovered": 3101,
     "cumulative_recovered": 108564,
-    "average_test": 36830,
+    "average_test": 36830.0,
     "average_test_update_date": "2021-05-31"
   },
   {
@@ -14192,7 +14192,7 @@
     "cumulative_prison_cases": 26331,
     "new_recovered": 3390,
     "cumulative_recovered": 111954,
-    "average_test": 37591,
+    "average_test": 37591.0,
     "average_test_update_date": "2021-06-01"
   },
   {
@@ -14220,7 +14220,7 @@
     "cumulative_prison_cases": 27418,
     "new_recovered": 2843,
     "cumulative_recovered": 114797,
-    "average_test": 37766,
+    "average_test": 37766.0,
     "average_test_update_date": "2021-06-02"
   },
   {
@@ -14248,7 +14248,7 @@
     "cumulative_prison_cases": 28648,
     "new_recovered": 3626,
     "cumulative_recovered": 118423,
-    "average_test": 37524,
+    "average_test": 37524.0,
     "average_test_update_date": "2021-06-03"
   },
   {
@@ -14276,7 +14276,7 @@
     "cumulative_prison_cases": 28837,
     "new_recovered": 2493,
     "cumulative_recovered": 120916,
-    "average_test": 37224,
+    "average_test": 37224.0,
     "average_test_update_date": "2021-06-04"
   },
   {
@@ -14304,7 +14304,7 @@
     "cumulative_prison_cases": 29152,
     "new_recovered": 3396,
     "cumulative_recovered": 124312,
-    "average_test": 36209,
+    "average_test": 36209.0,
     "average_test_update_date": "2021-06-05"
   },
   {
@@ -14332,7 +14332,7 @@
     "cumulative_prison_cases": 29756,
     "new_recovered": 2424,
     "cumulative_recovered": 126736,
-    "average_test": 35567,
+    "average_test": 35567.0,
     "average_test_update_date": "2021-06-06"
   },
   {
@@ -14360,7 +14360,7 @@
     "cumulative_prison_cases": 29847,
     "new_recovered": 2999,
     "cumulative_recovered": 129735,
-    "average_test": 36213,
+    "average_test": 36213.0,
     "average_test_update_date": "2021-06-07"
   },
   {
@@ -14388,7 +14388,7 @@
     "cumulative_prison_cases": 30381,
     "new_recovered": 2483,
     "cumulative_recovered": 132218,
-    "average_test": 35772,
+    "average_test": 35772.0,
     "average_test_update_date": "2021-06-08"
   },
   {
@@ -14416,7 +14416,7 @@
     "cumulative_prison_cases": 30661,
     "new_recovered": 4253,
     "cumulative_recovered": 136471,
-    "average_test": 34385,
+    "average_test": 34385.0,
     "average_test_update_date": "2021-06-09"
   },
   {
@@ -14444,7 +14444,7 @@
     "cumulative_prison_cases": 30763,
     "new_recovered": 3035,
     "cumulative_recovered": 139506,
-    "average_test": 33303,
+    "average_test": 33303.0,
     "average_test_update_date": "2021-06-10"
   },
   {
@@ -14472,7 +14472,7 @@
     "cumulative_prison_cases": 31057,
     "new_recovered": 5711,
     "cumulative_recovered": 145217,
-    "average_test": 32238,
+    "average_test": 32238.0,
     "average_test_update_date": "2021-06-11"
   },
   {
@@ -14500,7 +14500,7 @@
     "cumulative_prison_cases": 31949,
     "new_recovered": 5273,
     "cumulative_recovered": 150490,
-    "average_test": 32732,
+    "average_test": 32732.0,
     "average_test_update_date": "2021-06-12"
   },
   {
@@ -14528,7 +14528,7 @@
     "cumulative_prison_cases": 32358,
     "new_recovered": 4143,
     "cumulative_recovered": 154633,
-    "average_test": 32186,
+    "average_test": 32186.0,
     "average_test_update_date": "2021-06-13"
   },
   {
@@ -14556,7 +14556,7 @@
     "cumulative_prison_cases": 33142,
     "new_recovered": 3530,
     "cumulative_recovered": 158163,
-    "average_test": 31832,
+    "average_test": 31832.0,
     "average_test_update_date": "2021-06-14"
   },
   {
@@ -14584,7 +14584,7 @@
     "cumulative_prison_cases": 33782,
     "new_recovered": 4774,
     "cumulative_recovered": 162937,
-    "average_test": 31433,
+    "average_test": 31433.0,
     "average_test_update_date": "2021-06-15"
   },
   {
@@ -14612,7 +14612,7 @@
     "cumulative_prison_cases": 33808,
     "new_recovered": 4947,
     "cumulative_recovered": 167884,
-    "average_test": 31404,
+    "average_test": 31404.0,
     "average_test_update_date": "2021-06-16"
   },
   {
@@ -14640,7 +14640,7 @@
     "cumulative_prison_cases": 34265,
     "new_recovered": 4651,
     "cumulative_recovered": 172535,
-    "average_test": 32380,
+    "average_test": 32380.0,
     "average_test_update_date": "2021-06-17"
   },
   {
@@ -14668,7 +14668,7 @@
     "cumulative_prison_cases": 34724,
     "new_recovered": 4094,
     "cumulative_recovered": 176629,
-    "average_test": 32990,
+    "average_test": 32990.0,
     "average_test_update_date": "2021-06-18"
   },
   {
@@ -14696,7 +14696,7 @@
     "cumulative_prison_cases": 35159,
     "new_recovered": 4948,
     "cumulative_recovered": 181577,
-    "average_test": 33493,
+    "average_test": 33493.0,
     "average_test_update_date": "2021-06-19"
   },
   {
@@ -14724,7 +14724,7 @@
     "cumulative_prison_cases": 35737,
     "new_recovered": 2401,
     "cumulative_recovered": 183978,
-    "average_test": 33990,
+    "average_test": 33990.0,
     "average_test_update_date": "2021-06-20"
   },
   {
@@ -14752,7 +14752,7 @@
     "cumulative_prison_cases": 35877,
     "new_recovered": 2030,
     "cumulative_recovered": 186008,
-    "average_test": 33522,
+    "average_test": 33522.0,
     "average_test_update_date": "2021-06-21"
   },
   {
@@ -14780,7 +14780,7 @@
     "cumulative_prison_cases": 35952,
     "new_recovered": 2047,
     "cumulative_recovered": 188055,
-    "average_test": 34353,
+    "average_test": 34353.0,
     "average_test_update_date": "2021-06-22"
   },
   {
@@ -14808,7 +14808,7 @@
     "cumulative_prison_cases": 35988,
     "new_recovered": 1941,
     "cumulative_recovered": 189996,
-    "average_test": 35494,
+    "average_test": 35494.0,
     "average_test_update_date": "2021-06-23"
   },
   {
@@ -14836,7 +14836,7 @@
     "cumulative_prison_cases": 36217,
     "new_recovered": 1578,
     "cumulative_recovered": 191574,
-    "average_test": 36094,
+    "average_test": 36094.0,
     "average_test_update_date": "2021-06-24"
   },
   {
@@ -14864,7 +14864,7 @@
     "cumulative_prison_cases": 36379,
     "new_recovered": 1751,
     "cumulative_recovered": 193325,
-    "average_test": 36924,
+    "average_test": 36924.0,
     "average_test_update_date": "2021-06-25"
   },
   {
@@ -14892,7 +14892,7 @@
     "cumulative_prison_cases": 36451,
     "new_recovered": 3569,
     "cumulative_recovered": 196894,
-    "average_test": 36890,
+    "average_test": 36890.0,
     "average_test_update_date": "2021-06-26"
   },
   {
@@ -14920,7 +14920,7 @@
     "cumulative_prison_cases": 36496,
     "new_recovered": 2253,
     "cumulative_recovered": 199147,
-    "average_test": 37708,
+    "average_test": 37708.0,
     "average_test_update_date": "2021-06-27"
   },
   {
@@ -14948,7 +14948,7 @@
     "cumulative_prison_cases": 36505,
     "new_recovered": 3343,
     "cumulative_recovered": 202490,
-    "average_test": 38831,
+    "average_test": 38831.0,
     "average_test_update_date": "2021-06-28"
   },
   {
@@ -14976,7 +14976,7 @@
     "cumulative_prison_cases": 36515,
     "new_recovered": 2793,
     "cumulative_recovered": 205283,
-    "average_test": 39830,
+    "average_test": 39830.0,
     "average_test_update_date": "2021-06-29"
   },
   {
@@ -15004,7 +15004,7 @@
     "cumulative_prison_cases": 36642,
     "new_recovered": 2415,
     "cumulative_recovered": 207698,
-    "average_test": 41693,
+    "average_test": 41693.0,
     "average_test_update_date": "2021-06-30"
   },
   {
@@ -15032,7 +15032,7 @@
     "cumulative_prison_cases": 36686,
     "new_recovered": 3223,
     "cumulative_recovered": 210921,
-    "average_test": 42875,
+    "average_test": 42875.0,
     "average_test_update_date": "2021-07-01"
   },
   {
@@ -15060,7 +15060,7 @@
     "cumulative_prison_cases": 36893,
     "new_recovered": 3638,
     "cumulative_recovered": 214559,
-    "average_test": 44261,
+    "average_test": 44261.0,
     "average_test_update_date": "2021-07-02"
   },
   {
@@ -15088,7 +15088,7 @@
     "cumulative_prison_cases": 37187,
     "new_recovered": 3159,
     "cumulative_recovered": 217718,
-    "average_test": 45674,
+    "average_test": 45674.0,
     "average_test_update_date": "2021-07-03"
   },
   {
@@ -15116,7 +15116,7 @@
     "cumulative_prison_cases": 37226,
     "new_recovered": 3404,
     "cumulative_recovered": 221122,
-    "average_test": 46442,
+    "average_test": 46442.0,
     "average_test_update_date": "2021-07-04"
   },
   {
@@ -15144,7 +15144,7 @@
     "cumulative_prison_cases": 37310,
     "new_recovered": 2534,
     "cumulative_recovered": 223656,
-    "average_test": 48060,
+    "average_test": 48060.0,
     "average_test_update_date": "2021-07-05"
   },
   {
@@ -15172,7 +15172,7 @@
     "cumulative_prison_cases": 37347,
     "new_recovered": 3586,
     "cumulative_recovered": 227242,
-    "average_test": 50291,
+    "average_test": 50291.0,
     "average_test_update_date": "2021-07-06"
   },
   {
@@ -15200,7 +15200,7 @@
     "cumulative_prison_cases": 37402,
     "new_recovered": 4148,
     "cumulative_recovered": 231390,
-    "average_test": 51969,
+    "average_test": 51969.0,
     "average_test_update_date": "2021-07-07"
   },
   {
@@ -15228,7 +15228,7 @@
     "cumulative_prison_cases": 37470,
     "new_recovered": 4978,
     "cumulative_recovered": 236368,
-    "average_test": 53931,
+    "average_test": 53931.0,
     "average_test_update_date": "2021-07-08"
   },
   {
@@ -15256,7 +15256,7 @@
     "cumulative_prison_cases": 37748,
     "new_recovered": 3928,
     "cumulative_recovered": 240296,
-    "average_test": 55089,
+    "average_test": 55089.0,
     "average_test_update_date": "2021-07-09"
   },
   {
@@ -15284,7 +15284,7 @@
     "cumulative_prison_cases": 37940,
     "new_recovered": 3841,
     "cumulative_recovered": 244137,
-    "average_test": 56723,
+    "average_test": 56723.0,
     "average_test_update_date": "2021-07-10"
   },
   {
@@ -15312,7 +15312,7 @@
     "cumulative_prison_cases": 38043,
     "new_recovered": 4053,
     "cumulative_recovered": 248190,
-    "average_test": 57472,
+    "average_test": 57472.0,
     "average_test_update_date": "2021-07-11"
   },
   {
@@ -15340,7 +15340,7 @@
     "cumulative_prison_cases": 38116,
     "new_recovered": 3687,
     "cumulative_recovered": 251877,
-    "average_test": 57817,
+    "average_test": 57817.0,
     "average_test_update_date": "2021-07-12"
   },
   {
@@ -15368,7 +15368,7 @@
     "cumulative_prison_cases": 38262,
     "new_recovered": 3797,
     "cumulative_recovered": 255674,
-    "average_test": 58563,
+    "average_test": 58563.0,
     "average_test_update_date": "2021-07-13"
   },
   {
@@ -15396,7 +15396,7 @@
     "cumulative_prison_cases": 38391,
     "new_recovered": 5129,
     "cumulative_recovered": 260803,
-    "average_test": 59182,
+    "average_test": 59182.0,
     "average_test_update_date": "2021-07-14"
   },
   {
@@ -15424,7 +15424,7 @@
     "cumulative_prison_cases": 38470,
     "new_recovered": 5543,
     "cumulative_recovered": 266346,
-    "average_test": 59469,
+    "average_test": 59469.0,
     "average_test_update_date": "2021-07-15"
   },
   {
@@ -15452,7 +15452,7 @@
     "cumulative_prison_cases": 39085,
     "new_recovered": 5730,
     "cumulative_recovered": 272076,
-    "average_test": 59412,
+    "average_test": 59412.0,
     "average_test_update_date": "2021-07-16"
   },
   {
@@ -15480,7 +15480,7 @@
     "cumulative_prison_cases": 39212,
     "new_recovered": 6327,
     "cumulative_recovered": 278403,
-    "average_test": 59520,
+    "average_test": 59520.0,
     "average_test_update_date": "2021-07-17"
   },
   {
@@ -15508,7 +15508,7 @@
     "cumulative_prison_cases": 39530,
     "new_recovered": 5726,
     "cumulative_recovered": 284129,
-    "average_test": 60171,
+    "average_test": 60171.0,
     "average_test_update_date": "2021-07-18"
   },
   {
@@ -15536,7 +15536,7 @@
     "cumulative_prison_cases": 39630,
     "new_recovered": 5741,
     "cumulative_recovered": 289870,
-    "average_test": 59767,
+    "average_test": 59767.0,
     "average_test_update_date": "2021-07-19"
   },
   {
@@ -15564,7 +15564,7 @@
     "cumulative_prison_cases": 40225,
     "new_recovered": 6557,
     "cumulative_recovered": 296427,
-    "average_test": 58992,
+    "average_test": 58992.0,
     "average_test_update_date": "2021-07-20"
   },
   {
@@ -15592,7 +15592,7 @@
     "cumulative_prison_cases": 41274,
     "new_recovered": 8248,
     "cumulative_recovered": 304675,
-    "average_test": 58506,
+    "average_test": 58506.0,
     "average_test_update_date": "2021-07-21"
   },
   {
@@ -15620,7 +15620,7 @@
     "cumulative_prison_cases": 41819,
     "new_recovered": 7921,
     "cumulative_recovered": 312596,
-    "average_test": 57979,
+    "average_test": 57979.0,
     "average_test_update_date": "2021-07-22"
   },
   {
@@ -15648,7 +15648,7 @@
     "cumulative_prison_cases": 42891,
     "new_recovered": 7775,
     "cumulative_recovered": 320371,
-    "average_test": 57691,
+    "average_test": 57691.0,
     "average_test_update_date": "2021-07-23"
   },
   {
@@ -15676,7 +15676,7 @@
     "cumulative_prison_cases": 43546,
     "new_recovered": 7637,
     "cumulative_recovered": 328008,
-    "average_test": 56584,
+    "average_test": 56584.0,
     "average_test_update_date": "2021-07-24"
   },
   {
@@ -15704,7 +15704,7 @@
     "cumulative_prison_cases": 44187,
     "new_recovered": 6904,
     "cumulative_recovered": 334912,
-    "average_test": 56956,
+    "average_test": 56956.0,
     "average_test_update_date": "2021-07-25"
   },
   {
@@ -15732,7 +15732,7 @@
     "cumulative_prison_cases": 45228,
     "new_recovered": 6782,
     "cumulative_recovered": 341694,
-    "average_test": 56153,
+    "average_test": 56153.0,
     "average_test_update_date": "2021-07-26"
   },
   {
@@ -15760,7 +15760,7 @@
     "cumulative_prison_cases": 45473,
     "new_recovered": 9168,
     "cumulative_recovered": 350862,
-    "average_test": 55213,
+    "average_test": 55213.0,
     "average_test_update_date": "2021-07-27"
   },
   {
@@ -15788,7 +15788,7 @@
     "cumulative_prison_cases": 45675,
     "new_recovered": 10051,
     "cumulative_recovered": 360913,
-    "average_test": 53821,
+    "average_test": 53821.0,
     "average_test_update_date": "2021-07-28"
   },
   {
@@ -15816,7 +15816,7 @@
     "cumulative_prison_cases": 45936,
     "new_recovered": 9798,
     "cumulative_recovered": 370711,
-    "average_test": 53431,
+    "average_test": 53431.0,
     "average_test_update_date": "2021-07-29"
   },
   {
@@ -15844,7 +15844,7 @@
     "cumulative_prison_cases": 46617,
     "new_recovered": 10678,
     "cumulative_recovered": 381389,
-    "average_test": 53147,
+    "average_test": 53147.0,
     "average_test_update_date": "2021-07-30"
   },
   {
@@ -15872,7 +15872,7 @@
     "cumulative_prison_cases": 47427,
     "new_recovered": 10750,
     "cumulative_recovered": 392139,
-    "average_test": 52645,
+    "average_test": 52645.0,
     "average_test_update_date": "2021-07-31"
   },
   {
@@ -15900,7 +15900,7 @@
     "cumulative_prison_cases": 47801,
     "new_recovered": 13402,
     "cumulative_recovered": 405541,
-    "average_test": 52103,
+    "average_test": 52103.0,
     "average_test_update_date": "2021-08-01"
   },
   {
@@ -15928,7 +15928,7 @@
     "cumulative_prison_cases": 47976,
     "new_recovered": 13919,
     "cumulative_recovered": 419460,
-    "average_test": 51551,
+    "average_test": 51551.0,
     "average_test_update_date": "2021-08-02"
   },
   {
@@ -15956,7 +15956,7 @@
     "cumulative_prison_cases": 48719,
     "new_recovered": 18590,
     "cumulative_recovered": 438050,
-    "average_test": 49864,
+    "average_test": 49864.0,
     "average_test_update_date": "2021-08-03"
   },
   {
@@ -15984,7 +15984,7 @@
     "cumulative_prison_cases": 48906,
     "new_recovered": 17975,
     "cumulative_recovered": 456025,
-    "average_test": 49864,
+    "average_test": 49864.0,
     "average_test_update_date": "2021-08-03"
   },
   {
@@ -16012,7 +16012,7 @@
     "cumulative_prison_cases": 49168,
     "new_recovered": 17926,
     "cumulative_recovered": 473951,
-    "average_test": 49301,
+    "average_test": 49301.0,
     "average_test_update_date": "2021-08-04"
   },
   {
@@ -16040,7 +16040,7 @@
     "cumulative_prison_cases": 49652,
     "new_recovered": 22172,
     "cumulative_recovered": 496123,
-    "average_test": 49223,
+    "average_test": 49223.0,
     "average_test_update_date": "2021-08-05"
   },
   {
@@ -16068,7 +16068,7 @@
     "cumulative_prison_cases": 50575,
     "new_recovered": 21108,
     "cumulative_recovered": 517231,
-    "average_test": 49695,
+    "average_test": 49695.0,
     "average_test_update_date": "2021-08-06"
   },
   {
@@ -16096,7 +16096,7 @@
     "cumulative_prison_cases": 50925,
     "new_recovered": 18503,
     "cumulative_recovered": 535734,
-    "average_test": 50458,
+    "average_test": 50458.428000000014,
     "average_test_update_date": "2021-08-07"
   },
   {
@@ -16124,7 +16124,7 @@
     "cumulative_prison_cases": 51238,
     "new_recovered": 19819,
     "cumulative_recovered": 555553,
-    "average_test": 50036,
+    "average_test": 50035.92899999998,
     "average_test_update_date": "2021-08-08"
   },
   {
@@ -16152,7 +16152,7 @@
     "cumulative_prison_cases": 51636,
     "new_recovered": 22806,
     "cumulative_recovered": 578359,
-    "average_test": 50036,
+    "average_test": 50035.92899999998,
     "average_test_update_date": "2021-08-08"
   },
   {
@@ -16180,7 +16180,7 @@
     "cumulative_prison_cases": 51809,
     "new_recovered": 22012,
     "cumulative_recovered": 600371,
-    "average_test": 52083,
+    "average_test": 52083.0,
     "average_test_update_date": "2021-08-08"
   },
   {
@@ -16208,7 +16208,7 @@
     "cumulative_prison_cases": 52184,
     "new_recovered": 23649,
     "cumulative_recovered": 624020,
-    "average_test": 52404,
+    "average_test": 52404.0,
     "average_test_update_date": "2021-08-10"
   },
   {
@@ -16236,7 +16236,7 @@
     "cumulative_prison_cases": 52572,
     "new_recovered": 20083,
     "cumulative_recovered": 644103,
-    "average_test": 51911,
+    "average_test": 51911.0,
     "average_test_update_date": "2021-08-11"
   },
   {
@@ -16264,7 +16264,7 @@
     "cumulative_prison_cases": 52842,
     "new_recovered": 23672,
     "cumulative_recovered": 667775,
-    "average_test": 49865,
+    "average_test": 49865.0,
     "average_test_update_date": "2021-08-12"
   },
   {
@@ -16292,7 +16292,7 @@
     "cumulative_prison_cases": 53087,
     "new_recovered": 21106,
     "cumulative_recovered": 688881,
-    "average_test": 49865,
+    "average_test": 49865.0,
     "average_test_update_date": "2021-08-12"
   },
   {
@@ -16320,7 +16320,7 @@
     "cumulative_prison_cases": 53745,
     "new_recovered": 20984,
     "cumulative_recovered": 709865,
-    "average_test": 48873,
+    "average_test": 48873.0,
     "average_test_update_date": "2021-08-14"
   },
   {
@@ -16348,7 +16348,7 @@
     "cumulative_prison_cases": 54017,
     "new_recovered": 20791,
     "cumulative_recovered": 730656,
-    "average_test": 50151,
+    "average_test": 50151.0,
     "average_test_update_date": "2021-08-15"
   },
   {
@@ -16376,7 +16376,7 @@
     "cumulative_prison_cases": 54265,
     "new_recovered": 22682,
     "cumulative_recovered": 753338,
-    "average_test": 50151,
+    "average_test": 50151.0,
     "average_test_update_date": "2021-08-15"
   },
   {
@@ -16404,7 +16404,7 @@
     "cumulative_prison_cases": 54413,
     "new_recovered": 22208,
     "cumulative_recovered": 775546,
-    "average_test": 48227,
+    "average_test": 48227.0,
     "average_test_update_date": "2021-08-17"
   },
   {
@@ -16432,7 +16432,7 @@
     "cumulative_prison_cases": 54738,
     "new_recovered": 20478,
     "cumulative_recovered": 796024,
-    "average_test": 47829,
+    "average_test": 47829.0,
     "average_test_update_date": "2021-08-18"
   },
   {
@@ -16460,7 +16460,7 @@
     "cumulative_prison_cases": 54973,
     "new_recovered": 23159,
     "cumulative_recovered": 819183,
-    "average_test": 51443,
+    "average_test": 51443.0,
     "average_test_update_date": "2021-08-19"
   },
   {
@@ -16488,7 +16488,7 @@
     "cumulative_prison_cases": 55169,
     "new_recovered": 20672,
     "cumulative_recovered": 839855,
-    "average_test": 52845,
+    "average_test": 52845.0,
     "average_test_update_date": "2021-08-20"
   },
   {
@@ -16516,7 +16516,7 @@
     "cumulative_prison_cases": 55567,
     "new_recovered": 22134,
     "cumulative_recovered": 861989,
-    "average_test": 50859,
+    "average_test": 50859.0,
     "average_test_update_date": "2021-08-21"
   },
   {
@@ -16544,7 +16544,7 @@
     "cumulative_prison_cases": 55759,
     "new_recovered": 20059,
     "cumulative_recovered": 882048,
-    "average_test": 50718,
+    "average_test": 50718.0,
     "average_test_update_date": "2021-08-22"
   },
   {
@@ -16572,7 +16572,7 @@
     "cumulative_prison_cases": 55905,
     "new_recovered": 21186,
     "cumulative_recovered": 903234,
-    "average_test": 50569,
+    "average_test": 50569.0,
     "average_test_update_date": "2021-08-23"
   },
   {
@@ -16600,7 +16600,7 @@
     "cumulative_prison_cases": 56044,
     "new_recovered": 20606,
     "cumulative_recovered": 923840,
-    "average_test": 50679,
+    "average_test": 50679.0,
     "average_test_update_date": "2021-08-24"
   },
   {
@@ -16628,7 +16628,7 @@
     "cumulative_prison_cases": 56386,
     "new_recovered": 20163,
     "cumulative_recovered": 944003,
-    "average_test": 50679,
+    "average_test": 50679.0,
     "average_test_update_date": "2021-08-24"
   },
   {
@@ -16656,7 +16656,7 @@
     "cumulative_prison_cases": 56710,
     "new_recovered": 20535,
     "cumulative_recovered": 964538,
-    "average_test": 50941,
+    "average_test": 50941.0,
     "average_test_update_date": "2021-08-26"
   },
   {
@@ -16684,7 +16684,7 @@
     "cumulative_prison_cases": 57038,
     "new_recovered": 20927,
     "cumulative_recovered": 985465,
-    "average_test": 48487,
+    "average_test": 48487.0,
     "average_test_update_date": "2021-08-27"
   },
   {
@@ -16712,7 +16712,7 @@
     "cumulative_prison_cases": 57318,
     "new_recovered": 17281,
     "cumulative_recovered": 1002746,
-    "average_test": 48190,
+    "average_test": 48190.0,
     "average_test_update_date": "2021-08-28"
   },
   {
@@ -16740,7 +16740,7 @@
     "cumulative_prison_cases": 57622,
     "new_recovered": 19245,
     "cumulative_recovered": 1021991,
-    "average_test": 47850,
+    "average_test": 47850.0,
     "average_test_update_date": "2021-08-29"
   },
   {
@@ -16768,7 +16768,7 @@
     "cumulative_prison_cases": 57839,
     "new_recovered": 18996,
     "cumulative_recovered": 1040987,
-    "average_test": 47485,
+    "average_test": 47485.0,
     "average_test_update_date": "2021-08-30"
   },
   {
@@ -16796,7 +16796,7 @@
     "cumulative_prison_cases": 58195,
     "new_recovered": 17936,
     "cumulative_recovered": 1058923,
-    "average_test": 47304,
+    "average_test": 47304.0,
     "average_test_update_date": "2021-08-31"
   },
   {
@@ -16824,7 +16824,7 @@
     "cumulative_prison_cases": 58451,
     "new_recovered": 18262,
     "cumulative_recovered": 1077185,
-    "average_test": 45664,
+    "average_test": 45664.0,
     "average_test_update_date": "2021-09-01"
   },
   {
@@ -16852,7 +16852,7 @@
     "cumulative_prison_cases": 58728,
     "new_recovered": 20351,
     "cumulative_recovered": 1097536,
-    "average_test": 44562,
+    "average_test": 44562.0,
     "average_test_update_date": "2021-09-02"
   },
   {
@@ -16880,7 +16880,7 @@
     "cumulative_prison_cases": 59196,
     "new_recovered": 18257,
     "cumulative_recovered": 1115793,
-    "average_test": 44562,
+    "average_test": 44562.0,
     "average_test_update_date": "2021-09-02"
   },
   {
@@ -16908,7 +16908,7 @@
     "cumulative_prison_cases": 59640,
     "new_recovered": 17284,
     "cumulative_recovered": 1133077,
-    "average_test": 47245,
+    "average_test": 47245.0,
     "average_test_update_date": "2021-09-04"
   },
   {
@@ -16936,7 +16936,7 @@
     "cumulative_prison_cases": 60158,
     "new_recovered": 16737,
     "cumulative_recovered": 1149814,
-    "average_test": 48646,
+    "average_test": 48646.0,
     "average_test_update_date": "2021-09-05"
   },
   {
@@ -16964,7 +16964,7 @@
     "cumulative_prison_cases": 60664,
     "new_recovered": 16769,
     "cumulative_recovered": 1166583,
-    "average_test": 46036,
+    "average_test": 46036.0,
     "average_test_update_date": "2021-09-06"
   },
   {
@@ -20074,6 +20074,174 @@
     "cumulative_recovered": 2159443,
     "average_test": 0.0518079337765764,
     "average_test_update_date": "2021-12-25"
+  },
+  {
+    "date": "2021-12-29",
+    "new_cases": 2575,
+    "cumulative_cases": 2217287,
+    "new_deaths": 17,
+    "cumulative_deaths": 21647,
+    "new_atk_cases": 657,
+    "cumulative_atk_cases": 373827,
+    "hospitalized": 33502,
+    "in_hospital": 16234,
+    "in_hospital_field": 17268,
+    "severe_cases": 614,
+    "severe_cases_tube": 153,
+    "new_walkin_cases": 2360,
+    "cumulative_walkin_cases": 1804337,
+    "new_proactive_cases": 59,
+    "cumulative_proactive_cases": 318035,
+    "new_thai_cases": 2459,
+    "cumulative_thai_cases": 2209407,
+    "new_foreign_cases": 116,
+    "cumulative_foreign_cases": 7880,
+    "new_prison_cases": 40,
+    "cumulative_prison_cases": 87035,
+    "new_recovered": 2695,
+    "cumulative_recovered": 2162138,
+    "average_test": 0.0482513715776048,
+    "average_test_update_date": "2021-12-29"
+  },
+  {
+    "date": "2021-12-30",
+    "new_cases": 3037,
+    "cumulative_cases": 2220324,
+    "new_deaths": 25,
+    "cumulative_deaths": 21672,
+    "new_atk_cases": 676,
+    "cumulative_atk_cases": 374503,
+    "hospitalized": 33399,
+    "in_hospital": 16384,
+    "in_hospital_field": 17015,
+    "severe_cases": 626,
+    "severe_cases_tube": 161,
+    "new_walkin_cases": 2794,
+    "cumulative_walkin_cases": 1807131,
+    "new_proactive_cases": 50,
+    "cumulative_proactive_cases": 318085,
+    "new_thai_cases": 2925,
+    "cumulative_thai_cases": 2212332,
+    "new_foreign_cases": 112,
+    "cumulative_foreign_cases": 7992,
+    "new_prison_cases": 81,
+    "cumulative_prison_cases": 87116,
+    "new_recovered": 3115,
+    "cumulative_recovered": 2165253,
+    "average_test": 0.0491615338550174,
+    "average_test_update_date": "2021-12-30"
+  },
+  {
+    "date": "2021-12-31",
+    "new_cases": 3111,
+    "cumulative_cases": 2223435,
+    "new_deaths": 26,
+    "cumulative_deaths": 21698,
+    "new_atk_cases": 802,
+    "cumulative_atk_cases": 375305,
+    "hospitalized": 33243,
+    "in_hospital": 16544,
+    "in_hospital_field": 16699,
+    "severe_cases": 588,
+    "severe_cases_tube": 148,
+    "new_walkin_cases": 2768,
+    "cumulative_walkin_cases": 1809899,
+    "new_proactive_cases": 77,
+    "cumulative_proactive_cases": 318162,
+    "new_thai_cases": 2999,
+    "cumulative_thai_cases": 2215331,
+    "new_foreign_cases": 112,
+    "cumulative_foreign_cases": 8104,
+    "new_prison_cases": 154,
+    "cumulative_prison_cases": 87270,
+    "new_recovered": 3241,
+    "cumulative_recovered": 2168494,
+    "average_test": 0.0534828990868195,
+    "average_test_update_date": "2021-12-31"
+  },
+  {
+    "date": "2022-01-01",
+    "new_cases": 3011,
+    "cumulative_cases": 2226446,
+    "new_deaths": 10,
+    "cumulative_deaths": 21708,
+    "new_atk_cases": 434,
+    "cumulative_atk_cases": 375739,
+    "hospitalized": 32929,
+    "in_hospital": 15784,
+    "in_hospital_field": 17145,
+    "severe_cases": 583,
+    "severe_cases_tube": 158,
+    "new_walkin_cases": 2716,
+    "cumulative_walkin_cases": 1812615,
+    "new_proactive_cases": 96,
+    "cumulative_proactive_cases": 318258,
+    "new_thai_cases": 2869,
+    "cumulative_thai_cases": 2218200,
+    "new_foreign_cases": 142,
+    "cumulative_foreign_cases": 8246,
+    "new_prison_cases": 57,
+    "cumulative_prison_cases": 87327,
+    "new_recovered": 3315,
+    "cumulative_recovered": 2171809,
+    "average_test": 0.0568621111003779,
+    "average_test_update_date": "2022-01-01"
+  },
+  {
+    "date": "2022-01-02",
+    "new_cases": 3112,
+    "cumulative_cases": 2229558,
+    "new_deaths": 12,
+    "cumulative_deaths": 21720,
+    "new_atk_cases": 1003,
+    "cumulative_atk_cases": 376742,
+    "hospitalized": 33108,
+    "in_hospital": 16396,
+    "in_hospital_field": 16712,
+    "severe_cases": 562,
+    "severe_cases_tube": 156,
+    "new_walkin_cases": 2896,
+    "cumulative_walkin_cases": 1815511,
+    "new_proactive_cases": 65,
+    "cumulative_proactive_cases": 318323,
+    "new_thai_cases": 2963,
+    "cumulative_thai_cases": 2221163,
+    "new_foreign_cases": 149,
+    "cumulative_foreign_cases": 8395,
+    "new_prison_cases": 2,
+    "cumulative_prison_cases": 87329,
+    "new_recovered": 2921,
+    "cumulative_recovered": 2174730,
+    "average_test": 0.0568621111003779,
+    "average_test_update_date": "2022-01-01"
+  },
+  {
+    "date": "2022-01-03",
+    "new_cases": 2927,
+    "cumulative_cases": 2232485,
+    "new_deaths": 18,
+    "cumulative_deaths": 21738,
+    "new_atk_cases": 1939,
+    "cumulative_atk_cases": 378681,
+    "hospitalized": 33114,
+    "in_hospital": 16649,
+    "in_hospital_field": 16465,
+    "severe_cases": 556,
+    "severe_cases_tube": 148,
+    "new_walkin_cases": 2684,
+    "cumulative_walkin_cases": 1818195,
+    "new_proactive_cases": 54,
+    "cumulative_proactive_cases": 318377,
+    "new_thai_cases": 2759,
+    "cumulative_thai_cases": 2223922,
+    "new_foreign_cases": 168,
+    "cumulative_foreign_cases": 8563,
+    "new_prison_cases": 21,
+    "cumulative_prison_cases": 87350,
+    "new_recovered": 2903,
+    "cumulative_recovered": 2177633,
+    "average_test": 0.0568621111003779,
+    "average_test_update_date": "2022-01-01"
   },
   {
     "date": "2022-01-04",
