@@ -11,19 +11,19 @@
   ],
   "D_Death": [
     {
-      "SUM(death_new)-alias": 22
+      "SUM(death_new)-alias": 19
     }
   ],
   "D_DeathACM": [
     {
-      "SUM(death_new)-alias": 21872
+      "SUM(death_new)-alias": 21869
     }
   ],
   "D_DeathPCT": [
     {
       "SUM(case_new)-alias": 2292290.0,
-      "SUM(death_new)-alias": 21872.0,
-      "AGG(death_ratio)-alias": 0.9541550152903864
+      "SUM(death_new)-alias": 21869.0,
+      "AGG(death_ratio)-alias": 0.9540241417970676
     }
   ],
   "D_DeathTL": [
@@ -568,8 +568,8 @@
       "DAY(txn_date)-alias": "January 11, 2022"
     },
     {
-      "SUM(death_new)-value": 22,
-      "SUM(death_new)-alias": 22,
+      "SUM(death_new)-value": 19,
+      "SUM(death_new)-alias": 19,
       "DAY(txn_date)-value": "2022-01-12 00:00:00",
       "DAY(txn_date)-alias": "January 12, 2022"
     }
@@ -1940,7 +1940,7 @@
   ],
   "D_UpdateTime": [
     {
-      "max_update_date-alias": "1/12/2022 8:38:14 AM"
+      "max_update_date-alias": "1/12/2022 8:55:40 AM"
     }
   ],
   "D_Vac1Table": [
