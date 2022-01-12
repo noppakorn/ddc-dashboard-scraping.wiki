@@ -699,8 +699,8 @@
     {
       "DAY(txn_date)-value": "2021-11-26 00:00:00",
       "DAY(txn_date)-alias": "November 26, 2021",
-      "AGG(% ติดเฉลี่ย)-value": 0.0855724462096398,
-      "AGG(% ติดเฉลี่ย)-alias": 0.0855724462096398
+      "AGG(% ติดเฉลี่ย)-value": 0.0873925670835581,
+      "AGG(% ติดเฉลี่ย)-alias": 0.0873925670835581
     },
     {
       "DAY(txn_date)-value": "2021-11-27 00:00:00",
@@ -1940,7 +1940,7 @@
   ],
   "D_UpdateTime": [
     {
-      "max_update_date-alias": "1/12/2022 7:25:28 AM"
+      "max_update_date-alias": "1/12/2022 8:38:14 AM"
     }
   ],
   "D_Vac1Table": [
