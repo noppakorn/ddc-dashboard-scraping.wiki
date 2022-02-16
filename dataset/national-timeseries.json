@@ -21446,5 +21446,33 @@
     "cumulative_recovered": 2467383,
     "average_test": 0.1773609062328831,
     "average_test_update_date": "2022-02-11"
+  },
+  {
+    "date": "2022-02-16",
+    "new_cases": 16462,
+    "cumulative_cases": 2639062,
+    "new_deaths": 27,
+    "cumulative_deaths": 22516,
+    "new_atk_cases": 11816,
+    "cumulative_atk_cases": 534909,
+    "hospitalized": 138295,
+    "in_hospital": 62752,
+    "in_hospital_field": 75543,
+    "severe_cases": 699,
+    "severe_cases_tube": 155,
+    "new_walkin_cases": 15976,
+    "cumulative_walkin_cases": 2209033,
+    "new_proactive_cases": 209,
+    "cumulative_proactive_cases": 322017,
+    "new_thai_cases": 16326,
+    "cumulative_thai_cases": 2620926,
+    "new_foreign_cases": 136,
+    "cumulative_foreign_cases": 18136,
+    "new_prison_cases": 141,
+    "cumulative_prison_cases": 89876,
+    "new_recovered": 10868,
+    "cumulative_recovered": 2478251,
+    "average_test": 0.1811713371320228,
+    "average_test_update_date": "2022-02-12"
   }
 ]
