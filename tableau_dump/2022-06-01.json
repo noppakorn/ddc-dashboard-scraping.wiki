@@ -21,9 +21,9 @@
   ],
   "D_DeathPCT": [
     {
-      "SUM(case_new)-alias": 2235806.0,
+      "SUM(case_new)-alias": 2231585.0,
       "SUM(death_new)-alias": 8349.0,
-      "AGG(death_ratio)-alias": 0.3734223810115905
+      "AGG(death_ratio)-alias": 0.3741287022452652
     }
   ],
   "D_DeathTL": [
@@ -991,12 +991,12 @@
   ],
   "D_New": [
     {
-      "SUM(case_new)-alias": 8784
+      "SUM(case_new)-alias": 4563
     }
   ],
   "D_NewACM": [
     {
-      "SUM(case_new)-alias": 2235806
+      "SUM(case_new)-alias": 2231585
     }
   ],
   "D_NewTL": [
@@ -1541,8 +1541,8 @@
       "DAY(txn_date)-alias": "May 31, 2022"
     },
     {
-      "SUM(case_new)-value": 8784,
-      "SUM(case_new)-alias": 8784,
+      "SUM(case_new)-value": 4563,
+      "SUM(case_new)-alias": 4563,
       "DAY(txn_date)-value": "2022-06-01 00:00:00",
       "DAY(txn_date)-alias": "June 1, 2022"
     }
@@ -1569,12 +1569,12 @@
   ],
   "D_Proact": [
     {
-      "SUM(case_proactive)-alias": 0
+      "SUM(case_proactive)-alias": 10
     }
   ],
   "D_ProactACM": [
     {
-      "SUM(case_proactive)-alias": 16979
+      "SUM(case_proactive)-alias": 16989
     }
   ],
   "D_Recov": [
@@ -1927,7 +1927,7 @@
       "DAY(txn_date)-[federated.0kmlqlf1stpc7318zv13312gjcet].[tdy:txn_date:qk]-alias": "June 1, 2022",
       "Measure Names-alias": "Sum of recovered_new",
       "Measure Names-[federated.0kmlqlf1stpc7318zv13312gjcet].[:Measure Names]-alias": "อัตราการรักษาหาย",
-      "AGG(อัตราการรักษาหาย)-alias": 0.5834471766848816
+      "AGG(อัตราการรักษาหาย)-alias": 1.1231645847030463
     }
   ],
   "D_Severe": [
@@ -1942,17 +1942,17 @@
   ],
   "D_Thai": [
     {
-      "SUM(case_in_country)-alias": 8784
+      "SUM(case_in_country)-alias": 4563
     }
   ],
   "D_ThaiACM": [
     {
-      "SUM(case_in_country)-alias": 2218945
+      "SUM(case_in_country)-alias": 2214724
     }
   ],
   "D_UpdateTime": [
     {
-      "max_update_date-alias": "6/1/2022 7:29:02 AM"
+      "max_update_date-alias": "6/1/2022 10:03:36 AM"
     }
   ],
   "D_Vac1Table": [
@@ -3312,12 +3312,12 @@
   ],
   "D_Walkin": [
     {
-      "SUM(case_walkin)-alias": 8773
+      "SUM(case_walkin)-alias": 4542
     }
   ],
   "D_WalkinACM": [
     {
-      "SUM(case_walkin)-alias": 2193409
+      "SUM(case_walkin)-alias": 2189178
     }
   ]
 }
